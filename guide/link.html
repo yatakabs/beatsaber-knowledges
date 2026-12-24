@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>Oculus Link の問題｜Beat Saber 野良ナレッジベース</title>
+<meta name="description" content="Beat Saber のフレームレートは正常なのに HMD の表示がカクつくときの確認。Performance HUD、ASW、ビットレート、ケーブル。">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Oculus Link の問題｜Beat Saber 野良ナレッジベース">
+<meta property="og:description" content="Beat Saber のフレームレートは正常なのに HMD の表示がカクつくときの確認。Performance HUD、ASW、ビットレート、ケーブル。">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&amp;display=swap">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header class="bar"><div><a href="../index.html">Beat Saber 野良ナレッジベース</a><nav aria-label="サイト"><a href="navi.html">クイックガイド</a><button type="button" class="sb" data-search>検索</button><a href="../index.html#symptoms">症状別の対処手順など</a><a href="contents.html">索引</a></nav></div></header>
+<div class="wrap">
+<details class="menu"><summary>目次</summary><details class="ng" open><summary>重い・カクつく・映像が乱れる</summary><ol><li><div class="ni"><a href="performance.html">パフォーマンスの問題</a><button type="button" class="tg" aria-expanded="false" aria-label="「パフォーマンスの問題」の節の一覧"></button></div><ol hidden><li><a href="performance.html#first">すぐ確認できること</a></li><li><a href="performance.html#isolate">原因の切り分け</a></li><li><a href="performance.html#more">その他の軽量化方法</a></li></ol></li><li><div class="ni"><a href="fps.html">フレームレートの確認方法</a><button type="button" class="tg" aria-expanded="false" aria-label="「フレームレートの確認方法」の節の一覧"></button></div><ol hidden><li><a href="fps.html#fps-mods">フレームレートを表示する Mod</a></li><li><a href="fps.html#fps-result">フレームレートから疑う対象</a></li><li><a href="fps.html#fps-feel">見え方と操作の感覚から疑う対象</a></li></ol></li><li class=now><div class="ni"><a href="link.html" aria-current=page>Oculus Link の問題</a><button type="button" class="tg" aria-expanded="true" aria-label="「Oculus Link の問題」の節の一覧"></button></div><ol><li><a href="#hud">Performance HUD での確認</a></li><li><a href="#p-asw">ASW の無効化</a></li><li><a href="#streaming">配信ソフトの影響の確認</a></li><li><a href="#odt">OculusDebugTool での設定</a></li><li><a href="#link-bitrate">Link のビットレートの設定</a></li><li><a href="#usb-test">USBテスト</a></li><li><a href="#cable">ケーブルと USB ポートの確認</a></li></ol></li><li><div class="ni"><a href="freeze.html">HMD の映像だけが固まる問題</a><button type="button" class="tg" aria-expanded="false" aria-label="「HMD の映像だけが固まる問題」の節の一覧"></button></div><ol hidden><li><a href="freeze.html#freeze-range">詳細情報：不具合の起きるバージョン</a></li><li><a href="freeze.html#driver-version">NVIDIA ドライバーのバージョンの確認方法</a></li></ol></li></ol></details><details class="ng"><summary>Mod や譜面の問題</summary><ol><li><div class="ni"><a href="known-issues.html">既知の問題</a><button type="button" class="tg" aria-expanded="false" aria-label="「既知の問題」の節の一覧"></button></div><ol hidden><li><a href="known-issues.html#fakewall">FakeWall を使った譜面が正常にプレイできない</a></li><li><a href="known-issues.html#saber-frame">セイバーの表示位置が1フレーム分遅れる</a></li><li><a href="known-issues.html#underswing">トラッキングの不具合でスイング角度が狂う</a></li><li><a href="known-issues.html#ne-me">NoodleExtensions と MappingExtensions が衝突する</a></li><li><a href="known-issues.html#playlist-manager">PlaylistManager が Mod の一覧に見当たらない</a></li></ol></li><li><div class="ni"><a href="cases.html">事例集</a><button type="button" class="tg" aria-expanded="false" aria-label="「事例集」の節の一覧"></button></div><ol hidden><li><a href="cases.html#ppp-hitbloq">譜面の開始時に画面が暗転したまま止まる</a></li></ol></li></ol></details><details class="ng"><summary>セイバーやトラッキング</summary><ol><li><div class="ni"><a href="tracking.html">トラッキングの問題</a><button type="button" class="tg" aria-expanded="false" aria-label="「トラッキングの問題」の節の一覧"></button></div><ol hidden><li><a href="tracking.html#tracking-quick">セイバーが飛ぶ・止まる・震える</a></li><li><a href="tracking.html#ir-reflect">赤外線を反射しやすいもの</a></li><li><a href="tracking.html#saber-lag">セイバーが遅れる・引っかかる</a></li><li><a href="tracking.html#saber-offset">セイバーの位置や角度が変わった</a></li><li><a href="tracking.html#guardian">ガーディアンや空間が頻繁にずれる</a></li><li><a href="tracking.html#radio">電波や磁場の影響を受けている場合</a></li></ol></li><li><div class="ni"><a href="trackers.html">トラッカーの問題</a><button type="button" class="tg" aria-expanded="false" aria-label="「トラッカーの問題」の節の一覧"></button></div><ol hidden><li><a href="trackers.html#tr-quick">ずれ方による原因の切り分け</a></li><li><a href="trackers.html#tr-base">Base Station の配置</a></li><li><a href="trackers.html#tr-geometry">位置や姿勢を決めにくい場所</a></li><li><a href="trackers.html#tr-angle">トラッカーの向きと付け方</a></li><li><a href="trackers.html#tr-tools">乱れを計測するソフト</a></li><li><a href="trackers.html#tr-calib">Quest とトラッカーの座標合わせ</a></li><li><a href="trackers.html#vive-tracker">ドングルの数とつなぎ方</a></li></ol></li></ol></details><details class="ng"><summary>音</summary><ol><li><div class="ni"><a href="audio.html">音声の問題</a><button type="button" class="tg" aria-expanded="false" aria-label="「音声の問題」の節の一覧"></button></div><ol hidden><li><a href="audio.html#audio-check">音声機器、音声遅延、フレームレートの確認</a></li><li><a href="audio.html#audio-isolate">原因の切り分け</a></li></ol></li></ol></details><details class="ng"><summary>設定と Mod</summary><ol><li><div class="ni"><a href="windows.html">Windows の設定</a><button type="button" class="tg" aria-expanded="false" aria-label="「Windows の設定」の節の一覧"></button></div><ol hidden><li><a href="windows.html#power-plan">電源プラン</a></li><li><a href="windows.html#game-mode">ゲームモード</a></li><li><a href="windows.html#recording">録画機能</a></li><li><a href="windows.html#game-bar">Game Bar</a></li><li><a href="windows.html#monitor-rate">モニターのリフレッシュレート</a></li></ol></li><li><div class="ni"><a href="nvidia.html">NVIDIA の設定</a><button type="button" class="tg" aria-expanded="false" aria-label="「NVIDIA の設定」の節の一覧"></button></div><ol hidden><li><a href="nvidia.html#nv-power">電源管理モード</a></li><li><a href="nvidia.html#shadowplay">ShadowPlay など</a></li><li><a href="nvidia.html#nv-broadcast">NVIDIA Broadcast</a></li></ol></li><li><div class="ni"><a href="vr-settings.html">Link と SteamVR の設定</a><button type="button" class="tg" aria-expanded="false" aria-label="「Link と SteamVR の設定」の節の一覧"></button></div><ol hidden><li><a href="vr-settings.html#asw">ASW の無効化</a></li><li><a href="vr-settings.html#mhl-resolution">HMD の解像度</a></li><li><a href="vr-settings.html#hmd-refresh">HMD のリフレッシュレート</a></li><li><a href="vr-settings.html#steamvr">SteamVR の解像度</a></li></ol></li><li><div class="ni"><a href="mod-settings.html">Mod とアバターの設定</a><button type="button" class="tg" aria-expanded="false" aria-label="「Mod とアバターの設定」の節の一覧"></button></div><ol hidden><li><a href="mod-settings.html#lipsync">リップシンクの非同期処理</a></li><li><a href="mod-settings.html#nalu-light">NalulunaAvatars の軽量化</a></li><li><a href="mod-settings.html#avatar-heavy">アバター自体の軽量化</a></li><li><a href="mod-settings.html#anti-alias">アンチエイリアス設定</a></li></ol></li><li><div class="ni"><a href="mod-stability.html">Mod による安定化と軽量化</a><button type="button" class="tg" aria-expanded="false" aria-label="「Mod による安定化と軽量化」の節の一覧"></button></div><ol hidden><li><a href="mod-stability.html#tuning-mods">軽量化・安定化に役立つ Mod</a></li><li><a href="mod-stability.html#heavy-mods">負荷の原因になりやすい Mod</a></li></ol></li></ol></details><details class="ng"><summary>やり方</summary><ol><li><div class="ni"><a href="howto.html">操作のやり方</a><button type="button" class="tg" aria-expanded="false" aria-label="「操作のやり方」の節の一覧"></button></div><ol hidden><li><a href="howto.html#open-odt">OculusDebugTool の開き方</a></li><li><a href="howto.html#apply-link">Link の設定の反映</a></li><li><a href="howto.html#open-graphics">「グラフィック設定」の開き方</a></li><li><a href="howto.html#open-settings">Windows の「設定」の開き方</a></li><li><a href="howto.html#find-mod">原因の Mod の特定</a></li></ol></li><li><div class="ni"><a href="usb.html">USB ポートの系統</a><button type="button" class="tg" aria-expanded="false" aria-label="「USB ポートの系統」の節の一覧"></button></div><ol hidden><li><a href="usb.html#usb-example">Z790 LiveMixer の例</a></li><li><a href="usb.html#usb-check">自分の PC で確認する方法</a></li></ol></li></ol></details><details class="ng"><summary>記事</summary><ol><li><div class="ni"><a href="about-asw.html">ASW</a><button type="button" class="tg" aria-expanded="false" aria-label="「ASW」の節の一覧"></button></div><ol hidden><li><a href="about-asw.html#asw-flow">ASW の仕組み</a></li><li><a href="about-asw.html#asw-weak">ASW が苦手な映像</a></li><li><a href="about-asw.html#asw-harm">Beat Saber で問題となる理由</a></li><li><a href="about-asw.html#asw-check">ASW が働いているかの見分け方</a></li><li><a href="about-asw.html#asw-values">OculusDebugTool で選べる値</a></li></ol></li><li><div class="ni"><a href="latency.html">遅延の変動が困る理由</a></div></li><li><div class="ni"><a href="headsets.html">Quest の機種ごとの違い</a><button type="button" class="tg" aria-expanded="false" aria-label="「Quest の機種ごとの違い」の節の一覧"></button></div><ol hidden><li><a href="headsets.html#hs-load">描画の負荷</a></li><li><a href="headsets.html#hs-tracking">トラッキング</a></li><li><a href="headsets.html#hs-audio">音声</a></li><li><a href="headsets.html#hs-wifi">無線 LAN と Air Link</a></li><li><a href="headsets.html#hs-q2">Quest 2 のソフトウェア更新</a></li></ol></li></ol></details></details>
+<nav class="rail" aria-label="目次"><details class="ng" open><summary>重い・カクつく・映像が乱れる</summary><ol><li><div class="ni"><a href="performance.html">パフォーマンスの問題</a><button type="button" class="tg" aria-expanded="false" aria-label="「パフォーマンスの問題」の節の一覧"></button></div><ol hidden><li><a href="performance.html#first">すぐ確認できること</a></li><li><a href="performance.html#isolate">原因の切り分け</a></li><li><a href="performance.html#more">その他の軽量化方法</a></li></ol></li><li><div class="ni"><a href="fps.html">フレームレートの確認方法</a><button type="button" class="tg" aria-expanded="false" aria-label="「フレームレートの確認方法」の節の一覧"></button></div><ol hidden><li><a href="fps.html#fps-mods">フレームレートを表示する Mod</a></li><li><a href="fps.html#fps-result">フレームレートから疑う対象</a></li><li><a href="fps.html#fps-feel">見え方と操作の感覚から疑う対象</a></li></ol></li><li class=now><div class="ni"><a href="link.html" aria-current=page>Oculus Link の問題</a><button type="button" class="tg" aria-expanded="true" aria-label="「Oculus Link の問題」の節の一覧"></button></div><ol><li><a href="#hud">Performance HUD での確認</a></li><li><a href="#p-asw">ASW の無効化</a></li><li><a href="#streaming">配信ソフトの影響の確認</a></li><li><a href="#odt">OculusDebugTool での設定</a></li><li><a href="#link-bitrate">Link のビットレートの設定</a></li><li><a href="#usb-test">USBテスト</a></li><li><a href="#cable">ケーブルと USB ポートの確認</a></li></ol></li><li><div class="ni"><a href="freeze.html">HMD の映像だけが固まる問題</a><button type="button" class="tg" aria-expanded="false" aria-label="「HMD の映像だけが固まる問題」の節の一覧"></button></div><ol hidden><li><a href="freeze.html#freeze-range">詳細情報：不具合の起きるバージョン</a></li><li><a href="freeze.html#driver-version">NVIDIA ドライバーのバージョンの確認方法</a></li></ol></li></ol></details><details class="ng"><summary>Mod や譜面の問題</summary><ol><li><div class="ni"><a href="known-issues.html">既知の問題</a><button type="button" class="tg" aria-expanded="false" aria-label="「既知の問題」の節の一覧"></button></div><ol hidden><li><a href="known-issues.html#fakewall">FakeWall を使った譜面が正常にプレイできない</a></li><li><a href="known-issues.html#saber-frame">セイバーの表示位置が1フレーム分遅れる</a></li><li><a href="known-issues.html#underswing">トラッキングの不具合でスイング角度が狂う</a></li><li><a href="known-issues.html#ne-me">NoodleExtensions と MappingExtensions が衝突する</a></li><li><a href="known-issues.html#playlist-manager">PlaylistManager が Mod の一覧に見当たらない</a></li></ol></li><li><div class="ni"><a href="cases.html">事例集</a><button type="button" class="tg" aria-expanded="false" aria-label="「事例集」の節の一覧"></button></div><ol hidden><li><a href="cases.html#ppp-hitbloq">譜面の開始時に画面が暗転したまま止まる</a></li></ol></li></ol></details><details class="ng"><summary>セイバーやトラッキング</summary><ol><li><div class="ni"><a href="tracking.html">トラッキングの問題</a><button type="button" class="tg" aria-expanded="false" aria-label="「トラッキングの問題」の節の一覧"></button></div><ol hidden><li><a href="tracking.html#tracking-quick">セイバーが飛ぶ・止まる・震える</a></li><li><a href="tracking.html#ir-reflect">赤外線を反射しやすいもの</a></li><li><a href="tracking.html#saber-lag">セイバーが遅れる・引っかかる</a></li><li><a href="tracking.html#saber-offset">セイバーの位置や角度が変わった</a></li><li><a href="tracking.html#guardian">ガーディアンや空間が頻繁にずれる</a></li><li><a href="tracking.html#radio">電波や磁場の影響を受けている場合</a></li></ol></li><li><div class="ni"><a href="trackers.html">トラッカーの問題</a><button type="button" class="tg" aria-expanded="false" aria-label="「トラッカーの問題」の節の一覧"></button></div><ol hidden><li><a href="trackers.html#tr-quick">ずれ方による原因の切り分け</a></li><li><a href="trackers.html#tr-base">Base Station の配置</a></li><li><a href="trackers.html#tr-geometry">位置や姿勢を決めにくい場所</a></li><li><a href="trackers.html#tr-angle">トラッカーの向きと付け方</a></li><li><a href="trackers.html#tr-tools">乱れを計測するソフト</a></li><li><a href="trackers.html#tr-calib">Quest とトラッカーの座標合わせ</a></li><li><a href="trackers.html#vive-tracker">ドングルの数とつなぎ方</a></li></ol></li></ol></details><details class="ng"><summary>音</summary><ol><li><div class="ni"><a href="audio.html">音声の問題</a><button type="button" class="tg" aria-expanded="false" aria-label="「音声の問題」の節の一覧"></button></div><ol hidden><li><a href="audio.html#audio-check">音声機器、音声遅延、フレームレートの確認</a></li><li><a href="audio.html#audio-isolate">原因の切り分け</a></li></ol></li></ol></details><details class="ng"><summary>設定と Mod</summary><ol><li><div class="ni"><a href="windows.html">Windows の設定</a><button type="button" class="tg" aria-expanded="false" aria-label="「Windows の設定」の節の一覧"></button></div><ol hidden><li><a href="windows.html#power-plan">電源プラン</a></li><li><a href="windows.html#game-mode">ゲームモード</a></li><li><a href="windows.html#recording">録画機能</a></li><li><a href="windows.html#game-bar">Game Bar</a></li><li><a href="windows.html#monitor-rate">モニターのリフレッシュレート</a></li></ol></li><li><div class="ni"><a href="nvidia.html">NVIDIA の設定</a><button type="button" class="tg" aria-expanded="false" aria-label="「NVIDIA の設定」の節の一覧"></button></div><ol hidden><li><a href="nvidia.html#nv-power">電源管理モード</a></li><li><a href="nvidia.html#shadowplay">ShadowPlay など</a></li><li><a href="nvidia.html#nv-broadcast">NVIDIA Broadcast</a></li></ol></li><li><div class="ni"><a href="vr-settings.html">Link と SteamVR の設定</a><button type="button" class="tg" aria-expanded="false" aria-label="「Link と SteamVR の設定」の節の一覧"></button></div><ol hidden><li><a href="vr-settings.html#asw">ASW の無効化</a></li><li><a href="vr-settings.html#mhl-resolution">HMD の解像度</a></li><li><a href="vr-settings.html#hmd-refresh">HMD のリフレッシュレート</a></li><li><a href="vr-settings.html#steamvr">SteamVR の解像度</a></li></ol></li><li><div class="ni"><a href="mod-settings.html">Mod とアバターの設定</a><button type="button" class="tg" aria-expanded="false" aria-label="「Mod とアバターの設定」の節の一覧"></button></div><ol hidden><li><a href="mod-settings.html#lipsync">リップシンクの非同期処理</a></li><li><a href="mod-settings.html#nalu-light">NalulunaAvatars の軽量化</a></li><li><a href="mod-settings.html#avatar-heavy">アバター自体の軽量化</a></li><li><a href="mod-settings.html#anti-alias">アンチエイリアス設定</a></li></ol></li><li><div class="ni"><a href="mod-stability.html">Mod による安定化と軽量化</a><button type="button" class="tg" aria-expanded="false" aria-label="「Mod による安定化と軽量化」の節の一覧"></button></div><ol hidden><li><a href="mod-stability.html#tuning-mods">軽量化・安定化に役立つ Mod</a></li><li><a href="mod-stability.html#heavy-mods">負荷の原因になりやすい Mod</a></li></ol></li></ol></details><details class="ng"><summary>やり方</summary><ol><li><div class="ni"><a href="howto.html">操作のやり方</a><button type="button" class="tg" aria-expanded="false" aria-label="「操作のやり方」の節の一覧"></button></div><ol hidden><li><a href="howto.html#open-odt">OculusDebugTool の開き方</a></li><li><a href="howto.html#apply-link">Link の設定の反映</a></li><li><a href="howto.html#open-graphics">「グラフィック設定」の開き方</a></li><li><a href="howto.html#open-settings">Windows の「設定」の開き方</a></li><li><a href="howto.html#find-mod">原因の Mod の特定</a></li></ol></li><li><div class="ni"><a href="usb.html">USB ポートの系統</a><button type="button" class="tg" aria-expanded="false" aria-label="「USB ポートの系統」の節の一覧"></button></div><ol hidden><li><a href="usb.html#usb-example">Z790 LiveMixer の例</a></li><li><a href="usb.html#usb-check">自分の PC で確認する方法</a></li></ol></li></ol></details><details class="ng"><summary>記事</summary><ol><li><div class="ni"><a href="about-asw.html">ASW</a><button type="button" class="tg" aria-expanded="false" aria-label="「ASW」の節の一覧"></button></div><ol hidden><li><a href="about-asw.html#asw-flow">ASW の仕組み</a></li><li><a href="about-asw.html#asw-weak">ASW が苦手な映像</a></li><li><a href="about-asw.html#asw-harm">Beat Saber で問題となる理由</a></li><li><a href="about-asw.html#asw-check">ASW が働いているかの見分け方</a></li><li><a href="about-asw.html#asw-values">OculusDebugTool で選べる値</a></li></ol></li><li><div class="ni"><a href="latency.html">遅延の変動が困る理由</a></div></li><li><div class="ni"><a href="headsets.html">Quest の機種ごとの違い</a><button type="button" class="tg" aria-expanded="false" aria-label="「Quest の機種ごとの違い」の節の一覧"></button></div><ol hidden><li><a href="headsets.html#hs-load">描画の負荷</a></li><li><a href="headsets.html#hs-tracking">トラッキング</a></li><li><a href="headsets.html#hs-audio">音声</a></li><li><a href="headsets.html#hs-wifi">無線 LAN と Air Link</a></li><li><a href="headsets.html#hs-q2">Quest 2 のソフトウェア更新</a></li></ol></li></ol></details></nav>
+<main>
+<p class="crumb"><a href="../index.html">トップ</a><span aria-hidden="true">›</span><span>重い・カクつく・映像が乱れる</span></p>
+<h1 id="link">Oculus Link（Quest Link）の問題</h1>
+<aside class="nb info"><span class="ic" role="img" aria-label="情報"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 11v6M12 7v.1"/></svg></span><div><p>Oculus Link の現在の名称は Meta Horizon Link です。Quest Link、Meta Quest Link、または単に Link とも呼ばれます。</p></div></aside>
+<p>Beat Saber 自体のフレームレートは正常なのに HMD の映像がカクつく、乱れる、遅れて感じるなら、<strong>Oculus Link に問題がある可能性</strong>があります。音とトラッキングは正常なのに映像だけが突然固まる場合は<strong>別の原因</strong>が考えられます。</p>
+<div class="refs"><p class="ref"><span>関連</span> <a href="fps.html">フレームレートの確認方法</a></p><p class="ref"><span>関連</span> <a href="freeze.html">HMD の映像だけが突然固まる問題</a></p><p class="ref"><span>関連</span> <a href="headsets.html">機種ごとの違い（Quest 2・3・3S）</a></p></div><p>Oculus Link が原因のとき、考えられるのは主に次の2つです。</p>
+<ul>
+<li><strong>映像のエンコード</strong>：OBS などの配信ソフトと Oculus Link が、GPU の同じエンコード機能（NVENC）を使って競合している場合</li>
+<li><strong>USB の伝送速度</strong>：ケーブル、USB ポート、USB のチップなどの不調で実際の伝送速度が足りていない場合</li>
+</ul>
+<figure><div class="scroll wideonly"><svg viewBox="0 0 800 270" role="img" aria-label="Beat Saber の映像が GPU のエンコード、USB を通って HMD に届く流れ。NalulunaFPS は最初の描画を、Performance HUD は伝送を測る"><defs><marker id="ar-link-flow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 10 5 0 10z" fill="currentColor"/></marker></defs><g fill="none" stroke="currentColor" stroke-width="2"><rect x="10" y="96" width="150" height="76" rx="4"/><rect x="640" y="96" width="150" height="76" rx="4"/></g>
+<g><rect x="222" y="96" width="150" height="76" rx="4" fill="none" stroke="var(--bad)" stroke-width="2"/><rect x="434" y="96" width="144" height="76" rx="4" fill="none" stroke="var(--bad)" stroke-width="2"/></g>
+<g stroke="currentColor" stroke-width="2" marker-end="url(#ar-link-flow)"><path d="M162 134h56"/><path d="M374 134h56"/><path d="M580 134h56"/></g>
+<g text-anchor="middle" font-size="17"><text x="85" y="130">Beat Saber</text><text x="85" y="153" font-size="14">映像を描く</text><text x="297" y="130">NVENC</text><text x="297" y="153" font-size="14">映像を圧縮する</text><text x="506" y="130">USB</text><text x="506" y="153" font-size="14">HMD へ送る</text><text x="715" y="130">HMD</text><text x="715" y="153" font-size="14">表示する</text></g>
+<g fill="none" stroke="var(--accent)" stroke-width="2"><path d="M10 78V64h150v14"/><path d="M222 78V64h568v14"/></g>
+<g text-anchor="middle" font-size="15"><text x="10" y="28" text-anchor="start">NalulunaFPS</text><text x="10" y="49" text-anchor="start">FPS Counter などで確認</text><text x="506" y="46">Performance HUD などで確認</text></g>
+<g stroke="currentColor" stroke-width="2" stroke-dasharray="6 6" marker-end="url(#ar-link-flow)"><path d="M297 222v-46"/><path d="M506 222v-46"/></g>
+<g text-anchor="middle" font-size="15"><text x="297" y="244">OBS などと競合する可能性</text><text x="506" y="244">ケーブルやポートの不調</text><text x="506" y="264">他の USB 機器と帯域を共有</text></g>
+</svg></div><ol class="vf"><li class=""><b>Beat Saber</b><span>映像を描く</span></li><li class="bad"><b>NVENC</b><span>映像を圧縮する</span></li><li class="bad"><b>USB</b><span>HMD へ送る</span></li><li class=""><b>HMD</b><span>表示する</span></li></ol><figcaption>赤い枠の2か所が Link で問題が起きやすい箇所。Beat Saber のフレームレートが正常で、NVENC から先に乱れがあれば、Link が原因。</figcaption></figure>
+
+<ol class="steps sec">
+<li id="hud"><details><summary><b>Performance HUD による Link の状態確認<a class="tag" href="contents.html#tag-link">有線 Link</a><a class="tag" href="contents.html#tag-air">Air Link</a></b><span class="w">Link のビットレートとフレームレートをプレイしながら確認する</span></summary><div class="in">
+<p>OculusDebugTool の Performance HUD を使うと、Link の状態を HMD の中で確認できます。</p>
+<div class="sd"><ol>
+<li><code>Windows</code> キー＋<code>R</code> を押し、次の場所を入力して「OK」を押す。<code>C:\Program Files\Meta Horizon\Support\oculus-diagnostics</code></li>
+<li>「OculusDebugTool」を右クリックし、「管理者として実行」を選ぶ。確認の画面が表示されたら「はい」を押す。</li>
+<li><code>HUDs</code> → <code>Visible HUD</code> を <code>Performance</code> にする。</li>
+<li><code>HUDs</code> → <code>Performance HUD</code> の <code>Mode</code> を <code>Oculus Link</code> にする。</li>
+<li>Beat Saber をプレイしながら、映像が次のとおりに伝送されているかを確認する。
+<ul>
+<li>Link のビットレートが設定した値になっているか</li>
+<li>Link のフレームレートが HMD のリフレッシュレートとして設定した値（90 Hz なら 90 fps）になっているか</li>
+<li>HMD の映像に乱れや遅れを感じないか</li>
+</ul>
+</li>
+<li>確認が終わったら、<code>Visible HUD</code> を <code>None</code> に戻す。</li>
+</ol><div><figure class="shot"><a href="../images/link/odt-open.png"><img src="../images/link/odt-open.png" width="1162" height="188" alt="oculus-diagnostics フォルダの OculusDebugTool.exe を右クリックしたメニューで「管理者として実行」を選ぶ" loading="lazy"></a></figure>
+<figure class="shot"><a href="../images/link/odt-hud-1.png"><img src="../images/link/odt-hud-1.png" width="751" height="177" alt="手順3。HUDs の Visible HUD の一覧から Performance を選ぶ" loading="lazy"></a><a href="../images/link/odt-hud-2.png"><img src="../images/link/odt-hud-2.png" width="751" height="348" alt="手順4。Performance HUD の Mode の一覧から Oculus Link を選ぶ" loading="lazy"></a></figure>
+</div></div><p>Link のビットレートとフレームレートがどちらも設定どおりで安定していれば<strong>正常</strong>です。どちらかが設定した値より低い、または大きく変動するなら、次の対処を試します。Link の設定を変えた後の確認にも同じ方法が使えます。</p>
+</div></details></li>
+<li id="p-asw" data-t="link air"><details><summary><b>ASW（Asynchronous Spacewarp）の無効化<a class="tag" href="contents.html#tag-link">有線 Link</a><a class="tag" href="contents.html#tag-air">Air Link</a></b><span class="w">OculusDebugTool で ASW を <strong>Disabled</strong> にする</span></summary><div class="in">
+<p>ASW は Beat Saber の処理が間に合わないときに、足りないフレームを予測した映像で補う機能です。Beat Saber では補間がうまく働かず、<strong>映像の乱れやフレームレートの低下・カクつきの原因</strong>となることが多いです。</p>
+<p>Link を再接続すると ASW が自動で有効になってしまうので、<strong>接続するたびに次の手順を繰り返します。</strong></p>
+<div class="sd"><ol>
+<li>OculusDebugTool を開いている場合は閉じ、Oculus Link か Air Link を接続する。</li>
+<li><code>Windows</code> キー＋<code>R</code> を押し、次の場所を入力して「OK」を押す。<code>C:\Program Files\Meta Horizon\Support\oculus-diagnostics</code></li>
+<li>「OculusDebugTool」を右クリックし、「管理者として実行」を選ぶ。確認の画面が表示されたら「はい」を押す。</li>
+<li><code>Service</code> → <code>(PC) Asynchronous Spacewarp</code> を <code>Disabled</code> にする。</li>
+</ol><div><figure class="shot"><a href="../images/link/odt-asw.png"><img src="../images/link/odt-asw.png" width="752" height="478" alt="OculusDebugTool の画面。Service の (PC) Asynchronous Spacewarp が Disabled になっている" loading="lazy"></a><figcaption>OculusDebugTool で ASW を無効にした画面</figcaption></figure>
+</div></div><div class="refs"><p class="ref"><span>関連</span> <a href="about-asw.html">ASW（Asynchronous Spacewarp）</a></p><p class="ref"><span>関連</span> <a href="mod-stability.html#ocufix">OcuFix（ASW の無効化を自動で行う Mod）</a></p></div></div></details></li>
+<li id="streaming"><details><summary><b>配信ソフトの影響の確認<a class="tag" href="contents.html#tag-link">有線 Link</a><a class="tag" href="contents.html#tag-air">Air Link</a></b><span class="w">配信ソフトを<strong>終了</strong>し、Link の映像が安定するかを確認する</span></summary><div class="in">
+<p>OBS などの配信ソフトも NVENC を使うため、Link と同時に動作させると <strong>Link の映像のエンコードが間に合わなくなる</strong>ことがあります。</p>
+</div></details></li>
+<li id="odt"><details><summary><b>OculusDebugTool による Link の設定<a class="tag" href="contents.html#tag-link">有線 Link</a><a class="tag" href="contents.html#tag-air">Air Link</a></b><span class="w">Link の映像が不安定なら、設定を<strong>1つずつ変えて比べる</strong></span></summary><div class="in">
+<p><code>Service</code> → <code>Oculus Link</code> にある次の設定が Link の安定性に影響します。合う値は PC や接続方法によって違います。</p>
+<table>
+<thead>
+<tr>
+<th>設定</th>
+<th>影響と対処</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>Encode Dynamic Bitrate</code></td>
+<td>有効だと、Beat Saber の映像の動きが多いときだけ一時的に Link の帯域が足りなくなり、HMD の映像が乱れたり遅れたりすることがある。対処：<code>Disabled</code> でビットレートを固定</td>
+</tr>
+<tr>
+<td><code>Encode Bitrate (Mbps)</code></td>
+<td>固定する値。デフォルトの <code>0</code> は自動。USB 3.0 で接続した有線 Link で正常な環境なら、H.264 で 400～450 Mbps 程度を常用できる。画質が十分に感じられるのは H.264 では 350 Mbps 以上、理想としては 400 Mbps 以上（経験上の値）。映像の伝送が不安定な場合：300 Mbps 程度</td>
+</tr>
+<tr>
+<td><code>Video Codec</code></td>
+<td><code>H.264</code> と <code>H.265</code> のうち、映像の伝送が安定するほうを選択。環境による違いあり</td>
+</tr>
+<tr>
+<td><code>Link Sharpening</code></td>
+<td><code>Disabled</code> で負荷を軽減</td>
+</tr>
+<tr>
+<td><code>Sliced Encoding</code></td>
+<td><code>On</code> と <code>Off</code> の比較</td>
+</tr>
+</tbody>
+</table>
+<p>設定を変えた後は次の手順で反映します。</p>
+<ol>
+<li>OculusDebugTool のメニューの「Service」→「Restart Oculus Service」を選ぶ。OVRServer が再起動し、Link の接続が切れる。</li>
+<li>Link を接続し直す。</li>
+<li>Link を再接続すると ASW が自動で有効になってしまうので、<a href="#p-asw">ASW を無効</a>にし直す。</li>
+</ol>
+<p>300 Mbps 程度まで下げても映像の伝送が不安定なら、設定ではなく、<strong>ケーブルや USB ポートに問題がある可能性</strong>があります。</p>
+<figure class="shot"><a href="../images/link/odt-link.png"><img src="../images/link/odt-link.png" width="752" height="330" alt="OculusDebugTool の Oculus Link の設定。Video Codec は H.264、Sliced Encoding は Off、Encode Dynamic Bitrate は Disabled、Encode Bitrate は 450、Link Sharpening は Disabled"></a><figcaption class="refer"><b>参考</b>：yas が使っている設定。デフォルトの値やおすすめの値ではない。USB 3.0 で接続した有線 Link で使用。</figcaption></figure>
+</div></details></li>
+<li id="link-bitrate"><details><summary><b>Link のビットレートの設定<a class="tag" href="contents.html#tag-link">有線 Link</a><a class="tag" href="contents.html#tag-air">Air Link</a></b><span class="w">Link の映像が不安定ならビットレートを<strong>下げる</strong></span></summary><div class="in">
+<div class="sd"><ol>
+<li><code>Windows</code> キー＋<code>R</code> を押し、次の場所を入力して「OK」を押す。<code>C:\Program Files\Meta Horizon\Support\oculus-diagnostics</code></li>
+<li>「OculusDebugTool」を右クリックし、「管理者として実行」を選ぶ。確認の画面が表示されたら「はい」を押す。</li>
+<li><code>Service</code> → <code>Oculus Link</code> → <code>Encode Bitrate (Mbps)</code> に値を入力する。デフォルトの <code>0</code> に戻すと、ビットレートが自動で決まるようになる。</li>
+<li>OculusDebugTool のメニューの「Service」→「Restart Oculus Service」を選ぶ。OVRServer が再起動し、Link の接続が切れる。</li>
+<li>Link を接続し直す。</li>
+<li>Link を再接続すると ASW が自動で有効になってしまうので、<a href="#p-asw">ASW を無効</a>にし直す。</li>
+</ol><div><figure class="shot"><a href="../images/link/odt-names.png"><img src="../images/link/odt-names.png" width="376" height="329" style="max-width:376px" alt="OculusDebugTool の Oculus Link の設定の一覧。Encode Dynamic Bitrate と Encode Bitrate (Mbps) が枠で囲まれている" loading="lazy"></a><figcaption>手順2。値を入力するのは下の枠の「Encode Bitrate (Mbps)」。</figcaption></figure>
+</div></div><p>入力する値は接続方法に合わせて次の目安から選びます（経験上の値）。</p>
+
+<h3 id="bitrate-wired">有線 Link</h3>
+<p>有線 Link のビットレートは 450 Mbps 程度が実用上の上限で、超えると映像の伝送が不安定になることがあります。<strong>300～450 Mbps</strong> がおすすめで、まずビットレートを 300 Mbps 程度にし、HMD の映像が乱れないかを確認します。</p>
+<p>映像の伝送が安定するなら、ビットレートを H.264 では 350 Mbps 以上、理想としては 400 Mbps 以上にすると、画質も十分に感じられます。</p>
+
+<h3 id="bitrate-air">Air Link</h3>
+<p>Air Link のビットレートが高すぎると映像の伝送が間に合わず、HMD の映像が乱れることがあります。Air Link のビットレートは電波環境が良好でも <strong>200 Mbps 程度</strong>が実用上の上限です。</p>
+</div></details></li>
+<li id="usb-test"><details><summary><b>USBテストによる帯域の確認<a class="tag" href="contents.html#tag-link">有線 Link</a></b><span class="w">Quest が <strong>USB 3</strong> で接続され、速度が足りているかを確認する</span></summary><div class="in">
+<p>PC の Meta Horizon Link アプリにある「USBテスト」で Link ケーブルと USB ポートが実際に出せる速度を測れます。</p>
+<div class="sd"><ol>
+<li>Quest を Link ケーブルで PC につなぎ、Meta Horizon Link の「デバイス」を開く。</li>
+<li>一覧からつないだ Quest を選ぶ。</li>
+<li>右に開いた画面を下へスクロールし、「USBテスト」を選ぶ。</li>
+<li>接続のテストを実行し、USB の種類（USB 2 か USB 3）と速度を確認する。</li>
+</ol><div><figure class="shot"><a href="../images/link/mhl-search.png"><img src="../images/link/mhl-search.png" width="1178" height="236" style="max-width:640px" alt="スタートメニューで「meta horizon link」を検索し、「Meta Horizon Link」のアプリが表示されている" loading="lazy"></a><a href="../images/link/link-usb-1.png"><img src="../images/link/link-usb-1.png" width="1180" height="486" alt="手順1と2。Meta Horizon Link の左のメニューで「デバイス」を選び、一覧から Quest を選ぶ" loading="lazy"></a><a href="../images/link/link-usb-2.png"><img src="../images/link/link-usb-2.png" width="436" height="348" style="max-width:436px" alt="手順3。右に開いた画面を下へスクロールし、「設定とサポート」の「USBテスト」を選ぶ" loading="lazy"></a></figure>
+</div></div><div class="tool" id="uj"><label class="t" for="uj-v">USBテストの結果を判定する</label>
+<div class="row"><input id="uj-v" inputmode="decimal" autocomplete="off" placeholder="例 2.3" maxlength="6"><select id="uj-u" aria-label="単位"><option>Gbps</option><option>Mbps</option></select></div>
+<div class="sc"><i style="left:0;width:35.4%;background:var(--bad)"></i><i style="left:35.4%;width:37%;background:var(--warn)"></i><i style="left:72.4%;width:27.6%;background:var(--good)"></i><b id="uj-p" hidden></b></div><div class="lb"><span style="left:35.4%">400 Mbps</span><span style="left:72.4%">1.7 Gbps</span></div>
+<output id="uj-o" for="uj-v uj-u">赤い範囲：USB 2.0 で認識されている場合の速度</output></div>
+<table>
+<thead>
+<tr>
+<th>結果</th>
+<th>判断</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>USB 3 で 2 Gbps 前後かそれ以上</td>
+<td>USB 3.0 として正常な範囲。Link の帯域は足りている</td>
+</tr>
+<tr>
+<td>USB 3 だが、2 Gbps を大きく下回る</td>
+<td>ケーブルかポートで速度が落ちている可能性がある。1つずつ替えて測り直す</td>
+</tr>
+<tr>
+<td>USB 2 で 300 Mbps 前後</td>
+<td>USB 2.0 で認識されている。Link のビットレートを上げられず、帯域不足が起こりやすい。<a href="#cable">ケーブルと USB ポート</a>を確認する</td>
+</tr>
+</tbody>
+</table>
+<aside class="nb info"><span class="ic" role="img" aria-label="情報"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 11v6M12 7v.1"/></svg></span><div><p>USB 3.0 の理論上の速度は 5 Gbps ですが、このテストの結果は 2～3 Gbps 程度になることが多いです。Meta はカラーパススルーを使う開発者向けに 2 Gbps 以上を求めています。</p></div></aside>
+<p>テストで分かるのは測った時点の速度なので、プレイしている間の安定性は <a href="#hud">Performance HUD</a> で確認します。</p>
+</div></details></li>
+<li id="cable"><details><summary><b>ケーブルと USB ポートの確認<a class="tag" href="contents.html#tag-link">有線 Link</a></b><span class="w">USB ポートとケーブルを<strong>替え</strong>、Link の映像が安定するかを確認する</span></summary><div class="in">
+<ol>
+<li><strong>USB 3.0 で認識されているか。</strong> <a href="#usb-test">USBテスト</a>で確認できる。Link ケーブルでつないだ Quest は本来 USB 3.0（USB 3.2 Gen 1）で認識される。Quest が USB 2.0 で認識されていると <strong>Link の帯域不足が非常に起こりやすく</strong>なる。USB 2.0 の最高速度は理論上 480 Mbps だが、実際には 200～300 Mbps 程度しか出ないこともある。</li>
+<li><strong>他の USB 機器と同じ系統につながっていないか。</strong> 同じハブやルートハブに他の USB 機器もつながっていると、帯域を共有するため、Quest に使える帯域が足りなくなることがある。他の機器とは別の系統のポートにつなぎ、Link の映像が安定するかを確認する。</li>
+<li><strong>ケーブルに不調がないか。</strong> ケーブルの不調で十分な速度が出ないことがある。別の Link ケーブルに替えると、元のケーブルが原因かどうかを確認できる。</li>
+</ol>
+<style>.bw{display:grid;grid-template-columns:minmax(0,1fr);gap:14px}.bw p{margin:0 0 4px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;max-width:none}.bw div div{height:14px;background:var(--line);position:relative}.bw i{position:absolute;inset:0 auto 0 0;background:var(--accent)}.bw i.w{background:var(--bad)}</style>
+<figure><div class="bw"><div><p><span>映像に使いたいビットレート</span><span>300～450 Mbps</span></p><div><i style="left:60%;width:30%"></i></div></div><div><p><span>USB 2.0 で実際に出る速度の例</span><span>200～300 Mbps</span></p><div><i class="w" style="left:40%;width:20%"></i></div></div><div><p><span>USB 2.0 の理論上の最高速度</span><span>480 Mbps</span></p><div><i class="w" style="width:96%;opacity:.45"></i></div></div></div><figcaption>横幅全体：500 Mbps。USB 2.0 で認識されている場合は必要なビットレートに対して速度不足の可能性。</figcaption></figure>
+<div class="refs"><p class="ref"><span>関連</span> <a href="usb.html">USB ポートの系統の見分け方</a></p></div></div></details></li>
+</ol>
+
+<section class="next"><h2>解決しない場合</h2><ul><li><a href="freeze.html"><span>音とトラッキングは正常なのに映像だけが止まる</span><b>HMD の映像だけが突然固まる問題</b></a></li><li><a href="performance.html"><span>Beat Saber のフレームレート自体が低い</span><b>パフォーマンスの問題</b></a></li><li><a href="usb.html"><span>ほかの USB 機器と同じ系統につながっているかを調べる</span><b>USB ポートの系統の見分け方</b></a></li></ul></section>
+<p class="back"><a href="performance.html">「パフォーマンスの問題」に戻る</a><a href="../index.html#symptoms">症状別の対処手順などに戻る</a></p>
+</main></div><nav class="low" aria-label="画面下の移動"><button type="button" data-search>検索</button><button type="button" data-toc>目次</button><a href="navi.html">クイックガイド</a></nav>
+<footer class="ft"><p>yas の個人的な知識や情報をまとめているサイトです。Beat Saber の公式とは一切関係ありません。</p></footer>
+<script src="../assets/app.js"></script>
+</body>
+</html>

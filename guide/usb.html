@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>USB ポートの系統の見分け方｜Beat Saber 野良ナレッジベース</title>
+<meta name="description" content="ルートハブとハブチップの違いと Quest をつなぐポートの選び方。Z790 LiveMixer のブロック図による例。">
+<meta property="og:type" content="article">
+<meta property="og:title" content="USB ポートの系統の見分け方｜Beat Saber 野良ナレッジベース">
+<meta property="og:description" content="ルートハブとハブチップの違いと Quest をつなぐポートの選び方。Z790 LiveMixer のブロック図による例。">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&amp;display=swap">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header class="bar"><div><a href="../index.html">Beat Saber 野良ナレッジベース</a><nav aria-label="サイト"><a href="navi.html">クイックガイド</a><button type="button" class="sb" data-search>検索</button><a href="../index.html#symptoms">症状別の対処手順など</a><a href="contents.html">索引</a></nav></div></header>
+<div class="wrap">
+<details class="menu"><summary>目次</summary><details class="ng"><summary>重い・カクつく・映像が乱れる</summary><ol><li><div class="ni"><a href="performance.html">パフォーマンスの問題</a><button type="button" class="tg" aria-expanded="false" aria-label="「パフォーマンスの問題」の節の一覧"></button></div><ol hidden><li><a href="performance.html#first">すぐ確認できること</a></li><li><a href="performance.html#isolate">原因の切り分け</a></li><li><a href="performance.html#more">その他の軽量化方法</a></li></ol></li><li><div class="ni"><a href="fps.html">フレームレートの確認方法</a><button type="button" class="tg" aria-expanded="false" aria-label="「フレームレートの確認方法」の節の一覧"></button></div><ol hidden><li><a href="fps.html#fps-mods">フレームレートを表示する Mod</a></li><li><a href="fps.html#fps-result">フレームレートから疑う対象</a></li><li><a href="fps.html#fps-feel">見え方と操作の感覚から疑う対象</a></li></ol></li><li><div class="ni"><a href="link.html">Oculus Link の問題</a><button type="button" class="tg" aria-expanded="false" aria-label="「Oculus Link の問題」の節の一覧"></button></div><ol hidden><li><a href="link.html#hud">Performance HUD での確認</a></li><li><a href="link.html#streaming">配信ソフトの影響の確認</a></li><li><a href="link.html#odt">OculusDebugTool での設定</a></li><li><a href="link.html#link-bitrate">Link のビットレートの設定</a></li><li><a href="link.html#usb-test">USBテスト</a></li><li><a href="link.html#cable">ケーブルと USB ポートの確認</a></li></ol></li><li><div class="ni"><a href="freeze.html">HMD の映像だけが固まる問題</a><button type="button" class="tg" aria-expanded="false" aria-label="「HMD の映像だけが固まる問題」の節の一覧"></button></div><ol hidden><li><a href="freeze.html#freeze-range">詳細情報：不具合の起きるバージョン</a></li><li><a href="freeze.html#driver-version">NVIDIA ドライバーのバージョンの確認方法</a></li></ol></li></ol></details><details class="ng"><summary>Mod や譜面の問題</summary><ol><li><div class="ni"><a href="known-issues.html">既知の問題</a><button type="button" class="tg" aria-expanded="false" aria-label="「既知の問題」の節の一覧"></button></div><ol hidden><li><a href="known-issues.html#fakewall">FakeWall を使った譜面が正常にプレイできない</a></li><li><a href="known-issues.html#saber-frame">セイバーの表示位置が1フレーム分遅れる</a></li><li><a href="known-issues.html#underswing">トラッキングの不具合でスイング角度が狂う</a></li><li><a href="known-issues.html#ne-me">NoodleExtensions と MappingExtensions が衝突する</a></li><li><a href="known-issues.html#playlist-manager">PlaylistManager が Mod の一覧に見当たらない</a></li></ol></li><li><div class="ni"><a href="cases.html">事例集</a><button type="button" class="tg" aria-expanded="false" aria-label="「事例集」の節の一覧"></button></div><ol hidden><li><a href="cases.html#ppp-hitbloq">譜面の開始時に画面が暗転したまま止まる</a></li></ol></li></ol></details><details class="ng"><summary>セイバーやトラッキング</summary><ol><li><div class="ni"><a href="tracking.html">トラッキングの問題</a><button type="button" class="tg" aria-expanded="false" aria-label="「トラッキングの問題」の節の一覧"></button></div><ol hidden><li><a href="tracking.html#tracking-quick">セイバーが飛ぶ・止まる・震える</a></li><li><a href="tracking.html#ir-reflect">赤外線を反射しやすいもの</a></li><li><a href="tracking.html#saber-lag">セイバーが遅れる・引っかかる</a></li><li><a href="tracking.html#saber-offset">セイバーの位置や角度が変わった</a></li><li><a href="tracking.html#guardian">ガーディアンや空間が頻繁にずれる</a></li><li><a href="tracking.html#radio">電波や磁場の影響を受けている場合</a></li></ol></li><li><div class="ni"><a href="trackers.html">トラッカーの問題</a><button type="button" class="tg" aria-expanded="false" aria-label="「トラッカーの問題」の節の一覧"></button></div><ol hidden><li><a href="trackers.html#tr-quick">ずれ方による原因の切り分け</a></li><li><a href="trackers.html#tr-base">Base Station の配置</a></li><li><a href="trackers.html#tr-geometry">位置や姿勢を決めにくい場所</a></li><li><a href="trackers.html#tr-angle">トラッカーの向きと付け方</a></li><li><a href="trackers.html#tr-tools">乱れを計測するソフト</a></li><li><a href="trackers.html#tr-calib">Quest とトラッカーの座標合わせ</a></li><li><a href="trackers.html#vive-tracker">ドングルの数とつなぎ方</a></li></ol></li></ol></details><details class="ng"><summary>音</summary><ol><li><div class="ni"><a href="audio.html">音声の問題</a><button type="button" class="tg" aria-expanded="false" aria-label="「音声の問題」の節の一覧"></button></div><ol hidden><li><a href="audio.html#audio-check">音声機器、音声遅延、フレームレートの確認</a></li><li><a href="audio.html#audio-isolate">原因の切り分け</a></li></ol></li></ol></details><details class="ng"><summary>設定と Mod</summary><ol><li><div class="ni"><a href="windows.html">Windows の設定</a><button type="button" class="tg" aria-expanded="false" aria-label="「Windows の設定」の節の一覧"></button></div><ol hidden><li><a href="windows.html#power-plan">電源プラン</a></li><li><a href="windows.html#game-mode">ゲームモード</a></li><li><a href="windows.html#recording">録画機能</a></li><li><a href="windows.html#game-bar">Game Bar</a></li><li><a href="windows.html#monitor-rate">モニターのリフレッシュレート</a></li></ol></li><li><div class="ni"><a href="nvidia.html">NVIDIA の設定</a><button type="button" class="tg" aria-expanded="false" aria-label="「NVIDIA の設定」の節の一覧"></button></div><ol hidden><li><a href="nvidia.html#nv-power">電源管理モード</a></li><li><a href="nvidia.html#shadowplay">ShadowPlay など</a></li><li><a href="nvidia.html#nv-broadcast">NVIDIA Broadcast</a></li></ol></li><li><div class="ni"><a href="vr-settings.html">Link と SteamVR の設定</a><button type="button" class="tg" aria-expanded="false" aria-label="「Link と SteamVR の設定」の節の一覧"></button></div><ol hidden><li><a href="vr-settings.html#asw">ASW の無効化</a></li><li><a href="vr-settings.html#mhl-resolution">HMD の解像度</a></li><li><a href="vr-settings.html#hmd-refresh">HMD のリフレッシュレート</a></li><li><a href="vr-settings.html#steamvr">SteamVR の解像度</a></li></ol></li><li><div class="ni"><a href="mod-settings.html">Mod とアバターの設定</a><button type="button" class="tg" aria-expanded="false" aria-label="「Mod とアバターの設定」の節の一覧"></button></div><ol hidden><li><a href="mod-settings.html#lipsync">リップシンクの非同期処理</a></li><li><a href="mod-settings.html#nalu-light">NalulunaAvatars の軽量化</a></li><li><a href="mod-settings.html#avatar-heavy">アバター自体の軽量化</a></li><li><a href="mod-settings.html#anti-alias">アンチエイリアス設定</a></li></ol></li><li><div class="ni"><a href="mod-stability.html">Mod による安定化と軽量化</a><button type="button" class="tg" aria-expanded="false" aria-label="「Mod による安定化と軽量化」の節の一覧"></button></div><ol hidden><li><a href="mod-stability.html#tuning-mods">軽量化・安定化に役立つ Mod</a></li><li><a href="mod-stability.html#heavy-mods">負荷の原因になりやすい Mod</a></li></ol></li></ol></details><details class="ng" open><summary>やり方</summary><ol><li><div class="ni"><a href="howto.html">操作のやり方</a><button type="button" class="tg" aria-expanded="false" aria-label="「操作のやり方」の節の一覧"></button></div><ol hidden><li><a href="howto.html#open-odt">OculusDebugTool の開き方</a></li><li><a href="howto.html#apply-link">Link の設定の反映</a></li><li><a href="howto.html#open-graphics">「グラフィック設定」の開き方</a></li><li><a href="howto.html#open-settings">Windows の「設定」の開き方</a></li><li><a href="howto.html#find-mod">原因の Mod の特定</a></li></ol></li><li class=now><div class="ni"><a href="usb.html" aria-current=page>USB ポートの系統</a><button type="button" class="tg" aria-expanded="true" aria-label="「USB ポートの系統」の節の一覧"></button></div><ol><li><a href="#usb-example">Z790 LiveMixer の例</a></li><li><a href="#usb-check">自分の PC で確認する方法</a></li></ol></li></ol></details><details class="ng"><summary>記事</summary><ol><li><div class="ni"><a href="about-asw.html">ASW</a><button type="button" class="tg" aria-expanded="false" aria-label="「ASW」の節の一覧"></button></div><ol hidden><li><a href="about-asw.html#asw-flow">ASW の仕組み</a></li><li><a href="about-asw.html#asw-weak">ASW が苦手な映像</a></li><li><a href="about-asw.html#asw-harm">Beat Saber で問題となる理由</a></li><li><a href="about-asw.html#asw-check">ASW が働いているかの見分け方</a></li><li><a href="about-asw.html#asw-values">OculusDebugTool で選べる値</a></li></ol></li><li><div class="ni"><a href="latency.html">遅延の変動が困る理由</a></div></li><li><div class="ni"><a href="headsets.html">Quest の機種ごとの違い</a><button type="button" class="tg" aria-expanded="false" aria-label="「Quest の機種ごとの違い」の節の一覧"></button></div><ol hidden><li><a href="headsets.html#hs-load">描画の負荷</a></li><li><a href="headsets.html#hs-tracking">トラッキング</a></li><li><a href="headsets.html#hs-audio">音声</a></li><li><a href="headsets.html#hs-wifi">無線 LAN と Air Link</a></li><li><a href="headsets.html#hs-q2">Quest 2 のソフトウェア更新</a></li></ol></li></ol></details></details>
+<nav class="rail" aria-label="目次"><details class="ng"><summary>重い・カクつく・映像が乱れる</summary><ol><li><div class="ni"><a href="performance.html">パフォーマンスの問題</a><button type="button" class="tg" aria-expanded="false" aria-label="「パフォーマンスの問題」の節の一覧"></button></div><ol hidden><li><a href="performance.html#first">すぐ確認できること</a></li><li><a href="performance.html#isolate">原因の切り分け</a></li><li><a href="performance.html#more">その他の軽量化方法</a></li></ol></li><li><div class="ni"><a href="fps.html">フレームレートの確認方法</a><button type="button" class="tg" aria-expanded="false" aria-label="「フレームレートの確認方法」の節の一覧"></button></div><ol hidden><li><a href="fps.html#fps-mods">フレームレートを表示する Mod</a></li><li><a href="fps.html#fps-result">フレームレートから疑う対象</a></li><li><a href="fps.html#fps-feel">見え方と操作の感覚から疑う対象</a></li></ol></li><li><div class="ni"><a href="link.html">Oculus Link の問題</a><button type="button" class="tg" aria-expanded="false" aria-label="「Oculus Link の問題」の節の一覧"></button></div><ol hidden><li><a href="link.html#hud">Performance HUD での確認</a></li><li><a href="link.html#streaming">配信ソフトの影響の確認</a></li><li><a href="link.html#odt">OculusDebugTool での設定</a></li><li><a href="link.html#link-bitrate">Link のビットレートの設定</a></li><li><a href="link.html#usb-test">USBテスト</a></li><li><a href="link.html#cable">ケーブルと USB ポートの確認</a></li></ol></li><li><div class="ni"><a href="freeze.html">HMD の映像だけが固まる問題</a><button type="button" class="tg" aria-expanded="false" aria-label="「HMD の映像だけが固まる問題」の節の一覧"></button></div><ol hidden><li><a href="freeze.html#freeze-range">詳細情報：不具合の起きるバージョン</a></li><li><a href="freeze.html#driver-version">NVIDIA ドライバーのバージョンの確認方法</a></li></ol></li></ol></details><details class="ng"><summary>Mod や譜面の問題</summary><ol><li><div class="ni"><a href="known-issues.html">既知の問題</a><button type="button" class="tg" aria-expanded="false" aria-label="「既知の問題」の節の一覧"></button></div><ol hidden><li><a href="known-issues.html#fakewall">FakeWall を使った譜面が正常にプレイできない</a></li><li><a href="known-issues.html#saber-frame">セイバーの表示位置が1フレーム分遅れる</a></li><li><a href="known-issues.html#underswing">トラッキングの不具合でスイング角度が狂う</a></li><li><a href="known-issues.html#ne-me">NoodleExtensions と MappingExtensions が衝突する</a></li><li><a href="known-issues.html#playlist-manager">PlaylistManager が Mod の一覧に見当たらない</a></li></ol></li><li><div class="ni"><a href="cases.html">事例集</a><button type="button" class="tg" aria-expanded="false" aria-label="「事例集」の節の一覧"></button></div><ol hidden><li><a href="cases.html#ppp-hitbloq">譜面の開始時に画面が暗転したまま止まる</a></li></ol></li></ol></details><details class="ng"><summary>セイバーやトラッキング</summary><ol><li><div class="ni"><a href="tracking.html">トラッキングの問題</a><button type="button" class="tg" aria-expanded="false" aria-label="「トラッキングの問題」の節の一覧"></button></div><ol hidden><li><a href="tracking.html#tracking-quick">セイバーが飛ぶ・止まる・震える</a></li><li><a href="tracking.html#ir-reflect">赤外線を反射しやすいもの</a></li><li><a href="tracking.html#saber-lag">セイバーが遅れる・引っかかる</a></li><li><a href="tracking.html#saber-offset">セイバーの位置や角度が変わった</a></li><li><a href="tracking.html#guardian">ガーディアンや空間が頻繁にずれる</a></li><li><a href="tracking.html#radio">電波や磁場の影響を受けている場合</a></li></ol></li><li><div class="ni"><a href="trackers.html">トラッカーの問題</a><button type="button" class="tg" aria-expanded="false" aria-label="「トラッカーの問題」の節の一覧"></button></div><ol hidden><li><a href="trackers.html#tr-quick">ずれ方による原因の切り分け</a></li><li><a href="trackers.html#tr-base">Base Station の配置</a></li><li><a href="trackers.html#tr-geometry">位置や姿勢を決めにくい場所</a></li><li><a href="trackers.html#tr-angle">トラッカーの向きと付け方</a></li><li><a href="trackers.html#tr-tools">乱れを計測するソフト</a></li><li><a href="trackers.html#tr-calib">Quest とトラッカーの座標合わせ</a></li><li><a href="trackers.html#vive-tracker">ドングルの数とつなぎ方</a></li></ol></li></ol></details><details class="ng"><summary>音</summary><ol><li><div class="ni"><a href="audio.html">音声の問題</a><button type="button" class="tg" aria-expanded="false" aria-label="「音声の問題」の節の一覧"></button></div><ol hidden><li><a href="audio.html#audio-check">音声機器、音声遅延、フレームレートの確認</a></li><li><a href="audio.html#audio-isolate">原因の切り分け</a></li></ol></li></ol></details><details class="ng"><summary>設定と Mod</summary><ol><li><div class="ni"><a href="windows.html">Windows の設定</a><button type="button" class="tg" aria-expanded="false" aria-label="「Windows の設定」の節の一覧"></button></div><ol hidden><li><a href="windows.html#power-plan">電源プラン</a></li><li><a href="windows.html#game-mode">ゲームモード</a></li><li><a href="windows.html#recording">録画機能</a></li><li><a href="windows.html#game-bar">Game Bar</a></li><li><a href="windows.html#monitor-rate">モニターのリフレッシュレート</a></li></ol></li><li><div class="ni"><a href="nvidia.html">NVIDIA の設定</a><button type="button" class="tg" aria-expanded="false" aria-label="「NVIDIA の設定」の節の一覧"></button></div><ol hidden><li><a href="nvidia.html#nv-power">電源管理モード</a></li><li><a href="nvidia.html#shadowplay">ShadowPlay など</a></li><li><a href="nvidia.html#nv-broadcast">NVIDIA Broadcast</a></li></ol></li><li><div class="ni"><a href="vr-settings.html">Link と SteamVR の設定</a><button type="button" class="tg" aria-expanded="false" aria-label="「Link と SteamVR の設定」の節の一覧"></button></div><ol hidden><li><a href="vr-settings.html#asw">ASW の無効化</a></li><li><a href="vr-settings.html#mhl-resolution">HMD の解像度</a></li><li><a href="vr-settings.html#hmd-refresh">HMD のリフレッシュレート</a></li><li><a href="vr-settings.html#steamvr">SteamVR の解像度</a></li></ol></li><li><div class="ni"><a href="mod-settings.html">Mod とアバターの設定</a><button type="button" class="tg" aria-expanded="false" aria-label="「Mod とアバターの設定」の節の一覧"></button></div><ol hidden><li><a href="mod-settings.html#lipsync">リップシンクの非同期処理</a></li><li><a href="mod-settings.html#nalu-light">NalulunaAvatars の軽量化</a></li><li><a href="mod-settings.html#avatar-heavy">アバター自体の軽量化</a></li><li><a href="mod-settings.html#anti-alias">アンチエイリアス設定</a></li></ol></li><li><div class="ni"><a href="mod-stability.html">Mod による安定化と軽量化</a><button type="button" class="tg" aria-expanded="false" aria-label="「Mod による安定化と軽量化」の節の一覧"></button></div><ol hidden><li><a href="mod-stability.html#tuning-mods">軽量化・安定化に役立つ Mod</a></li><li><a href="mod-stability.html#heavy-mods">負荷の原因になりやすい Mod</a></li></ol></li></ol></details><details class="ng" open><summary>やり方</summary><ol><li><div class="ni"><a href="howto.html">操作のやり方</a><button type="button" class="tg" aria-expanded="false" aria-label="「操作のやり方」の節の一覧"></button></div><ol hidden><li><a href="howto.html#open-odt">OculusDebugTool の開き方</a></li><li><a href="howto.html#apply-link">Link の設定の反映</a></li><li><a href="howto.html#open-graphics">「グラフィック設定」の開き方</a></li><li><a href="howto.html#open-settings">Windows の「設定」の開き方</a></li><li><a href="howto.html#find-mod">原因の Mod の特定</a></li></ol></li><li class=now><div class="ni"><a href="usb.html" aria-current=page>USB ポートの系統</a><button type="button" class="tg" aria-expanded="true" aria-label="「USB ポートの系統」の節の一覧"></button></div><ol><li><a href="#usb-example">Z790 LiveMixer の例</a></li><li><a href="#usb-check">自分の PC で確認する方法</a></li></ol></li></ol></details><details class="ng"><summary>記事</summary><ol><li><div class="ni"><a href="about-asw.html">ASW</a><button type="button" class="tg" aria-expanded="false" aria-label="「ASW」の節の一覧"></button></div><ol hidden><li><a href="about-asw.html#asw-flow">ASW の仕組み</a></li><li><a href="about-asw.html#asw-weak">ASW が苦手な映像</a></li><li><a href="about-asw.html#asw-harm">Beat Saber で問題となる理由</a></li><li><a href="about-asw.html#asw-check">ASW が働いているかの見分け方</a></li><li><a href="about-asw.html#asw-values">OculusDebugTool で選べる値</a></li></ol></li><li><div class="ni"><a href="latency.html">遅延の変動が困る理由</a></div></li><li><div class="ni"><a href="headsets.html">Quest の機種ごとの違い</a><button type="button" class="tg" aria-expanded="false" aria-label="「Quest の機種ごとの違い」の節の一覧"></button></div><ol hidden><li><a href="headsets.html#hs-load">描画の負荷</a></li><li><a href="headsets.html#hs-tracking">トラッキング</a></li><li><a href="headsets.html#hs-audio">音声</a></li><li><a href="headsets.html#hs-wifi">無線 LAN と Air Link</a></li><li><a href="headsets.html#hs-q2">Quest 2 のソフトウェア更新</a></li></ol></li></ol></details></nav>
+<main>
+<p class="crumb"><a href="../index.html">トップ</a><span aria-hidden="true">›</span><span>やり方</span></p>
+<h1 id="usb">USB ポートの系統の見分け方</h1>
+<p>PC の USB ポートは見た目が同じでも<strong>内部のつながり方が違います</strong>。つながり方を決めているのは次の3つです。</p>
+<ul>
+<li><strong>USB コントローラー</strong>：USB の通信を制御する回路です。チップセットに内蔵されているほか、マザーボードに別のチップとして載っていることもあります。</li>
+<li><strong>ルートハブ</strong>：USB コントローラーに含まれる、すべての USB 機器の接続の起点です。コントローラーが2つあれば、ルートハブも2つあります。</li>
+<li><strong>ハブチップ</strong>：1本の接続を複数のポートに分けるチップです。働きは市販の USB ハブと同じで、つながったポート全体で上流の1本分の帯域を共有します。</li>
+</ul>
+
+<h2 id="usb-example">Z790 LiveMixer の例</h2>
+<p>ASRock の Z790 LiveMixer は背面に14個、前面用に9個の USB ポートを持つマザーボードです。各ポートのつながり方は<a href="https://download.asrock.com/Manual/Z790%20LiveMixer.pdf#page=14">マニュアル</a>の10ページにある「1.5 Block Diagram」に載っています。</p>
+<figure><div class="scroll"><svg viewBox="0 0 800 526" role="img" aria-label="Z790 LiveMixer の USB の接続図。背面の Gen2 と Gen1 の7個と前面の Type-C は Z790 に直結。前面の Gen1 4個は ASM1074 を、USB 2.0 の8個は GL852G を経由する。背面の USB 3.0 と USB 2.0 の1個ずつは ASM3042 につながる">
+<g fill="none" stroke-width="3"><path stroke="var(--accent)" d="M170 50H540"/><path stroke="var(--accent)" d="M170 102H540"/><path stroke="var(--accent)" d="M170 154H540"/><path stroke="var(--accent)" d="M170 206H540"/><path stroke="var(--mute)" stroke-dasharray="7 5" d="M170 258H540"/><path stroke="var(--bad)" d="M170 310H270"/><path stroke="var(--bad)" d="M410 310H540M440 301H540M440 319H540M440 301V319" stroke-width="2"/><path stroke="var(--mute)" stroke-dasharray="7 5" d="M170 362H270"/><path stroke="var(--mute)" stroke-dasharray="7 5" d="M410 362H540M440 353H540M440 371H540M440 353V371" stroke-width="2"/><path stroke="var(--link)" d="M170 440H540"/><path stroke="var(--mute)" stroke-dasharray="7 5" d="M170 492H540"/><path stroke="var(--mute)" d="M92 386V416"/></g><g fill="none" stroke="currentColor" stroke-width="1.5"><rect x="540" y="31" width="245" height="38" rx="4"/><rect x="540" y="83" width="245" height="38" rx="4"/><rect x="540" y="135" width="245" height="38" rx="4"/><rect x="540" y="187" width="245" height="38" rx="4"/><rect x="540" y="239" width="245" height="38" rx="4"/><rect x="270" y="291" width="140" height="38" rx="4"/><rect x="540" y="291" width="245" height="38" rx="4"/><rect x="270" y="343" width="140" height="38" rx="4"/><rect x="540" y="343" width="245" height="38" rx="4"/><rect x="540" y="421" width="245" height="38" rx="4"/><rect x="540" y="473" width="245" height="38" rx="4"/><rect x="15" y="26" width="155" height="360" rx="4"/><rect x="15" y="416" width="155" height="100" rx="4"/></g><g font-size="15"><text x="662" y="56" text-anchor="middle">背面 Gen2 Type-C ×2</text><text x="220" y="40" text-anchor="middle" font-size="14">10 Gbps</text><text x="662" y="108" text-anchor="middle">背面 Gen2 Type-A ×2</text><text x="220" y="92" text-anchor="middle" font-size="14">10 Gbps</text><text x="662" y="160" text-anchor="middle">背面 Gen1 Type-A ×3</text><text x="220" y="144" text-anchor="middle" font-size="14">5 Gbps</text><text x="662" y="212" text-anchor="middle">前面 Gen2x2 Type-C ×1</text><text x="220" y="196" text-anchor="middle" font-size="14">20 Gbps</text><text x="662" y="264" text-anchor="middle">背面 USB 2.0 ×1</text><text x="220" y="248" text-anchor="middle" font-size="14">480 Mbps</text><text x="340" y="316" text-anchor="middle" font-weight="700">ASM1074</text><text x="662" y="316" text-anchor="middle">前面 Gen1 Type-A ×4</text><text x="220" y="300" text-anchor="middle" font-size="14">5 Gbps</text><text x="340" y="368" text-anchor="middle" font-weight="700">GL852G ×2</text><text x="662" y="368" text-anchor="middle">背面・前面 USB 2.0 ×4 ずつ</text><text x="220" y="352" text-anchor="middle" font-size="14">480 Mbps</text><text x="662" y="446" text-anchor="middle">背面 USB 3.0 ×1</text><text x="662" y="498" text-anchor="middle">背面 USB 2.0 ×1</text><text x="92" y="194" text-anchor="middle" font-weight="700" font-size="18">Z790</text><text x="92" y="220" text-anchor="middle">ルートハブ 1</text><text x="92" y="458" text-anchor="middle" font-weight="700" font-size="18">ASM3042</text><text x="92" y="482" text-anchor="middle">ルートハブ 2</text><text x="92" y="16" text-anchor="middle" font-size="14">コントローラー</text><text x="340" y="16" text-anchor="middle" font-size="14">ハブチップ</text><text x="662" y="16" text-anchor="middle" font-size="14">ポート</text></g></svg></div><figcaption>ASRock のマニュアルのブロック図から USB の部分だけを抜き出して描き直した図。緑は USB 3.2 の直結、赤は帯域を共有する USB 3.2、青は別のルートハブにつながる USB 3.0、灰の点線は USB 2.0。</figcaption></figure>
+<table>
+<thead>
+<tr>
+<th>系統</th>
+<th>ポート</th>
+<th>上流の速度</th>
+<th>Quest をつなぐとき</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-h="
+
+系統">Z790 に直結</td>
+<td data-h="ポート">背面の USB 3.2 Gen2 Type-C 2個（USB32_TC1、TC2）</td>
+<td data-h="上流の速度">10 Gbps</td>
+<td data-h="Quest をつなぐとき"><strong>最初の候補</strong></td>
+</tr>
+<tr>
+<td data-h="
+
+系統">Z790 に直結</td>
+<td data-h="ポート">背面の USB 3.2 Gen2 Type-A 2個（USB32_1、USB32_6）</td>
+<td data-h="上流の速度">10 Gbps</td>
+<td data-h="Quest をつなぐとき"><strong>最初の候補</strong></td>
+</tr>
+<tr>
+<td data-h="
+
+系統">Z790 に直結</td>
+<td data-h="ポート">背面の USB 3.2 Gen1 Type-A 3個</td>
+<td data-h="上流の速度">5 Gbps</td>
+<td data-h="Quest をつなぐとき">候補</td>
+</tr>
+<tr>
+<td data-h="
+
+系統">Z790 に直結</td>
+<td data-h="ポート">前面用の USB 3.2 Gen2x2 Type-C 1個</td>
+<td data-h="上流の速度">20 Gbps</td>
+<td data-h="Quest をつなぐとき">候補。ケース側の端子や配線の影響を受けることがある</td>
+</tr>
+<tr>
+<td data-h="
+
+系統">ASM3042（別のコントローラー）</td>
+<td data-h="ポート">背面の USB 3.0 1個、USB 2.0 1個</td>
+<td data-h="上流の速度">PCIe Gen3 x1</td>
+<td data-h="Quest をつなぐとき">USB 3.0 のほうは Z790 側で不安定なときの候補</td>
+</tr>
+<tr>
+<td data-h="
+
+系統">ASM1074（ハブチップ）</td>
+<td data-h="ポート">前面用の USB 3.2 Gen1 Type-A 4個</td>
+<td data-h="上流の速度">4個の合計で 5 Gbps</td>
+<td data-h="Quest をつなぐとき">他の USB 3.0 機器と一緒に使うと Quest に使える帯域が足りなくなることがある</td>
+</tr>
+<tr>
+<td data-h="
+
+系統">GL852G（ハブチップ）2個</td>
+<td data-h="ポート">背面の USB 2.0 4個、前面用の USB 2.0 4個</td>
+<td data-h="上流の速度">480 Mbps</td>
+<td data-h="Quest をつなぐとき">Link に必要な帯域が足りないため向かない</td>
+</tr>
+<tr>
+<td data-h="
+
+系統">Z790 に直結</td>
+<td data-h="ポート">背面の USB 2.0 1個</td>
+<td data-h="上流の速度">480 Mbps</td>
+<td data-h="Quest をつなぐとき">Link に必要な帯域が足りないため向かない</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>前面の USB 3.2 Gen1 は4個で1本分の帯域しかありません。</strong> 外付け SSD やキャプチャーデバイスを前面につないでいる場合、Quest も前面につなぐと、5 Gbps の帯域を共有することになります。</li>
+<li><strong>背面の直結ポートは途中にハブチップがありません。</strong> Z790 の USB 3.2 用の接続は10本あり、このマザーボードでは直結のポートと ASM1074 に1本ずつ（Gen2x2 には2本）割り当てられている計算になります。</li>
+<li><strong>ルートハブは2つあります。</strong> Z790 と ASM3042 は別のコントローラーなので、ルートハブも別になります。Z790 側のどのポートでも Quest との接続が不安定なら、ASM3042 側の USB 3.0 ポートを試します。背面の USB 3.2 Gen1 の4個（USB32_2～5）のうち1個がこれに当たりますが、どれなのかはマニュアルに書かれていません。</li>
+</ul>
+<p>ルートハブが同じでも直結のポートどうしが必ず帯域を共有するとは限りません。ルートハブの中で帯域がどう分かれるかはコントローラーの作りによって違います。一方、同じハブチップの先にあるポートは必ず上流の帯域を共有します。そのため、<strong>まずハブチップを通らないポートを優先して選ぶ</strong>ことが推奨されます。</p>
+<aside class="nb info"><span class="ic" role="img" aria-label="情報"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 11v6M12 7v.1"/></svg></span><div><p>マウスやキーボードなどの USB 2.0 の機器は USB 3.0 とは別の経路を通るため、同じハブにつないでも USB 3.0 の帯域は減りません。注意が必要なのは外付け SSD、キャプチャーデバイス、USB 3.0 の Web カメラなどです。</p></div></aside>
+
+<h2 id="usb-check">自分の PC で確認する方法</h2>
+<p>マザーボードのマニュアルにブロック図があれば、自分の PC の USB ポートのつながり方も同じように読み取れます。図がない場合も Windows のデバイスマネージャーで Quest がどこにつながっているかを確認できます。</p>
+<ol>
+<li>Quest を PC につないだ状態で <code>Windows</code> キー＋<code>X</code> を押し、「デバイスマネージャー」を開く。</li>
+<li>「表示」→「デバイス（接続別）」を選ぶ。</li>
+<li>名前に「USB」と「Host Controller」（または「ホスト コントローラー」）が付く項目を探して開く。その下に「USB ルート ハブ」がある。</li>
+<li>Quest の項目を探し、ルートハブとの間に「汎用 USB ハブ」や「汎用 SuperSpeed USB ハブ」が挟まっていないかを確認する。ハブが挟まっていれば、Quest はそのハブの下にある他の機器と帯域を共有している。</li>
+<li>Quest を別のポートに挿し直すと、一覧の中の位置が変わる。Quest がハブを経由しない位置に出るポートを選ぶことが推奨される。</li>
+<li>ポートを替えるたびに<a href="#p-usb-test">USBテスト</a>で速度を測ると、どのポートがよいかを比べられる。</li>
+</ol>
+<ol class="steps sec">
+<li id="p-usb-test"><details><summary><b>USBテストによる帯域の確認<a class="tag" href="contents.html#tag-link">有線 Link</a></b><span class="w">Quest が <strong>USB 3</strong> で接続され、速度が足りているかを確認する</span></summary><div class="in">
+<p>PC の Meta Horizon Link アプリにある「USBテスト」で Link ケーブルと USB ポートが実際に出せる速度を測れます。</p>
+<div class="sd"><ol>
+<li>Quest を Link ケーブルで PC につなぎ、Meta Horizon Link の「デバイス」を開く。</li>
+<li>一覧からつないだ Quest を選ぶ。</li>
+<li>右に開いた画面を下へスクロールし、「USBテスト」を選ぶ。</li>
+<li>接続のテストを実行し、USB の種類（USB 2 か USB 3）と速度を確認する。</li>
+</ol><div><figure class="shot"><a href="../images/link/mhl-search.png"><img src="../images/link/mhl-search.png" width="1178" height="236" style="max-width:640px" alt="スタートメニューで「meta horizon link」を検索し、「Meta Horizon Link」のアプリが表示されている" loading="lazy"></a><a href="../images/link/link-usb-1.png"><img src="../images/link/link-usb-1.png" width="1180" height="486" alt="手順1と2。Meta Horizon Link の左のメニューで「デバイス」を選び、一覧から Quest を選ぶ" loading="lazy"></a><a href="../images/link/link-usb-2.png"><img src="../images/link/link-usb-2.png" width="436" height="348" style="max-width:436px" alt="手順3。右に開いた画面を下へスクロールし、「設定とサポート」の「USBテスト」を選ぶ" loading="lazy"></a></figure>
+</div></div><div class="tool" id="uj"><label class="t" for="uj-v">USBテストの結果を判定する</label>
+<div class="row"><input id="uj-v" inputmode="decimal" autocomplete="off" placeholder="例 2.3" maxlength="6"><select id="uj-u" aria-label="単位"><option>Gbps</option><option>Mbps</option></select></div>
+<div class="sc"><i style="left:0;width:35.4%;background:var(--bad)"></i><i style="left:35.4%;width:37%;background:var(--warn)"></i><i style="left:72.4%;width:27.6%;background:var(--good)"></i><b id="uj-p" hidden></b></div><div class="lb"><span style="left:35.4%">400 Mbps</span><span style="left:72.4%">1.7 Gbps</span></div>
+<output id="uj-o" for="uj-v uj-u">赤い範囲：USB 2.0 で認識されている場合の速度</output></div>
+<table>
+<thead>
+<tr>
+<th>結果</th>
+<th>判断</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>USB 3 で 2 Gbps 前後かそれ以上</td>
+<td>USB 3.0 として正常な範囲。Link の帯域は足りている</td>
+</tr>
+<tr>
+<td>USB 3 だが、2 Gbps を大きく下回る</td>
+<td>ケーブルかポートで速度が落ちている可能性がある。1つずつ替えて測り直す</td>
+</tr>
+<tr>
+<td>USB 2 で 300 Mbps 前後</td>
+<td>USB 2.0 で認識されている。Link のビットレートを上げられず、帯域不足が起こりやすい。<a href="#p-cable">ケーブルと USB ポート</a>を確認する</td>
+</tr>
+</tbody>
+</table>
+<aside class="nb info"><span class="ic" role="img" aria-label="情報"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 11v6M12 7v.1"/></svg></span><div><p>USB 3.0 の理論上の速度は 5 Gbps ですが、このテストの結果は 2～3 Gbps 程度になることが多いです。Meta はカラーパススルーを使う開発者向けに 2 Gbps 以上を求めています。</p></div></aside>
+<p>テストで分かるのは測った時点の速度なので、プレイしている間の安定性は <a href="link.html#hud">Performance HUD</a> で確認します。</p>
+</div></details></li>
+</ol>
+<h2 id="related">関係する対処とやり方</h2>
+<ol class="steps sec">
+<li id="p-cable"><details><summary><b>ケーブルと USB ポートの確認<a class="tag" href="contents.html#tag-link">有線 Link</a></b><span class="w">USB ポートとケーブルを<strong>替え</strong>、Link の映像が安定するかを確認する</span></summary><div class="in">
+<ol>
+<li><strong>USB 3.0 で認識されているか。</strong> <a href="#p-usb-test">USBテスト</a>で確認できる。Link ケーブルでつないだ Quest は本来 USB 3.0（USB 3.2 Gen 1）で認識される。Quest が USB 2.0 で認識されていると <strong>Link の帯域不足が非常に起こりやすく</strong>なる。USB 2.0 の最高速度は理論上 480 Mbps だが、実際には 200～300 Mbps 程度しか出ないこともある。</li>
+<li><strong>他の USB 機器と同じ系統につながっていないか。</strong> 同じハブやルートハブに他の USB 機器もつながっていると、帯域を共有するため、Quest に使える帯域が足りなくなることがある。他の機器とは別の系統のポートにつなぎ、Link の映像が安定するかを確認する。</li>
+<li><strong>ケーブルに不調がないか。</strong> ケーブルの不調で十分な速度が出ないことがある。別の Link ケーブルに替えると、元のケーブルが原因かどうかを確認できる。</li>
+</ol>
+<style>.bw{display:grid;grid-template-columns:minmax(0,1fr);gap:14px}.bw p{margin:0 0 4px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;max-width:none}.bw div div{height:14px;background:var(--line);position:relative}.bw i{position:absolute;inset:0 auto 0 0;background:var(--accent)}.bw i.w{background:var(--bad)}</style>
+<figure><div class="bw"><div><p><span>映像に使いたいビットレート</span><span>300～450 Mbps</span></p><div><i style="left:60%;width:30%"></i></div></div><div><p><span>USB 2.0 で実際に出る速度の例</span><span>200～300 Mbps</span></p><div><i class="w" style="left:40%;width:20%"></i></div></div><div><p><span>USB 2.0 の理論上の最高速度</span><span>480 Mbps</span></p><div><i class="w" style="width:96%;opacity:.45"></i></div></div></div><figcaption>横幅全体：500 Mbps。USB 2.0 で認識されている場合は必要なビットレートに対して速度不足の可能性。</figcaption></figure>
+</div></details></li>
+<li id="p-vive-tracker"><details><summary><b>ドングルの数とつなぎ方<a class="tag" href="contents.html#tag-usb">USB</a></b><span class="w">1つのルートハブにつなぐトラッカーのドングルを減らす</span></summary><div class="in">
+<p>1つのルートハブに VIVE Tracker の USB ドングルをつなぎすぎると、トラッキングの問題が生じやすくなります。ドングルは<strong>1つのルートハブにつき多くても7個程度まで</strong>にします（経験上の目安）。</p>
+<p>USB コントローラーが同時に扱える接続の数には上限があり、HMD やキーボードなど、ほかの USB 機器もその枠を使います。ドングルが7個を超えるときは別のルートハブのポートに分けてつなぎます。</p>
+</div></details></li>
+</ol>
+
+<p class="back"><a href="link.html">「Oculus Link の問題」に戻る</a><a href="../index.html#symptoms">症状別の対処手順などに戻る</a></p>
+</main></div><nav class="low" aria-label="画面下の移動"><button type="button" data-search>検索</button><button type="button" data-toc>目次</button><a href="navi.html">クイックガイド</a></nav>
+<footer class="ft"><p>yas の個人的な知識や情報をまとめているサイトです。Beat Saber の公式とは一切関係ありません。</p></footer>
+<script src="../assets/app.js"></script>
+</body>
+</html>

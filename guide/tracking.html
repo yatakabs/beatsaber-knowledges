@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>トラッキングの問題｜Beat Saber 野良ナレッジベース</title>
+<meta name="description" content="セイバーが飛ぶ、遅れる、位置や角度が変わった、ガーディアンがずれるときの対処。">
+<meta property="og:type" content="article">
+<meta property="og:title" content="トラッキングの問題｜Beat Saber 野良ナレッジベース">
+<meta property="og:description" content="セイバーが飛ぶ、遅れる、位置や角度が変わった、ガーディアンがずれるときの対処。">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&amp;display=swap">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header class="bar"><div><a href="../index.html">Beat Saber 野良ナレッジベース</a><nav aria-label="サイト"><a href="navi.html">クイックガイド</a><button type="button" class="sb" data-search>検索</button><a href="../index.html#symptoms">症状別の対処手順など</a><a href="contents.html">索引</a></nav></div></header>
+<div class="wrap">
+<details class="menu"><summary>目次</summary><details class="ng"><summary>重い・カクつく・映像が乱れる</summary><ol><li><div class="ni"><a href="performance.html">パフォーマンスの問題</a><button type="button" class="tg" aria-expanded="false" aria-label="「パフォーマンスの問題」の節の一覧"></button></div><ol hidden><li><a href="performance.html#first">すぐ確認できること</a></li><li><a href="performance.html#isolate">原因の切り分け</a></li><li><a href="performance.html#more">その他の軽量化方法</a></li></ol></li><li><div class="ni"><a href="fps.html">フレームレートの確認方法</a><button type="button" class="tg" aria-expanded="false" aria-label="「フレームレートの確認方法」の節の一覧"></button></div><ol hidden><li><a href="fps.html#fps-mods">フレームレートを表示する Mod</a></li><li><a href="fps.html#fps-result">フレームレートから疑う対象</a></li><li><a href="fps.html#fps-feel">見え方と操作の感覚から疑う対象</a></li></ol></li><li><div class="ni"><a href="link.html">Oculus Link の問題</a><button type="button" class="tg" aria-expanded="false" aria-label="「Oculus Link の問題」の節の一覧"></button></div><ol hidden><li><a href="link.html#hud">Performance HUD での確認</a></li><li><a href="link.html#streaming">配信ソフトの影響の確認</a></li><li><a href="link.html#odt">OculusDebugTool での設定</a></li><li><a href="link.html#link-bitrate">Link のビットレートの設定</a></li><li><a href="link.html#usb-test">USBテスト</a></li><li><a href="link.html#cable">ケーブルと USB ポートの確認</a></li></ol></li><li><div class="ni"><a href="freeze.html">HMD の映像だけが固まる問題</a><button type="button" class="tg" aria-expanded="false" aria-label="「HMD の映像だけが固まる問題」の節の一覧"></button></div><ol hidden><li><a href="freeze.html#freeze-range">詳細情報：不具合の起きるバージョン</a></li><li><a href="freeze.html#driver-version">NVIDIA ドライバーのバージョンの確認方法</a></li></ol></li></ol></details><details class="ng"><summary>Mod や譜面の問題</summary><ol><li><div class="ni"><a href="known-issues.html">既知の問題</a><button type="button" class="tg" aria-expanded="false" aria-label="「既知の問題」の節の一覧"></button></div><ol hidden><li><a href="known-issues.html#fakewall">FakeWall を使った譜面が正常にプレイできない</a></li><li><a href="known-issues.html#saber-frame">セイバーの表示位置が1フレーム分遅れる</a></li><li><a href="known-issues.html#underswing">トラッキングの不具合でスイング角度が狂う</a></li><li><a href="known-issues.html#ne-me">NoodleExtensions と MappingExtensions が衝突する</a></li><li><a href="known-issues.html#playlist-manager">PlaylistManager が Mod の一覧に見当たらない</a></li></ol></li><li><div class="ni"><a href="cases.html">事例集</a><button type="button" class="tg" aria-expanded="false" aria-label="「事例集」の節の一覧"></button></div><ol hidden><li><a href="cases.html#ppp-hitbloq">譜面の開始時に画面が暗転したまま止まる</a></li></ol></li></ol></details><details class="ng" open><summary>セイバーやトラッキング</summary><ol><li class=now><div class="ni"><a href="tracking.html" aria-current=page>トラッキングの問題</a><button type="button" class="tg" aria-expanded="true" aria-label="「トラッキングの問題」の節の一覧"></button></div><ol><li><a href="#tracking-quick">セイバーが飛ぶ・止まる・震える</a></li><li><a href="#ir-reflect">赤外線を反射しやすいもの</a></li><li><a href="#saber-lag">セイバーが遅れる・引っかかる</a></li><li><a href="#saber-offset">セイバーの位置や角度が変わった</a></li><li><a href="#guardian">ガーディアンや空間が頻繁にずれる</a></li><li><a href="#radio">電波や磁場の影響を受けている場合</a></li></ol></li><li><div class="ni"><a href="trackers.html">トラッカーの問題</a><button type="button" class="tg" aria-expanded="false" aria-label="「トラッカーの問題」の節の一覧"></button></div><ol hidden><li><a href="trackers.html#tr-quick">ずれ方による原因の切り分け</a></li><li><a href="trackers.html#tr-base">Base Station の配置</a></li><li><a href="trackers.html#tr-geometry">位置や姿勢を決めにくい場所</a></li><li><a href="trackers.html#tr-angle">トラッカーの向きと付け方</a></li><li><a href="trackers.html#tr-tools">乱れを計測するソフト</a></li><li><a href="trackers.html#tr-calib">Quest とトラッカーの座標合わせ</a></li><li><a href="trackers.html#vive-tracker">ドングルの数とつなぎ方</a></li></ol></li></ol></details><details class="ng"><summary>音</summary><ol><li><div class="ni"><a href="audio.html">音声の問題</a><button type="button" class="tg" aria-expanded="false" aria-label="「音声の問題」の節の一覧"></button></div><ol hidden><li><a href="audio.html#audio-check">音声機器、音声遅延、フレームレートの確認</a></li><li><a href="audio.html#audio-isolate">原因の切り分け</a></li></ol></li></ol></details><details class="ng"><summary>設定と Mod</summary><ol><li><div class="ni"><a href="windows.html">Windows の設定</a><button type="button" class="tg" aria-expanded="false" aria-label="「Windows の設定」の節の一覧"></button></div><ol hidden><li><a href="windows.html#power-plan">電源プラン</a></li><li><a href="windows.html#game-mode">ゲームモード</a></li><li><a href="windows.html#recording">録画機能</a></li><li><a href="windows.html#game-bar">Game Bar</a></li><li><a href="windows.html#monitor-rate">モニターのリフレッシュレート</a></li></ol></li><li><div class="ni"><a href="nvidia.html">NVIDIA の設定</a><button type="button" class="tg" aria-expanded="false" aria-label="「NVIDIA の設定」の節の一覧"></button></div><ol hidden><li><a href="nvidia.html#nv-power">電源管理モード</a></li><li><a href="nvidia.html#shadowplay">ShadowPlay など</a></li><li><a href="nvidia.html#nv-broadcast">NVIDIA Broadcast</a></li></ol></li><li><div class="ni"><a href="vr-settings.html">Link と SteamVR の設定</a><button type="button" class="tg" aria-expanded="false" aria-label="「Link と SteamVR の設定」の節の一覧"></button></div><ol hidden><li><a href="vr-settings.html#asw">ASW の無効化</a></li><li><a href="vr-settings.html#mhl-resolution">HMD の解像度</a></li><li><a href="vr-settings.html#hmd-refresh">HMD のリフレッシュレート</a></li><li><a href="vr-settings.html#steamvr">SteamVR の解像度</a></li></ol></li><li><div class="ni"><a href="mod-settings.html">Mod とアバターの設定</a><button type="button" class="tg" aria-expanded="false" aria-label="「Mod とアバターの設定」の節の一覧"></button></div><ol hidden><li><a href="mod-settings.html#lipsync">リップシンクの非同期処理</a></li><li><a href="mod-settings.html#nalu-light">NalulunaAvatars の軽量化</a></li><li><a href="mod-settings.html#avatar-heavy">アバター自体の軽量化</a></li><li><a href="mod-settings.html#anti-alias">アンチエイリアス設定</a></li></ol></li><li><div class="ni"><a href="mod-stability.html">Mod による安定化と軽量化</a><button type="button" class="tg" aria-expanded="false" aria-label="「Mod による安定化と軽量化」の節の一覧"></button></div><ol hidden><li><a href="mod-stability.html#tuning-mods">軽量化・安定化に役立つ Mod</a></li><li><a href="mod-stability.html#heavy-mods">負荷の原因になりやすい Mod</a></li></ol></li></ol></details><details class="ng"><summary>やり方</summary><ol><li><div class="ni"><a href="howto.html">操作のやり方</a><button type="button" class="tg" aria-expanded="false" aria-label="「操作のやり方」の節の一覧"></button></div><ol hidden><li><a href="howto.html#open-odt">OculusDebugTool の開き方</a></li><li><a href="howto.html#apply-link">Link の設定の反映</a></li><li><a href="howto.html#open-graphics">「グラフィック設定」の開き方</a></li><li><a href="howto.html#open-settings">Windows の「設定」の開き方</a></li><li><a href="howto.html#find-mod">原因の Mod の特定</a></li></ol></li><li><div class="ni"><a href="usb.html">USB ポートの系統</a><button type="button" class="tg" aria-expanded="false" aria-label="「USB ポートの系統」の節の一覧"></button></div><ol hidden><li><a href="usb.html#usb-example">Z790 LiveMixer の例</a></li><li><a href="usb.html#usb-check">自分の PC で確認する方法</a></li></ol></li></ol></details><details class="ng"><summary>記事</summary><ol><li><div class="ni"><a href="about-asw.html">ASW</a><button type="button" class="tg" aria-expanded="false" aria-label="「ASW」の節の一覧"></button></div><ol hidden><li><a href="about-asw.html#asw-flow">ASW の仕組み</a></li><li><a href="about-asw.html#asw-weak">ASW が苦手な映像</a></li><li><a href="about-asw.html#asw-harm">Beat Saber で問題となる理由</a></li><li><a href="about-asw.html#asw-check">ASW が働いているかの見分け方</a></li><li><a href="about-asw.html#asw-values">OculusDebugTool で選べる値</a></li></ol></li><li><div class="ni"><a href="latency.html">遅延の変動が困る理由</a></div></li><li><div class="ni"><a href="headsets.html">Quest の機種ごとの違い</a><button type="button" class="tg" aria-expanded="false" aria-label="「Quest の機種ごとの違い」の節の一覧"></button></div><ol hidden><li><a href="headsets.html#hs-load">描画の負荷</a></li><li><a href="headsets.html#hs-tracking">トラッキング</a></li><li><a href="headsets.html#hs-audio">音声</a></li><li><a href="headsets.html#hs-wifi">無線 LAN と Air Link</a></li><li><a href="headsets.html#hs-q2">Quest 2 のソフトウェア更新</a></li></ol></li></ol></details></details>
+<nav class="rail" aria-label="目次"><details class="ng"><summary>重い・カクつく・映像が乱れる</summary><ol><li><div class="ni"><a href="performance.html">パフォーマンスの問題</a><button type="button" class="tg" aria-expanded="false" aria-label="「パフォーマンスの問題」の節の一覧"></button></div><ol hidden><li><a href="performance.html#first">すぐ確認できること</a></li><li><a href="performance.html#isolate">原因の切り分け</a></li><li><a href="performance.html#more">その他の軽量化方法</a></li></ol></li><li><div class="ni"><a href="fps.html">フレームレートの確認方法</a><button type="button" class="tg" aria-expanded="false" aria-label="「フレームレートの確認方法」の節の一覧"></button></div><ol hidden><li><a href="fps.html#fps-mods">フレームレートを表示する Mod</a></li><li><a href="fps.html#fps-result">フレームレートから疑う対象</a></li><li><a href="fps.html#fps-feel">見え方と操作の感覚から疑う対象</a></li></ol></li><li><div class="ni"><a href="link.html">Oculus Link の問題</a><button type="button" class="tg" aria-expanded="false" aria-label="「Oculus Link の問題」の節の一覧"></button></div><ol hidden><li><a href="link.html#hud">Performance HUD での確認</a></li><li><a href="link.html#streaming">配信ソフトの影響の確認</a></li><li><a href="link.html#odt">OculusDebugTool での設定</a></li><li><a href="link.html#link-bitrate">Link のビットレートの設定</a></li><li><a href="link.html#usb-test">USBテスト</a></li><li><a href="link.html#cable">ケーブルと USB ポートの確認</a></li></ol></li><li><div class="ni"><a href="freeze.html">HMD の映像だけが固まる問題</a><button type="button" class="tg" aria-expanded="false" aria-label="「HMD の映像だけが固まる問題」の節の一覧"></button></div><ol hidden><li><a href="freeze.html#freeze-range">詳細情報：不具合の起きるバージョン</a></li><li><a href="freeze.html#driver-version">NVIDIA ドライバーのバージョンの確認方法</a></li></ol></li></ol></details><details class="ng"><summary>Mod や譜面の問題</summary><ol><li><div class="ni"><a href="known-issues.html">既知の問題</a><button type="button" class="tg" aria-expanded="false" aria-label="「既知の問題」の節の一覧"></button></div><ol hidden><li><a href="known-issues.html#fakewall">FakeWall を使った譜面が正常にプレイできない</a></li><li><a href="known-issues.html#saber-frame">セイバーの表示位置が1フレーム分遅れる</a></li><li><a href="known-issues.html#underswing">トラッキングの不具合でスイング角度が狂う</a></li><li><a href="known-issues.html#ne-me">NoodleExtensions と MappingExtensions が衝突する</a></li><li><a href="known-issues.html#playlist-manager">PlaylistManager が Mod の一覧に見当たらない</a></li></ol></li><li><div class="ni"><a href="cases.html">事例集</a><button type="button" class="tg" aria-expanded="false" aria-label="「事例集」の節の一覧"></button></div><ol hidden><li><a href="cases.html#ppp-hitbloq">譜面の開始時に画面が暗転したまま止まる</a></li></ol></li></ol></details><details class="ng" open><summary>セイバーやトラッキング</summary><ol><li class=now><div class="ni"><a href="tracking.html" aria-current=page>トラッキングの問題</a><button type="button" class="tg" aria-expanded="true" aria-label="「トラッキングの問題」の節の一覧"></button></div><ol><li><a href="#tracking-quick">セイバーが飛ぶ・止まる・震える</a></li><li><a href="#ir-reflect">赤外線を反射しやすいもの</a></li><li><a href="#saber-lag">セイバーが遅れる・引っかかる</a></li><li><a href="#saber-offset">セイバーの位置や角度が変わった</a></li><li><a href="#guardian">ガーディアンや空間が頻繁にずれる</a></li><li><a href="#radio">電波や磁場の影響を受けている場合</a></li></ol></li><li><div class="ni"><a href="trackers.html">トラッカーの問題</a><button type="button" class="tg" aria-expanded="false" aria-label="「トラッカーの問題」の節の一覧"></button></div><ol hidden><li><a href="trackers.html#tr-quick">ずれ方による原因の切り分け</a></li><li><a href="trackers.html#tr-base">Base Station の配置</a></li><li><a href="trackers.html#tr-geometry">位置や姿勢を決めにくい場所</a></li><li><a href="trackers.html#tr-angle">トラッカーの向きと付け方</a></li><li><a href="trackers.html#tr-tools">乱れを計測するソフト</a></li><li><a href="trackers.html#tr-calib">Quest とトラッカーの座標合わせ</a></li><li><a href="trackers.html#vive-tracker">ドングルの数とつなぎ方</a></li></ol></li></ol></details><details class="ng"><summary>音</summary><ol><li><div class="ni"><a href="audio.html">音声の問題</a><button type="button" class="tg" aria-expanded="false" aria-label="「音声の問題」の節の一覧"></button></div><ol hidden><li><a href="audio.html#audio-check">音声機器、音声遅延、フレームレートの確認</a></li><li><a href="audio.html#audio-isolate">原因の切り分け</a></li></ol></li></ol></details><details class="ng"><summary>設定と Mod</summary><ol><li><div class="ni"><a href="windows.html">Windows の設定</a><button type="button" class="tg" aria-expanded="false" aria-label="「Windows の設定」の節の一覧"></button></div><ol hidden><li><a href="windows.html#power-plan">電源プラン</a></li><li><a href="windows.html#game-mode">ゲームモード</a></li><li><a href="windows.html#recording">録画機能</a></li><li><a href="windows.html#game-bar">Game Bar</a></li><li><a href="windows.html#monitor-rate">モニターのリフレッシュレート</a></li></ol></li><li><div class="ni"><a href="nvidia.html">NVIDIA の設定</a><button type="button" class="tg" aria-expanded="false" aria-label="「NVIDIA の設定」の節の一覧"></button></div><ol hidden><li><a href="nvidia.html#nv-power">電源管理モード</a></li><li><a href="nvidia.html#shadowplay">ShadowPlay など</a></li><li><a href="nvidia.html#nv-broadcast">NVIDIA Broadcast</a></li></ol></li><li><div class="ni"><a href="vr-settings.html">Link と SteamVR の設定</a><button type="button" class="tg" aria-expanded="false" aria-label="「Link と SteamVR の設定」の節の一覧"></button></div><ol hidden><li><a href="vr-settings.html#asw">ASW の無効化</a></li><li><a href="vr-settings.html#mhl-resolution">HMD の解像度</a></li><li><a href="vr-settings.html#hmd-refresh">HMD のリフレッシュレート</a></li><li><a href="vr-settings.html#steamvr">SteamVR の解像度</a></li></ol></li><li><div class="ni"><a href="mod-settings.html">Mod とアバターの設定</a><button type="button" class="tg" aria-expanded="false" aria-label="「Mod とアバターの設定」の節の一覧"></button></div><ol hidden><li><a href="mod-settings.html#lipsync">リップシンクの非同期処理</a></li><li><a href="mod-settings.html#nalu-light">NalulunaAvatars の軽量化</a></li><li><a href="mod-settings.html#avatar-heavy">アバター自体の軽量化</a></li><li><a href="mod-settings.html#anti-alias">アンチエイリアス設定</a></li></ol></li><li><div class="ni"><a href="mod-stability.html">Mod による安定化と軽量化</a><button type="button" class="tg" aria-expanded="false" aria-label="「Mod による安定化と軽量化」の節の一覧"></button></div><ol hidden><li><a href="mod-stability.html#tuning-mods">軽量化・安定化に役立つ Mod</a></li><li><a href="mod-stability.html#heavy-mods">負荷の原因になりやすい Mod</a></li></ol></li></ol></details><details class="ng"><summary>やり方</summary><ol><li><div class="ni"><a href="howto.html">操作のやり方</a><button type="button" class="tg" aria-expanded="false" aria-label="「操作のやり方」の節の一覧"></button></div><ol hidden><li><a href="howto.html#open-odt">OculusDebugTool の開き方</a></li><li><a href="howto.html#apply-link">Link の設定の反映</a></li><li><a href="howto.html#open-graphics">「グラフィック設定」の開き方</a></li><li><a href="howto.html#open-settings">Windows の「設定」の開き方</a></li><li><a href="howto.html#find-mod">原因の Mod の特定</a></li></ol></li><li><div class="ni"><a href="usb.html">USB ポートの系統</a><button type="button" class="tg" aria-expanded="false" aria-label="「USB ポートの系統」の節の一覧"></button></div><ol hidden><li><a href="usb.html#usb-example">Z790 LiveMixer の例</a></li><li><a href="usb.html#usb-check">自分の PC で確認する方法</a></li></ol></li></ol></details><details class="ng"><summary>記事</summary><ol><li><div class="ni"><a href="about-asw.html">ASW</a><button type="button" class="tg" aria-expanded="false" aria-label="「ASW」の節の一覧"></button></div><ol hidden><li><a href="about-asw.html#asw-flow">ASW の仕組み</a></li><li><a href="about-asw.html#asw-weak">ASW が苦手な映像</a></li><li><a href="about-asw.html#asw-harm">Beat Saber で問題となる理由</a></li><li><a href="about-asw.html#asw-check">ASW が働いているかの見分け方</a></li><li><a href="about-asw.html#asw-values">OculusDebugTool で選べる値</a></li></ol></li><li><div class="ni"><a href="latency.html">遅延の変動が困る理由</a></div></li><li><div class="ni"><a href="headsets.html">Quest の機種ごとの違い</a><button type="button" class="tg" aria-expanded="false" aria-label="「Quest の機種ごとの違い」の節の一覧"></button></div><ol hidden><li><a href="headsets.html#hs-load">描画の負荷</a></li><li><a href="headsets.html#hs-tracking">トラッキング</a></li><li><a href="headsets.html#hs-audio">音声</a></li><li><a href="headsets.html#hs-wifi">無線 LAN と Air Link</a></li><li><a href="headsets.html#hs-q2">Quest 2 のソフトウェア更新</a></li></ol></li></ol></details></nav>
+<main>
+<p class="crumb"><a href="../index.html">トップ</a><span aria-hidden="true">›</span><span>セイバーやトラッキング</span></p>
+<h1 id="tracking">トラッキングの問題</h1>
+<div class="refs"><p class="ref"><span>関連</span> <a href="trackers.html">VIVE Tracker・Tundra Tracker の問題</a></p></div>
+<h2 id="tracking-quick">セイバーが飛ぶ・止まる・震える</h2>
+<p>Quest のコントローラーでは次のものが<strong>トラッキングの乱れの原因</strong>となることがあります。当てはまるものがないかを確認します。</p>
+<figure><svg viewBox="0 0 800 300" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="トラッキングを妨げるものがある部屋の線画。直射日光の入る窓、壁の LED テープ、鏡がプレイヤーの周りにある">
+<path stroke="var(--line)" d="M0 258h800"/>
+<path fill="var(--link)" stroke="none" opacity=".16" d="M80 56h130v120H80zM80 184h130l90 74H140z"/><path d="M80 56h130v120H80zM145 56v120M80 116h130"/>
+<path d="M300 66h200"/><g stroke="none"><g fill="var(--bad)"><circle cx="316" cy="78" r="4"/><circle cx="372" cy="78" r="4"/><circle cx="428" cy="78" r="4"/><circle cx="484" cy="78" r="4"/></g><g fill="var(--accent)"><circle cx="344" cy="78" r="4"/><circle cx="400" cy="78" r="4"/><circle cx="456" cy="78" r="4"/></g></g>
+<rect fill="var(--tint)" x="590" y="56" width="110" height="160" rx="6"/><path stroke="var(--accent)" d="M612 150l44-60M634 176l44-60"/>
+<circle cx="400" cy="134" r="20"/><rect fill="var(--bg)" x="380" y="126" width="40" height="18" rx="7"/><path d="M400 154v56M400 210l-18 48M400 210l18 48M400 170l-38 16-6-30M400 170l38 16 6-30"/><path stroke="var(--bad)" stroke-width="5" d="M354 150l-24-46"/><path stroke="var(--accent)" stroke-width="5" d="M446 150l24-46"/>
+<g font-size="16" text-anchor="middle" stroke="none"><text x="145" y="40">直射日光</text><text x="400" y="50">LED テープ</text><text x="645" y="40">鏡やガラス</text></g></svg><figcaption>トラッキングを妨げやすいもの。対処：消灯、覆い、カーテンなどによる遮断。</figcaption></figure>
+<div class="refs"><p class="ref"><span>関連</span> <a href="#radio">電波や磁場の影響を受けている場合</a></p></div>
+<ol class="steps sec">
+<li id="controller-cover"><details><summary><b>コントローラーのカバーやステッカーの取り外し<a class="tag" href="contents.html#tag-controller">コントローラー</a></b><span class="w">カバーやステッカーを外して、トラッキングが変わるかを確認する</span></summary><div class="in"><p>コントローラーに付けたカバーやステッカーがあると、<strong>トラッキングが正常に動作しない</strong>ことがあります。Quest 3・3S では本体表面の赤外線 LED を隠さないことも重要です。</p>
+<div class="refs"><p class="ref"><span>関連</span> <a href="headsets.html">機種ごとの違い（Quest 2・3・3S）</a></p></div></div></details></li>
+<li id="room-light"><details><summary><b>部屋の明るさの確認<a class="tag" href="contents.html#tag-room">部屋</a></b><span class="w">部屋を明るくし、直射日光を避ける</span></summary><div class="in"><p>部屋が暗いと<strong>カメラがコントローラーを認識しにくく</strong>なります。十分な明るさが必要ですが、直射日光も妨げになります。Quest 3S は赤外線ライトがあるため、暗い部屋でもコントローラーを比較的認識しやすいです。</p>
+</div></details></li>
+<li id="small-lights"><details><summary><b>小さな光源の消灯<a class="tag" href="contents.html#tag-room">部屋</a></b><span class="w">LED テープやクリスマスライトなどを消す</span></summary><div class="in"><p>LED テープやクリスマスライトなどの小さな光源は<strong>トラッキングを妨げる</strong>ことがあります。</p>
+</div></details></li>
+<li id="mirror"><details><summary><b>鏡、ガラス、ビニール袋の確認<a class="tag" href="contents.html#tag-room">部屋</a></b><span class="w">鏡、ガラス、ビニール袋を片付けるか、布で覆う</span></summary><div class="in"><p>鏡、ガラス、ビニール袋など、赤外線を反射するものがあると、<strong>トラッキングが乱れる</strong>ことがあります。</p>
+<div class="refs"><p class="ref"><span>関連</span> <a href="#ir-reflect">赤外線を反射しやすいもの</a></p></div></div></details></li>
+<li id="hmd-camera"><details><summary><b>HMD のカメラの汚れの確認<a class="tag" href="contents.html#tag-hmd">HMD</a></b><span class="w">カメラの汚れを拭き取る</span></summary><div class="in"><p>HMD のカメラが汚れていると<strong>コントローラーを認識しにくく</strong>なることがあります。</p>
+</div></details></li>
+<li id="battery"><details><summary><b>コントローラーの電池の入れ直し<a class="tag" href="contents.html#tag-controller">コントローラー</a></b><span class="w">コントローラーの電池を抜き、<strong>30秒以上待って</strong>入れ直す</span></summary><div class="in"><p>コントローラーの状態が原因でトラッキングが不調になることもあり、電池を入れ直すと直ることがあります。</p>
+</div></details></li>
+<li id="hmd-reboot"><div class="s p"><b>HMD の再起動<a class="tag" href="contents.html#tag-hmd">HMD</a></b><span class="w">HMD を再起動して、トラッキングが直るかを確認する</span></div></li>
+<li id="pairing"><div class="s p"><b>コントローラーの再ペアリング<a class="tag" href="contents.html#tag-controller">コントローラー</a></b><span class="w">コントローラーのペアリングを解除し、もう一度ペアリングする</span></div></li>
+</ol>
+<h2 id="ir-reflect">赤外線を反射しやすいもの</h2>
+<p>Quest はコントローラーの赤外線 LED をカメラで読み取ります。VIVE Tracker などの Lighthouse の機器は Base Station が出す赤外線のレーザーを受け取ります。どちらも周囲で反射した赤外線が混ざると、位置を誤って認識し、<strong>セイバーやトラッカーが飛ぶ</strong>ことがあります。</p>
+<table>
+<thead>
+<tr>
+<th>反射しやすいもの</th>
+<th>特徴</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>鏡、窓ガラス、ガラスの棚や額縁、テレビやモニターの画面</td>
+<td>表面が平らなため、赤外線をまとまった向きに強く反射する</td>
+</tr>
+<tr>
+<td>ビニール袋、包装用のフィルム、つるつるしたプラスチック</td>
+<td>透明でも表面で反射する。袋やフィルムはしわが多く、反射の向きがばらつくため、原因だと気付きにくい</td>
+</tr>
+<tr>
+<td>鏡面仕上げの家具、つやのある塗装、ワックスをかけた床、タイル、磨いた石</td>
+<td>色が暗くてもつやがあると反射する。家具の扉や床は面が広い</td>
+</tr>
+<tr>
+<td>金属（めっきのドアノブ、照明器具、スチール製の棚など）</td>
+<td>小さくても強く反射する。照明器具など、高い位置にあるものは見落としやすい</td>
+</tr>
+<tr>
+<td>反射材（反射テープ、反射材の付いた服、靴、バッグなど）</td>
+<td>光を来た方向へ強く返すように作られている</td>
+</tr>
+<tr>
+<td>ポリエステルやナイロンの布（ジャージ、フリース、カーテンなど）</td>
+<td>赤外線をよく反射する。黒い布でも赤外線では明るく見えることがある。つやのない布なら反射した光が散らばるため、鏡のような強い反射にはなりにくい</td>
+</tr>
+</tbody>
+</table>
+<aside class="nb info"><span class="ic" role="img" aria-label="情報"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 11v6M12 7v.1"/></svg></span><div><p>赤外線は目に見えないため、反射するかどうかは見た目の色だけでは判断できません。</p></div></aside>
+<h3>対処</h3>
+<ol>
+<li>ビニール袋や反射材の付いた服など、動かせるものはプレイする場所から見えないところへ片付ける。</li>
+<li>鏡や画面など、動かせないものはつやのない厚手の布で覆う。窓はカーテンを閉める。</li>
+<li>特定の方向を向いたときや特定の場所でだけトラッキングが乱れる場合はその方向にあるものを1つずつ覆い、変化を確認する。</li>
+</ol>
+
+<h2 id="saber-lag">セイバーが遅れる・引っかかる</h2>
+<p>セイバーの遅れはトラッキングではなく <strong>Beat Saber のフレームレート</strong>が原因のことがあります。Beat Saber のフレームレートが不安定だとコントローラーの動きが HMD の映像に出るまでの時間が変わり続けるためです。</p>
+<div class="refs"><p class="ref"><span>関連</span> <a href="performance.html">パフォーマンスの問題</a></p><p class="ref"><span>関連</span> <a href="latency.html">遅延の変動が困る理由</a></p></div><p>ゲーム側の不具合でも同じような症状が出ることがあります（1.40.8 の<a href="known-issues.html#saber-frame">セイバーの表示位置が1フレーム分遅れる不具合</a>、1.29.4 以降の<a href="known-issues.html#underswing">スイング角度が狂う不具合</a>）。</p>
+
+<h2 id="saber-offset">セイバーの位置や角度が変わった</h2>
+<p>セイバーの位置や角度の変化は Beat Saber のバージョン、使う VR ランタイム、HMD の機種（<a href="headsets.html#hs-tracking">「トラッキング」</a>）の<strong>どれかを変えた後に起こりやすい</strong>です。Beat Saber は 1.29.4 で OpenXR に移行したため、1.29.1 以前と 1.29.4 以降では同じ設定でもセイバーの位置と角度が変わることがあります。</p>
+<ul>
+<li><strong>使っているランタイム</strong>：1.29.4 以降は既定の OpenXR ランタイムが使われます。SteamVR と Meta Horizon Link のどちらが既定かはそれぞれの設定画面で確認できます。</li>
+<li><strong>設定の移行</strong>：1.29.1 以前の EasyOffset の設定は <a href="https://github.com/qe201020335/BeatSaberOffsetMigrator">BeatSaberOffsetMigrator</a> で移行できます。移行の前後で同じランタイムを使う必要があります。</li>
+</ul>
+
+<h2 id="guardian">ガーディアンや空間が頻繁にずれる</h2>
+<p>Quest のガーディアン（境界線）や空間の位置が頻繁にずれる場合は<strong>ガーディアンの履歴をクリアして設定し直す</strong>と、位置がずれる回数が減ることが多いです。</p>
+<ol>
+<li>HMD で「クイックコントロール」→「設定」→「環境設定」→「境界線」を開く。</li>
+<li>「境界線の履歴をクリア」を実行する。</li>
+<li>同じ画面の「新しい境界線を作成」でガーディアンを設定し直す。</li>
+</ol>
+<p>参考：<a href="https://www.meta.com/ja-jp/help/quest/articles/in-vr-experiences/oculus-features/oculus-guardian/">Meta のヘルプ</a></p>
+
+<h2 id="radio">電波や磁場の影響を受けている場合</h2>
+<p>部屋の明るさや鏡などに問題がなくても<strong>電波や磁場の影響でトラッキングが乱れる</strong>ことがあります。</p>
+<p><strong>2.4 GHz 帯の混雑</strong></p>
+<p>Quest のコントローラーや VIVE Tracker は 2.4 GHz 帯の電波で通信するため、動作中の電子レンジ、Bluetooth、無線 LAN などで同じ周波数帯の電波状況が悪くなると、トラッキングエラーが発生しやすくなります。次のように 2.4 GHz 帯を使う機器をできるだけ減らすことが有用です。</p>
+<ul>
+<li><strong>無線 LAN</strong>：5 GHz 帯を優先して使います（<a href="headsets.html#hs-wifi">機種ごとの違い</a>）。</li>
+<li><strong>マイクやオーディオ機器</strong>：Bluetooth など、2.4 GHz 帯を使う無線の機器を避けます。</li>
+</ul>
+<p><strong>電車の線路の近く</strong></p>
+<p>線路のすぐ近くなどでは電車が通過するタイミングでトラッキングが次の影響を受けることがあります。</p>
+<ul>
+<li><strong>電波</strong>：乗客が使う無線機器によって電波状況が一時的に悪化し、トラッキングエラーが発生しやすくなる可能性があります。</li>
+<li><strong>磁場</strong>：電車によって周囲の磁場が変動するため、姿勢の推定に地磁気センサーを使う機器ではトラッキングが飛びやすくなることがあります。線路の近くで磁場が乱れる様子は<a href="https://www.twitch.tv/videos/2486063895?collection=bU1FquLpuBdCSg">yas の配信アーカイブ</a>で確認できます（画面の左上に磁気センサーの値が表示されています）。</li>
+</ul>
+
+
+<section class="next"><h2>解決しない場合</h2><ul><li><a href="trackers.html"><span>VIVE Tracker や Tundra Tracker が飛ぶ、震える</span><b>VIVE Tracker・Tundra Tracker の問題</b></a></li><li><a href="performance.html"><span>映像のカクつきも同時に起きる</span><b>パフォーマンスの問題</b></a></li></ul></section>
+<p class="back"><a href="../index.html#symptoms">症状別の対処手順などに戻る</a></p>
+</main></div><nav class="low" aria-label="画面下の移動"><button type="button" data-search>検索</button><button type="button" data-toc>目次</button><a href="navi.html">クイックガイド</a></nav>
+<footer class="ft"><p>yas の個人的な知識や情報をまとめているサイトです。Beat Saber の公式とは一切関係ありません。</p></footer>
+<script src="../assets/app.js"></script>
+</body>
+</html>

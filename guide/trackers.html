@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>VIVE Tracker・Tundra Tracker の問題｜Beat Saber 野良ナレッジベース</title>
+<meta name="description" content="トラッカーが飛ぶ、震える、体とずれるときの対処。Base Station の配置、トラッカーの向き、座標合わせ、ドングルの数。">
+<meta property="og:type" content="article">
+<meta property="og:title" content="VIVE Tracker・Tundra Tracker の問題｜Beat Saber 野良ナレッジベース">
+<meta property="og:description" content="トラッカーが飛ぶ、震える、体とずれるときの対処。Base Station の配置、トラッカーの向き、座標合わせ、ドングルの数。">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&amp;display=swap">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header class="bar"><div><a href="../index.html">Beat Saber 野良ナレッジベース</a><nav aria-label="サイト"><a href="navi.html">クイックガイド</a><button type="button" class="sb" data-search>検索</button><a href="../index.html#symptoms">症状別の対処手順など</a><a href="contents.html">索引</a></nav></div></header>
+<div class="wrap">
+<details class="menu"><summary>目次</summary><details class="ng"><summary>重い・カクつく・映像が乱れる</summary><ol><li><div class="ni"><a href="performance.html">パフォーマンスの問題</a><button type="button" class="tg" aria-expanded="false" aria-label="「パフォーマンスの問題」の節の一覧"></button></div><ol hidden><li><a href="performance.html#first">すぐ確認できること</a></li><li><a href="performance.html#isolate">原因の切り分け</a></li><li><a href="performance.html#more">その他の軽量化方法</a></li></ol></li><li><div class="ni"><a href="fps.html">フレームレートの確認方法</a><button type="button" class="tg" aria-expanded="false" aria-label="「フレームレートの確認方法」の節の一覧"></button></div><ol hidden><li><a href="fps.html#fps-mods">フレームレートを表示する Mod</a></li><li><a href="fps.html#fps-result">フレームレートから疑う対象</a></li><li><a href="fps.html#fps-feel">見え方と操作の感覚から疑う対象</a></li></ol></li><li><div class="ni"><a href="link.html">Oculus Link の問題</a><button type="button" class="tg" aria-expanded="false" aria-label="「Oculus Link の問題」の節の一覧"></button></div><ol hidden><li><a href="link.html#hud">Performance HUD での確認</a></li><li><a href="link.html#streaming">配信ソフトの影響の確認</a></li><li><a href="link.html#odt">OculusDebugTool での設定</a></li><li><a href="link.html#link-bitrate">Link のビットレートの設定</a></li><li><a href="link.html#usb-test">USBテスト</a></li><li><a href="link.html#cable">ケーブルと USB ポートの確認</a></li></ol></li><li><div class="ni"><a href="freeze.html">HMD の映像だけが固まる問題</a><button type="button" class="tg" aria-expanded="false" aria-label="「HMD の映像だけが固まる問題」の節の一覧"></button></div><ol hidden><li><a href="freeze.html#freeze-range">詳細情報：不具合の起きるバージョン</a></li><li><a href="freeze.html#driver-version">NVIDIA ドライバーのバージョンの確認方法</a></li></ol></li></ol></details><details class="ng"><summary>Mod や譜面の問題</summary><ol><li><div class="ni"><a href="known-issues.html">既知の問題</a><button type="button" class="tg" aria-expanded="false" aria-label="「既知の問題」の節の一覧"></button></div><ol hidden><li><a href="known-issues.html#fakewall">FakeWall を使った譜面が正常にプレイできない</a></li><li><a href="known-issues.html#saber-frame">セイバーの表示位置が1フレーム分遅れる</a></li><li><a href="known-issues.html#underswing">トラッキングの不具合でスイング角度が狂う</a></li><li><a href="known-issues.html#ne-me">NoodleExtensions と MappingExtensions が衝突する</a></li><li><a href="known-issues.html#playlist-manager">PlaylistManager が Mod の一覧に見当たらない</a></li></ol></li><li><div class="ni"><a href="cases.html">事例集</a><button type="button" class="tg" aria-expanded="false" aria-label="「事例集」の節の一覧"></button></div><ol hidden><li><a href="cases.html#ppp-hitbloq">譜面の開始時に画面が暗転したまま止まる</a></li></ol></li></ol></details><details class="ng" open><summary>セイバーやトラッキング</summary><ol><li><div class="ni"><a href="tracking.html">トラッキングの問題</a><button type="button" class="tg" aria-expanded="false" aria-label="「トラッキングの問題」の節の一覧"></button></div><ol hidden><li><a href="tracking.html#tracking-quick">セイバーが飛ぶ・止まる・震える</a></li><li><a href="tracking.html#ir-reflect">赤外線を反射しやすいもの</a></li><li><a href="tracking.html#saber-lag">セイバーが遅れる・引っかかる</a></li><li><a href="tracking.html#saber-offset">セイバーの位置や角度が変わった</a></li><li><a href="tracking.html#guardian">ガーディアンや空間が頻繁にずれる</a></li><li><a href="tracking.html#radio">電波や磁場の影響を受けている場合</a></li></ol></li><li class=now><div class="ni"><a href="trackers.html" aria-current=page>トラッカーの問題</a><button type="button" class="tg" aria-expanded="true" aria-label="「トラッカーの問題」の節の一覧"></button></div><ol><li><a href="#tr-quick">ずれ方による原因の切り分け</a></li><li><a href="#tr-base">Base Station の配置</a></li><li><a href="#tr-geometry">位置や姿勢を決めにくい場所</a></li><li><a href="#tr-angle">トラッカーの向きと付け方</a></li><li><a href="#tr-tools">乱れを計測するソフト</a></li><li><a href="#tr-calib">Quest とトラッカーの座標合わせ</a></li><li><a href="#vive-tracker">ドングルの数とつなぎ方</a></li></ol></li></ol></details><details class="ng"><summary>音</summary><ol><li><div class="ni"><a href="audio.html">音声の問題</a><button type="button" class="tg" aria-expanded="false" aria-label="「音声の問題」の節の一覧"></button></div><ol hidden><li><a href="audio.html#audio-check">音声機器、音声遅延、フレームレートの確認</a></li><li><a href="audio.html#audio-isolate">原因の切り分け</a></li></ol></li></ol></details><details class="ng"><summary>設定と Mod</summary><ol><li><div class="ni"><a href="windows.html">Windows の設定</a><button type="button" class="tg" aria-expanded="false" aria-label="「Windows の設定」の節の一覧"></button></div><ol hidden><li><a href="windows.html#power-plan">電源プラン</a></li><li><a href="windows.html#game-mode">ゲームモード</a></li><li><a href="windows.html#recording">録画機能</a></li><li><a href="windows.html#game-bar">Game Bar</a></li><li><a href="windows.html#monitor-rate">モニターのリフレッシュレート</a></li></ol></li><li><div class="ni"><a href="nvidia.html">NVIDIA の設定</a><button type="button" class="tg" aria-expanded="false" aria-label="「NVIDIA の設定」の節の一覧"></button></div><ol hidden><li><a href="nvidia.html#nv-power">電源管理モード</a></li><li><a href="nvidia.html#shadowplay">ShadowPlay など</a></li><li><a href="nvidia.html#nv-broadcast">NVIDIA Broadcast</a></li></ol></li><li><div class="ni"><a href="vr-settings.html">Link と SteamVR の設定</a><button type="button" class="tg" aria-expanded="false" aria-label="「Link と SteamVR の設定」の節の一覧"></button></div><ol hidden><li><a href="vr-settings.html#asw">ASW の無効化</a></li><li><a href="vr-settings.html#mhl-resolution">HMD の解像度</a></li><li><a href="vr-settings.html#hmd-refresh">HMD のリフレッシュレート</a></li><li><a href="vr-settings.html#steamvr">SteamVR の解像度</a></li></ol></li><li><div class="ni"><a href="mod-settings.html">Mod とアバターの設定</a><button type="button" class="tg" aria-expanded="false" aria-label="「Mod とアバターの設定」の節の一覧"></button></div><ol hidden><li><a href="mod-settings.html#lipsync">リップシンクの非同期処理</a></li><li><a href="mod-settings.html#nalu-light">NalulunaAvatars の軽量化</a></li><li><a href="mod-settings.html#avatar-heavy">アバター自体の軽量化</a></li><li><a href="mod-settings.html#anti-alias">アンチエイリアス設定</a></li></ol></li><li><div class="ni"><a href="mod-stability.html">Mod による安定化と軽量化</a><button type="button" class="tg" aria-expanded="false" aria-label="「Mod による安定化と軽量化」の節の一覧"></button></div><ol hidden><li><a href="mod-stability.html#tuning-mods">軽量化・安定化に役立つ Mod</a></li><li><a href="mod-stability.html#heavy-mods">負荷の原因になりやすい Mod</a></li></ol></li></ol></details><details class="ng"><summary>やり方</summary><ol><li><div class="ni"><a href="howto.html">操作のやり方</a><button type="button" class="tg" aria-expanded="false" aria-label="「操作のやり方」の節の一覧"></button></div><ol hidden><li><a href="howto.html#open-odt">OculusDebugTool の開き方</a></li><li><a href="howto.html#apply-link">Link の設定の反映</a></li><li><a href="howto.html#open-graphics">「グラフィック設定」の開き方</a></li><li><a href="howto.html#open-settings">Windows の「設定」の開き方</a></li><li><a href="howto.html#find-mod">原因の Mod の特定</a></li></ol></li><li><div class="ni"><a href="usb.html">USB ポートの系統</a><button type="button" class="tg" aria-expanded="false" aria-label="「USB ポートの系統」の節の一覧"></button></div><ol hidden><li><a href="usb.html#usb-example">Z790 LiveMixer の例</a></li><li><a href="usb.html#usb-check">自分の PC で確認する方法</a></li></ol></li></ol></details><details class="ng"><summary>記事</summary><ol><li><div class="ni"><a href="about-asw.html">ASW</a><button type="button" class="tg" aria-expanded="false" aria-label="「ASW」の節の一覧"></button></div><ol hidden><li><a href="about-asw.html#asw-flow">ASW の仕組み</a></li><li><a href="about-asw.html#asw-weak">ASW が苦手な映像</a></li><li><a href="about-asw.html#asw-harm">Beat Saber で問題となる理由</a></li><li><a href="about-asw.html#asw-check">ASW が働いているかの見分け方</a></li><li><a href="about-asw.html#asw-values">OculusDebugTool で選べる値</a></li></ol></li><li><div class="ni"><a href="latency.html">遅延の変動が困る理由</a></div></li><li><div class="ni"><a href="headsets.html">Quest の機種ごとの違い</a><button type="button" class="tg" aria-expanded="false" aria-label="「Quest の機種ごとの違い」の節の一覧"></button></div><ol hidden><li><a href="headsets.html#hs-load">描画の負荷</a></li><li><a href="headsets.html#hs-tracking">トラッキング</a></li><li><a href="headsets.html#hs-audio">音声</a></li><li><a href="headsets.html#hs-wifi">無線 LAN と Air Link</a></li><li><a href="headsets.html#hs-q2">Quest 2 のソフトウェア更新</a></li></ol></li></ol></details></details>
+<nav class="rail" aria-label="目次"><details class="ng"><summary>重い・カクつく・映像が乱れる</summary><ol><li><div class="ni"><a href="performance.html">パフォーマンスの問題</a><button type="button" class="tg" aria-expanded="false" aria-label="「パフォーマンスの問題」の節の一覧"></button></div><ol hidden><li><a href="performance.html#first">すぐ確認できること</a></li><li><a href="performance.html#isolate">原因の切り分け</a></li><li><a href="performance.html#more">その他の軽量化方法</a></li></ol></li><li><div class="ni"><a href="fps.html">フレームレートの確認方法</a><button type="button" class="tg" aria-expanded="false" aria-label="「フレームレートの確認方法」の節の一覧"></button></div><ol hidden><li><a href="fps.html#fps-mods">フレームレートを表示する Mod</a></li><li><a href="fps.html#fps-result">フレームレートから疑う対象</a></li><li><a href="fps.html#fps-feel">見え方と操作の感覚から疑う対象</a></li></ol></li><li><div class="ni"><a href="link.html">Oculus Link の問題</a><button type="button" class="tg" aria-expanded="false" aria-label="「Oculus Link の問題」の節の一覧"></button></div><ol hidden><li><a href="link.html#hud">Performance HUD での確認</a></li><li><a href="link.html#streaming">配信ソフトの影響の確認</a></li><li><a href="link.html#odt">OculusDebugTool での設定</a></li><li><a href="link.html#link-bitrate">Link のビットレートの設定</a></li><li><a href="link.html#usb-test">USBテスト</a></li><li><a href="link.html#cable">ケーブルと USB ポートの確認</a></li></ol></li><li><div class="ni"><a href="freeze.html">HMD の映像だけが固まる問題</a><button type="button" class="tg" aria-expanded="false" aria-label="「HMD の映像だけが固まる問題」の節の一覧"></button></div><ol hidden><li><a href="freeze.html#freeze-range">詳細情報：不具合の起きるバージョン</a></li><li><a href="freeze.html#driver-version">NVIDIA ドライバーのバージョンの確認方法</a></li></ol></li></ol></details><details class="ng"><summary>Mod や譜面の問題</summary><ol><li><div class="ni"><a href="known-issues.html">既知の問題</a><button type="button" class="tg" aria-expanded="false" aria-label="「既知の問題」の節の一覧"></button></div><ol hidden><li><a href="known-issues.html#fakewall">FakeWall を使った譜面が正常にプレイできない</a></li><li><a href="known-issues.html#saber-frame">セイバーの表示位置が1フレーム分遅れる</a></li><li><a href="known-issues.html#underswing">トラッキングの不具合でスイング角度が狂う</a></li><li><a href="known-issues.html#ne-me">NoodleExtensions と MappingExtensions が衝突する</a></li><li><a href="known-issues.html#playlist-manager">PlaylistManager が Mod の一覧に見当たらない</a></li></ol></li><li><div class="ni"><a href="cases.html">事例集</a><button type="button" class="tg" aria-expanded="false" aria-label="「事例集」の節の一覧"></button></div><ol hidden><li><a href="cases.html#ppp-hitbloq">譜面の開始時に画面が暗転したまま止まる</a></li></ol></li></ol></details><details class="ng" open><summary>セイバーやトラッキング</summary><ol><li><div class="ni"><a href="tracking.html">トラッキングの問題</a><button type="button" class="tg" aria-expanded="false" aria-label="「トラッキングの問題」の節の一覧"></button></div><ol hidden><li><a href="tracking.html#tracking-quick">セイバーが飛ぶ・止まる・震える</a></li><li><a href="tracking.html#ir-reflect">赤外線を反射しやすいもの</a></li><li><a href="tracking.html#saber-lag">セイバーが遅れる・引っかかる</a></li><li><a href="tracking.html#saber-offset">セイバーの位置や角度が変わった</a></li><li><a href="tracking.html#guardian">ガーディアンや空間が頻繁にずれる</a></li><li><a href="tracking.html#radio">電波や磁場の影響を受けている場合</a></li></ol></li><li class=now><div class="ni"><a href="trackers.html" aria-current=page>トラッカーの問題</a><button type="button" class="tg" aria-expanded="true" aria-label="「トラッカーの問題」の節の一覧"></button></div><ol><li><a href="#tr-quick">ずれ方による原因の切り分け</a></li><li><a href="#tr-base">Base Station の配置</a></li><li><a href="#tr-geometry">位置や姿勢を決めにくい場所</a></li><li><a href="#tr-angle">トラッカーの向きと付け方</a></li><li><a href="#tr-tools">乱れを計測するソフト</a></li><li><a href="#tr-calib">Quest とトラッカーの座標合わせ</a></li><li><a href="#vive-tracker">ドングルの数とつなぎ方</a></li></ol></li></ol></details><details class="ng"><summary>音</summary><ol><li><div class="ni"><a href="audio.html">音声の問題</a><button type="button" class="tg" aria-expanded="false" aria-label="「音声の問題」の節の一覧"></button></div><ol hidden><li><a href="audio.html#audio-check">音声機器、音声遅延、フレームレートの確認</a></li><li><a href="audio.html#audio-isolate">原因の切り分け</a></li></ol></li></ol></details><details class="ng"><summary>設定と Mod</summary><ol><li><div class="ni"><a href="windows.html">Windows の設定</a><button type="button" class="tg" aria-expanded="false" aria-label="「Windows の設定」の節の一覧"></button></div><ol hidden><li><a href="windows.html#power-plan">電源プラン</a></li><li><a href="windows.html#game-mode">ゲームモード</a></li><li><a href="windows.html#recording">録画機能</a></li><li><a href="windows.html#game-bar">Game Bar</a></li><li><a href="windows.html#monitor-rate">モニターのリフレッシュレート</a></li></ol></li><li><div class="ni"><a href="nvidia.html">NVIDIA の設定</a><button type="button" class="tg" aria-expanded="false" aria-label="「NVIDIA の設定」の節の一覧"></button></div><ol hidden><li><a href="nvidia.html#nv-power">電源管理モード</a></li><li><a href="nvidia.html#shadowplay">ShadowPlay など</a></li><li><a href="nvidia.html#nv-broadcast">NVIDIA Broadcast</a></li></ol></li><li><div class="ni"><a href="vr-settings.html">Link と SteamVR の設定</a><button type="button" class="tg" aria-expanded="false" aria-label="「Link と SteamVR の設定」の節の一覧"></button></div><ol hidden><li><a href="vr-settings.html#asw">ASW の無効化</a></li><li><a href="vr-settings.html#mhl-resolution">HMD の解像度</a></li><li><a href="vr-settings.html#hmd-refresh">HMD のリフレッシュレート</a></li><li><a href="vr-settings.html#steamvr">SteamVR の解像度</a></li></ol></li><li><div class="ni"><a href="mod-settings.html">Mod とアバターの設定</a><button type="button" class="tg" aria-expanded="false" aria-label="「Mod とアバターの設定」の節の一覧"></button></div><ol hidden><li><a href="mod-settings.html#lipsync">リップシンクの非同期処理</a></li><li><a href="mod-settings.html#nalu-light">NalulunaAvatars の軽量化</a></li><li><a href="mod-settings.html#avatar-heavy">アバター自体の軽量化</a></li><li><a href="mod-settings.html#anti-alias">アンチエイリアス設定</a></li></ol></li><li><div class="ni"><a href="mod-stability.html">Mod による安定化と軽量化</a><button type="button" class="tg" aria-expanded="false" aria-label="「Mod による安定化と軽量化」の節の一覧"></button></div><ol hidden><li><a href="mod-stability.html#tuning-mods">軽量化・安定化に役立つ Mod</a></li><li><a href="mod-stability.html#heavy-mods">負荷の原因になりやすい Mod</a></li></ol></li></ol></details><details class="ng"><summary>やり方</summary><ol><li><div class="ni"><a href="howto.html">操作のやり方</a><button type="button" class="tg" aria-expanded="false" aria-label="「操作のやり方」の節の一覧"></button></div><ol hidden><li><a href="howto.html#open-odt">OculusDebugTool の開き方</a></li><li><a href="howto.html#apply-link">Link の設定の反映</a></li><li><a href="howto.html#open-graphics">「グラフィック設定」の開き方</a></li><li><a href="howto.html#open-settings">Windows の「設定」の開き方</a></li><li><a href="howto.html#find-mod">原因の Mod の特定</a></li></ol></li><li><div class="ni"><a href="usb.html">USB ポートの系統</a><button type="button" class="tg" aria-expanded="false" aria-label="「USB ポートの系統」の節の一覧"></button></div><ol hidden><li><a href="usb.html#usb-example">Z790 LiveMixer の例</a></li><li><a href="usb.html#usb-check">自分の PC で確認する方法</a></li></ol></li></ol></details><details class="ng"><summary>記事</summary><ol><li><div class="ni"><a href="about-asw.html">ASW</a><button type="button" class="tg" aria-expanded="false" aria-label="「ASW」の節の一覧"></button></div><ol hidden><li><a href="about-asw.html#asw-flow">ASW の仕組み</a></li><li><a href="about-asw.html#asw-weak">ASW が苦手な映像</a></li><li><a href="about-asw.html#asw-harm">Beat Saber で問題となる理由</a></li><li><a href="about-asw.html#asw-check">ASW が働いているかの見分け方</a></li><li><a href="about-asw.html#asw-values">OculusDebugTool で選べる値</a></li></ol></li><li><div class="ni"><a href="latency.html">遅延の変動が困る理由</a></div></li><li><div class="ni"><a href="headsets.html">Quest の機種ごとの違い</a><button type="button" class="tg" aria-expanded="false" aria-label="「Quest の機種ごとの違い」の節の一覧"></button></div><ol hidden><li><a href="headsets.html#hs-load">描画の負荷</a></li><li><a href="headsets.html#hs-tracking">トラッキング</a></li><li><a href="headsets.html#hs-audio">音声</a></li><li><a href="headsets.html#hs-wifi">無線 LAN と Air Link</a></li><li><a href="headsets.html#hs-q2">Quest 2 のソフトウェア更新</a></li></ol></li></ol></details></nav>
+<main>
+<p class="crumb"><a href="../index.html">トップ</a><span aria-hidden="true">›</span><span>セイバーやトラッキング</span></p>
+<h1 id="trackers">VIVE Tracker・Tundra Tracker の問題</h1>
+<aside class="nb warn"><span class="ic" role="img" aria-label="注意"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 22.500 21h-21z"/><path d="M12 10v5M12 18v.1"/></svg></span><div><p>このページの内容は、yas が利用している下記の環境で検証などがされています。</p>
+<ul>
+<li>Base Station：Base Station 2.0 を4台</li>
+<li>トラッカー：VIVE Tracker (3.0) と Tundra Tracker を合わせて最大9個</li>
+<li>HMD：Quest（主に Quest 2 の有線 Link で Beat Saber に <code>-vrmode oculus</code> を指定）</li>
+</ul></div></aside>
+
+<h2 id="tr-quick">ずれ方による原因の切り分け</h2>
+<table>
+<thead>
+<tr>
+<th>ずれ方</th>
+<th>確認するもの</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>全部のトラッカーが同じ向きにまとめてずれる</td>
+<td><a href="#tr-calib">座標合わせ</a></td>
+</tr>
+<tr>
+<td>特定の1個だけが飛ぶ、震える</td>
+<td><a href="#tr-angle">そのトラッカーの向きと付け方</a>。服や体で隠れていないか</td>
+</tr>
+<tr>
+<td>特定の場所や特定の方向を向いたときだけ乱れる</td>
+<td><a href="#tr-base">Base Station の配置</a>、<a href="tracking.html#ir-reflect">反射するもの</a></td>
+</tr>
+<tr>
+<td>何個も同時に途切れる、反応が遅れる</td>
+<td><a href="#vive-tracker">ドングルの数とつなぎ方</a>、<a href="tracking.html#radio">電波</a></td>
+</tr>
+</tbody>
+</table>
+<p>見当がつかないときは<a href="#tr-tools">計測するソフト</a>でトラッキングが乱れた場所と時刻を記録する方法もあります。</p>
+
+<ol class="steps sec">
+<li id="tr-base"><details><summary><b>Base Station の配置<a class="tag" href="contents.html#tag-station">Base Station</a></b><span class="w">Base Station を<strong>頭より高い位置</strong>に置き、プレイエリアの中央へ向ける</span></summary><div class="in">
+<p>Base Station の配置はまず公式の案内に合わせます。</p>
+<table>
+<thead>
+<tr>
+<th>項目</th>
+<th>公式の案内</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>高さ</td>
+<td>頭より高い位置。床から 2 m 以上</td>
+</tr>
+<tr>
+<td>向き</td>
+<td>プレイエリアの中央へ向け、下に傾ける（Valve は 30～45度、HTC は 25～35度）</td>
+</tr>
+<tr>
+<td>位置</td>
+<td>2台なら、部屋の対角の隅に向かい合わせて置く。Valve は間隔を 5 m 以内としている</td>
+</tr>
+<tr>
+<td>台数</td>
+<td>2台が基本。5×5 m を超える広さでは追加する。最大4台で 10×10 m まで</td>
+</tr>
+<tr>
+<td>機器との距離</td>
+<td>0.5 m 以上離す。最大4台で使う場合の案内では 7 m 以内</td>
+</tr>
+<tr>
+<td>固定</td>
+<td>振動しない場所に動かないように固定する</td>
+</tr>
+<tr>
+<td>チャンネル</td>
+<td>1台ずつ別のチャンネルにする。SteamVR で自動設定できる</td>
+</tr>
+</tbody>
+</table>
+<p>Base Station 2.0 は1台ずつ独立して動くため、同期ケーブルやペアリングは必要ありません。ただし、Base Station どうしの位置関係はトラッカーなどの機器が複数の Base Station の光を同時に受けることで求められます。<strong>Base Station の光が届く範囲が隣の Base Station と重なるように</strong>向きを決めます。</p>
+<p><strong>公式の案内</strong></p>
+<ul>
+<li>Valve：<a href="https://help.steampowered.com/en/faqs/view/1AF1-670B-FF5C-3323">Index Base Station &amp; Lighthouse Tracking（英語）</a></li>
+<li>HTC：<a href="https://www.vive.com/jp/support/vive-pro/category_howto/tips-for-setting-up-the-base-stations.html">ベースステーション 2.0 を設置するときのヒント</a></li>
+<li>HTC：<a href="https://business.vive.com/jp/support/vive-pro2/category_howto/considerations-to-make-when-installing-more-than-two-base-stations.html">3台以上を設置するときの注意点</a></li>
+<li>HTC：<a href="https://www.vive.com/jp/support/vive-pro/category_howto/can-i-use-an-odd-number-of-base-stations.html">奇数台で使えるか（独立して動作することの説明）</a></li>
+</ul>
+</div></details></li>
+<li id="tr-geometry"><details><summary><b>位置や姿勢を決めにくい場所<a class="tag" href="contents.html#tag-station">Base Station</a></b><span class="w">トラッカーが1台の Base Station からしか見えない場所などを確認する</span></summary><div class="in">
+<p>Base Station から分かるのはトラッカーが見える方向で、距離は直接測れません。そのため、Base Station とトラッカーの位置関係によっては位置や姿勢が1つに決まりにくくなり、トラッカーが震えたり飛んだりすることがあります。</p>
+<figure><div class="scroll"><svg viewBox="0 0 800 330" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="部屋を横から見た図。左右の高い位置に Base Station が1台ずつある。2台を結ぶ直線の近くは位置が決まりにくく、直線から離れた低い位置では2台からの方向がはっきり交わって位置が決まる">
+<path stroke="var(--line)" d="M0 306h800"/>
+<rect fill="var(--bad)" stroke="none" opacity=".12" x="96" y="50" width="608" height="44" rx="22"/><path stroke="var(--bad)" stroke-dasharray="8 7" d="M100 72h600"/>
+<path fill="var(--bg)" d="M66 54h26q8 18 0 36H66zM734 54h-26q-8 18 0 36h26z"/>
+<path stroke="var(--accent)" d="M100 80 390 232M700 80 410 232"/>
+<rect fill="var(--bad)" stroke="none" x="388" y="62" width="24" height="20" rx="5"/><rect fill="var(--accent)" stroke="none" x="388" y="224" width="24" height="20" rx="5"/>
+<g font-size="17" text-anchor="middle" stroke="none" fill="currentColor"><text x="82" y="38">Base Station</text><text x="718" y="38">Base Station</text><text x="400" y="38">直線の近く：直線に沿った位置が決まりにくい</text><text x="400" y="272">離れた場所：2つの方向が交わり、位置が決まる</text></g></svg></div><figcaption>部屋を横から見た図。発生条件：2台だけで使う場合や2台からしか見えない場合。</figcaption></figure>
+<ul>
+<li><strong>1台からしか見えない場所</strong>：距離はトラッカーの中のセンサーどうしのわずかな見え方の違いから求めるしかありません。そのため、Base Station に近づく方向と遠ざかる方向の誤差が大きくなります。Base Station から遠いほど、誤差も増えます。</li>
+<li><strong>2台を結ぶ直線の近く</strong>：2台から見える方向がほぼ一直線に並ぶため、2台から見えていても直線に沿った位置が決まりにくいです。2台とも腰や胸の高さに置くとこの直線がプレイエリアの中を通ります。Base Station を頭より高い位置に置けば、この直線がプレイエリアの中を通りにくくなります。</li>
+<li><strong>光を受けるセンサーが少ない向き</strong>：センサーが4～5個まで減ると、別の姿勢でもほぼ同じ見え方になり、姿勢が1つに決まらないことがあります（<a href="#tr-angle">トラッカーの向き</a>）。</li>
+</ul>
+<p>Base Station 4台を部屋の四隅に置くと、別の2台の組み合わせで補えるため、位置や姿勢が決まりにくい場所が減ります。ただし、体や家具で隠れて1～2台からしか見えなくなると、トラッカーの位置や姿勢が決まりにくくなります。</p>
+<div class="tool" id="sim"><p class="t">Base Station の配置シミュレーション</p>
+<div class="row" role="group" aria-label="台数"><button type="button" data-n="2">対角に2台</button><button type="button" data-n="3">3台</button><button type="button" data-n="4">四隅に4台</button></div>
+<div class="simg"><svg viewBox="-3 -3 6 6" id="sim-s" role="group" aria-label="5×5 m の部屋を上から見た図。Base Station の位置に応じた色分け"></svg>
+<div><label>Base Station の高さ<output id="sim-ho"></output><input type="range" id="sim-h" min="0.6" max="2.4" step="0.2" value="2.2"></label>
+<label>トラッカーの高さ<output id="sim-zo"></output><input type="range" id="sim-z" min="0.1" max="2.1" step="0.1" value="1"></label>
+<label class="c"><input type="checkbox" id="sim-b">1台が体で隠れた場合（場所ごとに最も悪い組み合わせ）</label>
+<ul class="lg"><li><i class="g0"></i>決まりやすい</li><li><i class="g1"></i>やや決まりにくい</li><li><i class="g2"></i>決まりにくい</li><li><i class="g3"></i>どの Base Station からも見えない</li></ul>
+<p id="sim-o" aria-live="polite"></p></div></div>
+<p class="h">番号の付いた印：ドラッグか矢印キーで移動。Base Station が部屋の中央を向いている場合の計算上の目安で、トラッカーの向き、家具の遮り、反射は含まない。</p></div>
+<h3>対処</h3>
+<p>トラッキングが乱れる場所にトラッカーを置き、何台の Base Station から見えているかをその場所から見回して確認します。どこでも、<strong>違う方向にある2台以上から見える</strong>ように、Base Station の位置と向きを調整します。</p>
+</div></details></li>
+<li id="tr-angle"><details><summary><b>トラッカーの向きと付け方<a class="tag" href="contents.html#tag-tracker">トラッカー</a></b><span class="w">トラッカーを、センサーが Base Station から見える向きに付ける</span></summary><div class="in">
+<p>トラッカーは表面に並んだセンサーで Base Station の光を受けます。トラッカーの位置を求めるには1台の Base Station から5個ほどのセンサーに光が当たる必要があります。Base Station に対する角度によって光を受けるセンサーの数と並び方が変わるため、同じ場所でも<strong>トラッカーの向きによってトラッキングの安定性が変わります</strong>。</p>
+<div class="tool" id="ang"><label class="t" for="ang-r">トラッカーの傾きと光を受けるセンサーの数</label>
+<svg viewBox="0 0 640 210" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="var(--bg)" d="M28 82h26q8 23 0 46H28z"/><path stroke="var(--accent)" stroke-dasharray="7 7" d="M66 105h400"/><g id="ang-t"><path fill="var(--accent)" stroke="none" opacity=".16" d="M520 105 565 183A90 90 0 1 1 565 27z" id="ang-f"/><path fill="var(--bg)" d="M534 69l-30 12v48l30 12z"/><path d="M534 95h14v20h-14"/></g><g font-size="15" stroke="none" fill="currentColor"><text x="24" y="66">Base Station</text></g></svg>
+<input type="range" id="ang-r" min="0" max="150" step="15" value="0"><output id="ang-o" for="ang-r"></output>
+<div class="cmp" id="ang-c"></div>
+<p class="h">1台の Base Station から 3 m 離れた場合の計算値。0度は上面が Base Station の真正面を向いた状態。</p></div>
+<table>
+<thead>
+<tr>
+<th>項目</th>
+<th>VIVE Tracker (3.0)</th>
+<th>Tundra Tracker</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-h="
+
+項目">センサーの数</td>
+<td data-h="VIVE Tracker (3.0)">20個</td>
+<td data-h="Tundra Tracker">18個</td>
+</tr>
+<tr>
+<td data-h="
+
+項目">大きさ（幅×奥行き）</td>
+<td data-h="VIVE Tracker (3.0)">70.9×79.0 mm</td>
+<td data-h="Tundra Tracker">50.2×50.2 mm</td>
+</tr>
+<tr>
+<td data-h="
+
+項目">光を受けられる範囲</td>
+<td data-h="VIVE Tracker (3.0)">240度（真正面から120度まで）</td>
+<td data-h="Tundra Tracker">公表されていない。計算では真正面から105度付近まで</td>
+</tr>
+<tr>
+<td data-h="
+
+項目">有利な向き</td>
+<td data-h="VIVE Tracker (3.0)">真正面より30～60度ほど斜め</td>
+<td data-h="Tundra Tracker">真正面とその近く</td>
+</tr>
+<tr>
+<td data-h="
+
+項目">不利な向き</td>
+<td data-h="VIVE Tracker (3.0)">裏側（取り付け面の側）</td>
+<td data-h="Tundra Tracker">真横から裏側</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>VIVE Tracker (3.0)</strong>：上面を Base Station へまっすぐ向けると、光を受けるセンサーは5個ほどに減ります。少し斜めのほうがセンサーが増え、誤差も小さくなります。</li>
+<li><strong>Tundra Tracker</strong>：上面を Base Station へ向けた状態が最も有利で、横を向くほど不利になります。真横では奥行きの誤差が真正面の約1.8倍、同じ角度の VIVE Tracker (3.0) の約1.5倍になる計算です。真横でも方向による差が大きいため、取り付けの向きを90度回すだけでトラッキングが安定することもあります。小さい分、センサーどうしの間隔が狭く、Base Station から離れたときに誤差が大きくなりやすいです。</li>
+<li><strong>裏側</strong>：どちらも取り付け面の側からは光をほとんど受けられません。</li>
+</ul>
+<h3>対処</h3>
+<ol>
+<li>トラッカーの上面を体の外側へ向け、服、ベルト、手で覆わないようにする。Tundra Tracker はシリコンカバーも避ける。</li>
+<li>トラッキングが乱れるトラッカーは角度を少しずつ変えて安定性を比べる。Tundra Tracker なら、上面がよく見える Base Station のほうを向くようにする。</li>
+<li>横を向きやすい部位や隠れやすい部位には VIVE Tracker (3.0) を付け、Tundra Tracker と入れ替えて比べる。</li>
+</ol>
+<aside class="nb info"><span class="ic" role="img" aria-label="情報"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 11v6M12 7v.1"/></svg></span><div><p>角度ごとの数値は公開されているセンサーの配置から計算した目安で、実測ではありません。</p></div></aside>
+<p>メーカーの資料：<a href="https://developer.vive.com/documents/850/HTC_Vive_Tracker_3.0_Developer_Guidelines_v1.1_06022021.pdf">VIVE Tracker (3.0) 開発者向けガイド（英語、PDF）</a>、<a href="https://tundra-labs.github.io/tundra-tracker-docs/tracker_hardware/">Tundra Tracker のセンサーの位置（英語）</a></p>
+</div></details></li>
+<li id="tr-tools"><details><summary><b>トラッキングの乱れを計測するソフト<a class="tag" href="contents.html#tag-svr">SteamVR</a></b><span class="w">トラッキングが乱れた場所と時刻をソフトで記録する</span></summary><div class="in">
+<p>どれも有志が作ったソフトで、SteamVR を起動して使います。</p>
+<table>
+<thead>
+<tr>
+<th>ソフト</th>
+<th>分かること</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://github.com/Poofy1/base-station-debug">lhdebug</a>（Base Station 2.0 用）</td>
+<td>プレイしている間の途切れ、飛び、震えを記録し、部屋の3D表示に場所ごとの色で重ねる。何台の Base Station から見えるかの予測と原因の候補も表示する</td>
+</tr>
+<tr>
+<td><a href="https://qiita.com/sator_imaging/items/d91479d4a32524621a5c">SteamVR Device Monitor</a></td>
+<td>機器の位置と状態を PC の画面に表示し、位置の細かい震えを検出する。2019年のバージョン</td>
+</tr>
+<tr>
+<td><a href="https://nono-00.itch.io/base-station-fov-viewer">Base Station FOV Viewer</a></td>
+<td>各 Base Station の視野の範囲を VR の中に表示する。対応するコントローラーは VIVE と Index</td>
+</tr>
+</tbody>
+</table>
+<aside class="nb info"><span class="ic" role="img" aria-label="情報"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 11v6M12 7v.1"/></svg></span><div><p>lhdebug が示す原因は作者が「手がかりとして扱う」よう説明しています。表示された対処を1つずつ試し、トラッキングの乱れが減るかを確認します。</p></div></aside>
+</div></details></li>
+<li id="tr-calib"><details><summary><b>Quest とトラッカーの座標合わせ<a class="tag" href="contents.html#tag-tracker">トラッカー</a></b><span class="w">Quest と Base Station の座標を合わせ直す</span></summary><div class="in">
+<p>Quest と Base Station は別々の座標で位置を測っています。そのため、Quest でトラッカーを使うには2つの座標を合わせる必要があります。<strong>座標がずれると全部のトラッカーがまとめてずれます。</strong></p>
+<table>
+<thead>
+<tr>
+<th>プレイ方法</th>
+<th>座標を合わせるもの</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>-vrmode oculus</code> を指定し、SteamVR を通さずにプレイする（BSManager では <code>Oculus Mode</code>）</td>
+<td><a href="https://nalulululuna.fanbox.cc/posts/3849327">NalulunaSpaceCalibrator</a>（Mod。支援が必要）</td>
+</tr>
+<tr>
+<td>SteamVR でプレイする</td>
+<td><a href="https://store.steampowered.com/app/3368750/Space_Calibrator/">Space Calibrator</a>（SteamVR のアドオン）</td>
+</tr>
+</tbody>
+</table>
+<p>Beat Saber 1.29.4 以降では既定の OpenXR ランタイムもプレイ方法に合わせて指定する必要があります。</p>
+<ul>
+<li><strong><code>-vrmode oculus</code> でプレイする場合</strong>：PC の Meta Horizon Link アプリの「設定」を開き、「OpenXRランタイム」の「Meta Horizon Linkをアクティブに設定」を押します。トラッカーのために SteamVR を一緒に起動する場合も同じです。</li>
+<li><strong>SteamVR でプレイする場合</strong>：SteamVR の設定（開発者）で SteamVR を指定します。</li>
+</ul>
+<figure class="shot"><a href="../images/link/mhl-openxr.png"><img src="../images/link/mhl-openxr.png" width="1330" height="116" alt="Meta Horizon Link の「設定」にある「OpenXRランタイム」。「Meta Horizon LinkはアクティブなOpenXRランタイムに設定されています。」と表示され、「Meta Horizon Linkをアクティブに設定」のボタンが薄く表示されている" loading="lazy"></a><figcaption>Meta Horizon Link を指定済みの画面。未指定の場合はボタンを押せる。</figcaption></figure>
+<p><code>-vrmode oculus</code> で VIVE Tracker などを使い、フルボディトラッキングをする場合は NalulunaSpaceCalibrator と NalulunaAvatars を組み合わせるのが yas の知る限り事実上唯一の方法です。</p>
+<p><strong>NalulunaSpaceCalibrator の使い方</strong></p>
+<ol>
+<li>HMD に座標合わせ専用のトラッカーを固定する（yas は Tundra Tracker を使用）。</li>
+<li>SteamVR でトラッカーが認識されていることを確認し、Beat Saber を起動する。</li>
+<li>Mod の画面で <code>Reference</code> に HMD、<code>Target</code> に HMD へ付けたトラッカーを選ぶ。</li>
+<li><code>Keep Calibrating in Menu</code> をオンにし、頭を8の字にゆっくり動かす。</li>
+</ol>
+<aside class="nb warn"><span class="ic" role="img" aria-label="注意"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 22.500 21h-21z"/><path d="M12 10v5M12 18v.1"/></svg></span><div><p>HMD に付けたトラッカーが乱れたり、固定がゆるんで動いたりすると、全部のトラッカーの位置がずれます。HMD のトラッカーはどの方向を向いても Base Station から見える位置にしっかり固定します。</p></div></aside>
+<aside class="nb info"><span class="ic" role="img" aria-label="情報"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 11v6M12 7v.1"/></svg></span><div><p>Index コントローラーも Index の HMD や Link Box なしで使えます。その場合はトラッカーと同じように座標を合わせます。</p></div></aside>
+</div></details></li>
+<li id="vive-tracker"><details><summary><b>ドングルの数とつなぎ方<a class="tag" href="contents.html#tag-usb">USB</a></b><span class="w">1つのルートハブにつなぐトラッカーのドングルを減らす</span></summary><div class="in">
+<p>1つのルートハブに VIVE Tracker の USB ドングルをつなぎすぎると、トラッキングの問題が生じやすくなります。ドングルは<strong>1つのルートハブにつき多くても7個程度まで</strong>にします（経験上の目安）。</p>
+<p>USB コントローラーが同時に扱える接続の数には上限があり、HMD やキーボードなど、ほかの USB 機器もその枠を使います。ドングルが7個を超えるときは別のルートハブのポートに分けてつなぎます。</p>
+<div class="refs"><p class="ref"><span>関連</span> <a href="usb.html">USB ポートの系統の見分け方</a></p></div></div></details></li>
+</ol>
+
+<section class="next"><h2>解決しない場合</h2><ul><li><a href="tracking.html"><span>セイバーが飛ぶ、遅れる</span><b>トラッキングの問題</b></a></li><li><a href="performance.html"><span>映像のカクつきも同時に起きる</span><b>パフォーマンスの問題</b></a></li></ul></section>
+<p class="back"><a href="../index.html#symptoms">症状別の対処手順などに戻る</a></p>
+</main></div><nav class="low" aria-label="画面下の移動"><button type="button" data-search>検索</button><button type="button" data-toc>目次</button><a href="navi.html">クイックガイド</a></nav>
+<footer class="ft"><p>yas の個人的な知識や情報をまとめているサイトです。Beat Saber の公式とは一切関係ありません。</p></footer>
+<script src="../assets/app.js"></script>
+</body>
+</html>

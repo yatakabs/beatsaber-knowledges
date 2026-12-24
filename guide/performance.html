@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>パフォーマンスの問題｜Beat Saber 野良ナレッジベース</title>
+<meta name="description" content="Beat Saber が重い、カクつく、フレームレートが HMD のリフレッシュレートに届かない、映像がガビガビするときの対処。使用環境による絞り込みに対応。">
+<meta property="og:type" content="article">
+<meta property="og:title" content="パフォーマンスの問題｜Beat Saber 野良ナレッジベース">
+<meta property="og:description" content="Beat Saber が重い、カクつく、フレームレートが HMD のリフレッシュレートに届かない、映像がガビガビするときの対処。使用環境による絞り込みに対応。">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&amp;display=swap">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header class="bar"><div><a href="../index.html">Beat Saber 野良ナレッジベース</a><nav aria-label="サイト"><a href="navi.html">クイックガイド</a><button type="button" class="sb" data-search>検索</button><a href="../index.html#symptoms">症状別の対処手順など</a><a href="contents.html">索引</a></nav></div></header>
+<div class="wrap">
+<details class="menu"><summary>目次</summary><details class="ng" open><summary>重い・カクつく・映像が乱れる</summary><ol><li class=now><div class="ni"><a href="performance.html" aria-current=page>パフォーマンスの問題</a><button type="button" class="tg" aria-expanded="true" aria-label="「パフォーマンスの問題」の節の一覧"></button></div><ol><li><a href="#first">すぐ確認できること</a></li><li><a href="#isolate">原因の切り分け</a></li><li><a href="#more">その他の軽量化方法</a></li></ol></li><li><div class="ni"><a href="fps.html">フレームレートの確認方法</a><button type="button" class="tg" aria-expanded="false" aria-label="「フレームレートの確認方法」の節の一覧"></button></div><ol hidden><li><a href="fps.html#fps-mods">フレームレートを表示する Mod</a></li><li><a href="fps.html#fps-result">フレームレートから疑う対象</a></li><li><a href="fps.html#fps-feel">見え方と操作の感覚から疑う対象</a></li></ol></li><li><div class="ni"><a href="link.html">Oculus Link の問題</a><button type="button" class="tg" aria-expanded="false" aria-label="「Oculus Link の問題」の節の一覧"></button></div><ol hidden><li><a href="link.html#hud">Performance HUD での確認</a></li><li><a href="link.html#streaming">配信ソフトの影響の確認</a></li><li><a href="link.html#odt">OculusDebugTool での設定</a></li><li><a href="link.html#link-bitrate">Link のビットレートの設定</a></li><li><a href="link.html#usb-test">USBテスト</a></li><li><a href="link.html#cable">ケーブルと USB ポートの確認</a></li></ol></li><li><div class="ni"><a href="freeze.html">HMD の映像だけが固まる問題</a><button type="button" class="tg" aria-expanded="false" aria-label="「HMD の映像だけが固まる問題」の節の一覧"></button></div><ol hidden><li><a href="freeze.html#freeze-range">詳細情報：不具合の起きるバージョン</a></li><li><a href="freeze.html#driver-version">NVIDIA ドライバーのバージョンの確認方法</a></li></ol></li></ol></details><details class="ng"><summary>Mod や譜面の問題</summary><ol><li><div class="ni"><a href="known-issues.html">既知の問題</a><button type="button" class="tg" aria-expanded="false" aria-label="「既知の問題」の節の一覧"></button></div><ol hidden><li><a href="known-issues.html#fakewall">FakeWall を使った譜面が正常にプレイできない</a></li><li><a href="known-issues.html#saber-frame">セイバーの表示位置が1フレーム分遅れる</a></li><li><a href="known-issues.html#underswing">トラッキングの不具合でスイング角度が狂う</a></li><li><a href="known-issues.html#ne-me">NoodleExtensions と MappingExtensions が衝突する</a></li><li><a href="known-issues.html#playlist-manager">PlaylistManager が Mod の一覧に見当たらない</a></li></ol></li><li><div class="ni"><a href="cases.html">事例集</a><button type="button" class="tg" aria-expanded="false" aria-label="「事例集」の節の一覧"></button></div><ol hidden><li><a href="cases.html#ppp-hitbloq">譜面の開始時に画面が暗転したまま止まる</a></li></ol></li></ol></details><details class="ng"><summary>セイバーやトラッキング</summary><ol><li><div class="ni"><a href="tracking.html">トラッキングの問題</a><button type="button" class="tg" aria-expanded="false" aria-label="「トラッキングの問題」の節の一覧"></button></div><ol hidden><li><a href="tracking.html#tracking-quick">セイバーが飛ぶ・止まる・震える</a></li><li><a href="tracking.html#ir-reflect">赤外線を反射しやすいもの</a></li><li><a href="tracking.html#saber-lag">セイバーが遅れる・引っかかる</a></li><li><a href="tracking.html#saber-offset">セイバーの位置や角度が変わった</a></li><li><a href="tracking.html#guardian">ガーディアンや空間が頻繁にずれる</a></li><li><a href="tracking.html#radio">電波や磁場の影響を受けている場合</a></li></ol></li><li><div class="ni"><a href="trackers.html">トラッカーの問題</a><button type="button" class="tg" aria-expanded="false" aria-label="「トラッカーの問題」の節の一覧"></button></div><ol hidden><li><a href="trackers.html#tr-quick">ずれ方による原因の切り分け</a></li><li><a href="trackers.html#tr-base">Base Station の配置</a></li><li><a href="trackers.html#tr-geometry">位置や姿勢を決めにくい場所</a></li><li><a href="trackers.html#tr-angle">トラッカーの向きと付け方</a></li><li><a href="trackers.html#tr-tools">乱れを計測するソフト</a></li><li><a href="trackers.html#tr-calib">Quest とトラッカーの座標合わせ</a></li><li><a href="trackers.html#vive-tracker">ドングルの数とつなぎ方</a></li></ol></li></ol></details><details class="ng"><summary>音</summary><ol><li><div class="ni"><a href="audio.html">音声の問題</a><button type="button" class="tg" aria-expanded="false" aria-label="「音声の問題」の節の一覧"></button></div><ol hidden><li><a href="audio.html#audio-check">音声機器、音声遅延、フレームレートの確認</a></li><li><a href="audio.html#audio-isolate">原因の切り分け</a></li></ol></li></ol></details><details class="ng"><summary>設定と Mod</summary><ol><li><div class="ni"><a href="windows.html">Windows の設定</a><button type="button" class="tg" aria-expanded="false" aria-label="「Windows の設定」の節の一覧"></button></div><ol hidden><li><a href="windows.html#power-plan">電源プラン</a></li><li><a href="windows.html#game-mode">ゲームモード</a></li><li><a href="windows.html#recording">録画機能</a></li><li><a href="windows.html#game-bar">Game Bar</a></li><li><a href="windows.html#monitor-rate">モニターのリフレッシュレート</a></li></ol></li><li><div class="ni"><a href="nvidia.html">NVIDIA の設定</a><button type="button" class="tg" aria-expanded="false" aria-label="「NVIDIA の設定」の節の一覧"></button></div><ol hidden><li><a href="nvidia.html#nv-power">電源管理モード</a></li><li><a href="nvidia.html#shadowplay">ShadowPlay など</a></li><li><a href="nvidia.html#nv-broadcast">NVIDIA Broadcast</a></li></ol></li><li><div class="ni"><a href="vr-settings.html">Link と SteamVR の設定</a><button type="button" class="tg" aria-expanded="false" aria-label="「Link と SteamVR の設定」の節の一覧"></button></div><ol hidden><li><a href="vr-settings.html#asw">ASW の無効化</a></li><li><a href="vr-settings.html#mhl-resolution">HMD の解像度</a></li><li><a href="vr-settings.html#hmd-refresh">HMD のリフレッシュレート</a></li><li><a href="vr-settings.html#steamvr">SteamVR の解像度</a></li></ol></li><li><div class="ni"><a href="mod-settings.html">Mod とアバターの設定</a><button type="button" class="tg" aria-expanded="false" aria-label="「Mod とアバターの設定」の節の一覧"></button></div><ol hidden><li><a href="mod-settings.html#lipsync">リップシンクの非同期処理</a></li><li><a href="mod-settings.html#nalu-light">NalulunaAvatars の軽量化</a></li><li><a href="mod-settings.html#avatar-heavy">アバター自体の軽量化</a></li><li><a href="mod-settings.html#anti-alias">アンチエイリアス設定</a></li></ol></li><li><div class="ni"><a href="mod-stability.html">Mod による安定化と軽量化</a><button type="button" class="tg" aria-expanded="false" aria-label="「Mod による安定化と軽量化」の節の一覧"></button></div><ol hidden><li><a href="mod-stability.html#tuning-mods">軽量化・安定化に役立つ Mod</a></li><li><a href="mod-stability.html#heavy-mods">負荷の原因になりやすい Mod</a></li></ol></li></ol></details><details class="ng"><summary>やり方</summary><ol><li><div class="ni"><a href="howto.html">操作のやり方</a><button type="button" class="tg" aria-expanded="false" aria-label="「操作のやり方」の節の一覧"></button></div><ol hidden><li><a href="howto.html#open-odt">OculusDebugTool の開き方</a></li><li><a href="howto.html#apply-link">Link の設定の反映</a></li><li><a href="howto.html#open-graphics">「グラフィック設定」の開き方</a></li><li><a href="howto.html#open-settings">Windows の「設定」の開き方</a></li><li><a href="howto.html#find-mod">原因の Mod の特定</a></li></ol></li><li><div class="ni"><a href="usb.html">USB ポートの系統</a><button type="button" class="tg" aria-expanded="false" aria-label="「USB ポートの系統」の節の一覧"></button></div><ol hidden><li><a href="usb.html#usb-example">Z790 LiveMixer の例</a></li><li><a href="usb.html#usb-check">自分の PC で確認する方法</a></li></ol></li></ol></details><details class="ng"><summary>記事</summary><ol><li><div class="ni"><a href="about-asw.html">ASW</a><button type="button" class="tg" aria-expanded="false" aria-label="「ASW」の節の一覧"></button></div><ol hidden><li><a href="about-asw.html#asw-flow">ASW の仕組み</a></li><li><a href="about-asw.html#asw-weak">ASW が苦手な映像</a></li><li><a href="about-asw.html#asw-harm">Beat Saber で問題となる理由</a></li><li><a href="about-asw.html#asw-check">ASW が働いているかの見分け方</a></li><li><a href="about-asw.html#asw-values">OculusDebugTool で選べる値</a></li></ol></li><li><div class="ni"><a href="latency.html">遅延の変動が困る理由</a></div></li><li><div class="ni"><a href="headsets.html">Quest の機種ごとの違い</a><button type="button" class="tg" aria-expanded="false" aria-label="「Quest の機種ごとの違い」の節の一覧"></button></div><ol hidden><li><a href="headsets.html#hs-load">描画の負荷</a></li><li><a href="headsets.html#hs-tracking">トラッキング</a></li><li><a href="headsets.html#hs-audio">音声</a></li><li><a href="headsets.html#hs-wifi">無線 LAN と Air Link</a></li><li><a href="headsets.html#hs-q2">Quest 2 のソフトウェア更新</a></li></ol></li></ol></details></details>
+<nav class="rail" aria-label="目次"><details class="ng" open><summary>重い・カクつく・映像が乱れる</summary><ol><li class=now><div class="ni"><a href="performance.html" aria-current=page>パフォーマンスの問題</a><button type="button" class="tg" aria-expanded="true" aria-label="「パフォーマンスの問題」の節の一覧"></button></div><ol><li><a href="#first">すぐ確認できること</a></li><li><a href="#isolate">原因の切り分け</a></li><li><a href="#more">その他の軽量化方法</a></li></ol></li><li><div class="ni"><a href="fps.html">フレームレートの確認方法</a><button type="button" class="tg" aria-expanded="false" aria-label="「フレームレートの確認方法」の節の一覧"></button></div><ol hidden><li><a href="fps.html#fps-mods">フレームレートを表示する Mod</a></li><li><a href="fps.html#fps-result">フレームレートから疑う対象</a></li><li><a href="fps.html#fps-feel">見え方と操作の感覚から疑う対象</a></li></ol></li><li><div class="ni"><a href="link.html">Oculus Link の問題</a><button type="button" class="tg" aria-expanded="false" aria-label="「Oculus Link の問題」の節の一覧"></button></div><ol hidden><li><a href="link.html#hud">Performance HUD での確認</a></li><li><a href="link.html#streaming">配信ソフトの影響の確認</a></li><li><a href="link.html#odt">OculusDebugTool での設定</a></li><li><a href="link.html#link-bitrate">Link のビットレートの設定</a></li><li><a href="link.html#usb-test">USBテスト</a></li><li><a href="link.html#cable">ケーブルと USB ポートの確認</a></li></ol></li><li><div class="ni"><a href="freeze.html">HMD の映像だけが固まる問題</a><button type="button" class="tg" aria-expanded="false" aria-label="「HMD の映像だけが固まる問題」の節の一覧"></button></div><ol hidden><li><a href="freeze.html#freeze-range">詳細情報：不具合の起きるバージョン</a></li><li><a href="freeze.html#driver-version">NVIDIA ドライバーのバージョンの確認方法</a></li></ol></li></ol></details><details class="ng"><summary>Mod や譜面の問題</summary><ol><li><div class="ni"><a href="known-issues.html">既知の問題</a><button type="button" class="tg" aria-expanded="false" aria-label="「既知の問題」の節の一覧"></button></div><ol hidden><li><a href="known-issues.html#fakewall">FakeWall を使った譜面が正常にプレイできない</a></li><li><a href="known-issues.html#saber-frame">セイバーの表示位置が1フレーム分遅れる</a></li><li><a href="known-issues.html#underswing">トラッキングの不具合でスイング角度が狂う</a></li><li><a href="known-issues.html#ne-me">NoodleExtensions と MappingExtensions が衝突する</a></li><li><a href="known-issues.html#playlist-manager">PlaylistManager が Mod の一覧に見当たらない</a></li></ol></li><li><div class="ni"><a href="cases.html">事例集</a><button type="button" class="tg" aria-expanded="false" aria-label="「事例集」の節の一覧"></button></div><ol hidden><li><a href="cases.html#ppp-hitbloq">譜面の開始時に画面が暗転したまま止まる</a></li></ol></li></ol></details><details class="ng"><summary>セイバーやトラッキング</summary><ol><li><div class="ni"><a href="tracking.html">トラッキングの問題</a><button type="button" class="tg" aria-expanded="false" aria-label="「トラッキングの問題」の節の一覧"></button></div><ol hidden><li><a href="tracking.html#tracking-quick">セイバーが飛ぶ・止まる・震える</a></li><li><a href="tracking.html#ir-reflect">赤外線を反射しやすいもの</a></li><li><a href="tracking.html#saber-lag">セイバーが遅れる・引っかかる</a></li><li><a href="tracking.html#saber-offset">セイバーの位置や角度が変わった</a></li><li><a href="tracking.html#guardian">ガーディアンや空間が頻繁にずれる</a></li><li><a href="tracking.html#radio">電波や磁場の影響を受けている場合</a></li></ol></li><li><div class="ni"><a href="trackers.html">トラッカーの問題</a><button type="button" class="tg" aria-expanded="false" aria-label="「トラッカーの問題」の節の一覧"></button></div><ol hidden><li><a href="trackers.html#tr-quick">ずれ方による原因の切り分け</a></li><li><a href="trackers.html#tr-base">Base Station の配置</a></li><li><a href="trackers.html#tr-geometry">位置や姿勢を決めにくい場所</a></li><li><a href="trackers.html#tr-angle">トラッカーの向きと付け方</a></li><li><a href="trackers.html#tr-tools">乱れを計測するソフト</a></li><li><a href="trackers.html#tr-calib">Quest とトラッカーの座標合わせ</a></li><li><a href="trackers.html#vive-tracker">ドングルの数とつなぎ方</a></li></ol></li></ol></details><details class="ng"><summary>音</summary><ol><li><div class="ni"><a href="audio.html">音声の問題</a><button type="button" class="tg" aria-expanded="false" aria-label="「音声の問題」の節の一覧"></button></div><ol hidden><li><a href="audio.html#audio-check">音声機器、音声遅延、フレームレートの確認</a></li><li><a href="audio.html#audio-isolate">原因の切り分け</a></li></ol></li></ol></details><details class="ng"><summary>設定と Mod</summary><ol><li><div class="ni"><a href="windows.html">Windows の設定</a><button type="button" class="tg" aria-expanded="false" aria-label="「Windows の設定」の節の一覧"></button></div><ol hidden><li><a href="windows.html#power-plan">電源プラン</a></li><li><a href="windows.html#game-mode">ゲームモード</a></li><li><a href="windows.html#recording">録画機能</a></li><li><a href="windows.html#game-bar">Game Bar</a></li><li><a href="windows.html#monitor-rate">モニターのリフレッシュレート</a></li></ol></li><li><div class="ni"><a href="nvidia.html">NVIDIA の設定</a><button type="button" class="tg" aria-expanded="false" aria-label="「NVIDIA の設定」の節の一覧"></button></div><ol hidden><li><a href="nvidia.html#nv-power">電源管理モード</a></li><li><a href="nvidia.html#shadowplay">ShadowPlay など</a></li><li><a href="nvidia.html#nv-broadcast">NVIDIA Broadcast</a></li></ol></li><li><div class="ni"><a href="vr-settings.html">Link と SteamVR の設定</a><button type="button" class="tg" aria-expanded="false" aria-label="「Link と SteamVR の設定」の節の一覧"></button></div><ol hidden><li><a href="vr-settings.html#asw">ASW の無効化</a></li><li><a href="vr-settings.html#mhl-resolution">HMD の解像度</a></li><li><a href="vr-settings.html#hmd-refresh">HMD のリフレッシュレート</a></li><li><a href="vr-settings.html#steamvr">SteamVR の解像度</a></li></ol></li><li><div class="ni"><a href="mod-settings.html">Mod とアバターの設定</a><button type="button" class="tg" aria-expanded="false" aria-label="「Mod とアバターの設定」の節の一覧"></button></div><ol hidden><li><a href="mod-settings.html#lipsync">リップシンクの非同期処理</a></li><li><a href="mod-settings.html#nalu-light">NalulunaAvatars の軽量化</a></li><li><a href="mod-settings.html#avatar-heavy">アバター自体の軽量化</a></li><li><a href="mod-settings.html#anti-alias">アンチエイリアス設定</a></li></ol></li><li><div class="ni"><a href="mod-stability.html">Mod による安定化と軽量化</a><button type="button" class="tg" aria-expanded="false" aria-label="「Mod による安定化と軽量化」の節の一覧"></button></div><ol hidden><li><a href="mod-stability.html#tuning-mods">軽量化・安定化に役立つ Mod</a></li><li><a href="mod-stability.html#heavy-mods">負荷の原因になりやすい Mod</a></li></ol></li></ol></details><details class="ng"><summary>やり方</summary><ol><li><div class="ni"><a href="howto.html">操作のやり方</a><button type="button" class="tg" aria-expanded="false" aria-label="「操作のやり方」の節の一覧"></button></div><ol hidden><li><a href="howto.html#open-odt">OculusDebugTool の開き方</a></li><li><a href="howto.html#apply-link">Link の設定の反映</a></li><li><a href="howto.html#open-graphics">「グラフィック設定」の開き方</a></li><li><a href="howto.html#open-settings">Windows の「設定」の開き方</a></li><li><a href="howto.html#find-mod">原因の Mod の特定</a></li></ol></li><li><div class="ni"><a href="usb.html">USB ポートの系統</a><button type="button" class="tg" aria-expanded="false" aria-label="「USB ポートの系統」の節の一覧"></button></div><ol hidden><li><a href="usb.html#usb-example">Z790 LiveMixer の例</a></li><li><a href="usb.html#usb-check">自分の PC で確認する方法</a></li></ol></li></ol></details><details class="ng"><summary>記事</summary><ol><li><div class="ni"><a href="about-asw.html">ASW</a><button type="button" class="tg" aria-expanded="false" aria-label="「ASW」の節の一覧"></button></div><ol hidden><li><a href="about-asw.html#asw-flow">ASW の仕組み</a></li><li><a href="about-asw.html#asw-weak">ASW が苦手な映像</a></li><li><a href="about-asw.html#asw-harm">Beat Saber で問題となる理由</a></li><li><a href="about-asw.html#asw-check">ASW が働いているかの見分け方</a></li><li><a href="about-asw.html#asw-values">OculusDebugTool で選べる値</a></li></ol></li><li><div class="ni"><a href="latency.html">遅延の変動が困る理由</a></div></li><li><div class="ni"><a href="headsets.html">Quest の機種ごとの違い</a><button type="button" class="tg" aria-expanded="false" aria-label="「Quest の機種ごとの違い」の節の一覧"></button></div><ol hidden><li><a href="headsets.html#hs-load">描画の負荷</a></li><li><a href="headsets.html#hs-tracking">トラッキング</a></li><li><a href="headsets.html#hs-audio">音声</a></li><li><a href="headsets.html#hs-wifi">無線 LAN と Air Link</a></li><li><a href="headsets.html#hs-q2">Quest 2 のソフトウェア更新</a></li></ol></li></ol></details></nav>
+<main>
+<p class="crumb"><a href="../index.html">トップ</a><span aria-hidden="true">›</span><span>重い・カクつく・映像が乱れる</span></p>
+<h1 id="performance">パフォーマンスの問題</h1>
+<p>Oculus Link が原因の場合もあるため、先に <strong>Beat Saber のフレームレート確認</strong>をおすすめします。</p>
+<div class="refs"><p class="ref"><span>関連</span> <a href="fps.html">フレームレートの確認方法</a></p></div>
+<div class="fx">
+<h2 id="first">すぐ確認できること</h2>
+<details class="tool env" id="envd" open><summary class="t">使用環境で絞り込む</summary><form id="env">
+<div class="g" role="radiogroup" aria-labelledby="g-con"><span id="g-con">HMD の接続方法</span><div class="row"><label><input type="radio" name="con" id="c-all" value="all" checked>すべて</label><label><input type="radio" name="con" id="c-link" value="link">有線 Link</label><label><input type="radio" name="con" id="c-air" value="air">Air Link</label><label><input type="radio" name="con" id="c-etc" value="etc">その他</label></div></div>
+<div class="g" role="radiogroup" aria-labelledby="g-run"><span id="g-run">VR の起動方法</span><div class="row"><label><input type="radio" name="run" id="r-all" value="all" checked>すべて</label><label><input type="radio" name="run" id="r-svr" value="svr">SteamVR 経由</label><label><input type="radio" name="run" id="r-ovr" value="ovr">Oculus のみ</label><label><input type="radio" name="run" id="r-both" value="both">Oculus と SteamVR の併用（NalulunaAvatars、NalulunaSpaceCalibrator）</label></div></div>
+<div class="g" role="group" aria-labelledby="g-pc"><span id="g-pc">PC の環境</span><div class="row"><label><input type="checkbox" id="u-nvidia" value="nvidia" checked>NVIDIA GPU</label></div></div>
+<div class="g" role="group" aria-labelledby="g-av"><span id="g-av">利用しているもの</span><div class="row"><label><input type="checkbox" id="u-avatar" value="avatar" checked>アバターの表示</label><label><input type="checkbox" id="u-voice" value="voice" checked>ボイスチェンジャーの利用</label></div></div>
+<div class="cnt"><p id="cnt" aria-live="polite"></p><button type="reset">すべて表示</button></div></form></details>
+
+<ol class="steps sec">
+<li id="p-asw" data-t="link air"><details><summary><b>ASW（Asynchronous Spacewarp）の無効化<a class="tag" href="contents.html#tag-link">有線 Link</a><a class="tag" href="contents.html#tag-air">Air Link</a></b><span class="w">OculusDebugTool で ASW を <strong>Disabled</strong> にする</span></summary><div class="in">
+<p>ASW は Beat Saber の処理が間に合わないときに、足りないフレームを予測した映像で補う機能です。Beat Saber では補間がうまく働かず、<strong>映像の乱れやフレームレートの低下・カクつきの原因</strong>となることが多いです。</p>
+<p>Link を再接続すると ASW が自動で有効になってしまうので、<strong>接続するたびに次の手順を繰り返します。</strong></p>
+<div class="sd"><ol>
+<li>OculusDebugTool を開いている場合は閉じ、Oculus Link か Air Link を接続する。</li>
+<li><code>Windows</code> キー＋<code>R</code> を押し、次の場所を入力して「OK」を押す。<code>C:\Program Files\Meta Horizon\Support\oculus-diagnostics</code></li>
+<li>「OculusDebugTool」を右クリックし、「管理者として実行」を選ぶ。確認の画面が表示されたら「はい」を押す。</li>
+<li><code>Service</code> → <code>(PC) Asynchronous Spacewarp</code> を <code>Disabled</code> にする。</li>
+</ol><div><figure class="shot"><a href="../images/link/odt-asw.png"><img src="../images/link/odt-asw.png" width="752" height="478" alt="OculusDebugTool の画面。Service の (PC) Asynchronous Spacewarp が Disabled になっている" loading="lazy"></a><figcaption>OculusDebugTool で ASW を無効にした画面</figcaption></figure>
+</div></div><div class="refs"><p class="ref"><span>関連</span> <a href="about-asw.html">ASW（Asynchronous Spacewarp）</a></p><p class="ref"><span>関連</span> <a href="mod-stability.html#ocufix">OcuFix（ASW の無効化を自動で行う Mod）</a></p></div></div></details></li>
+<li id="p-power-plan"><details><summary><b>Windows の電源プランの設定<a class="tag" href="contents.html#tag-windows">Windows</a></b><span class="w">電源プランを「<strong>高パフォーマンス</strong>」に設定する</span></summary><div class="in">
+<figure class="shot"><a href="../images/windows/power-goal.png"><img src="../images/windows/power-goal.png" width="480" height="170" style="max-width:480px" alt="「電源オプション」の詳細設定で「最小のプロセッサの状態」と「最大のプロセッサの状態」がどちらも 100% になっている"></a></figure>
+<p>「最小のプロセッサの状態」か「最大のプロセッサの状態」が 100% より低いと CPU が本来の速度で動かず、<strong>Beat Saber のフレームレートの低下やカクつきの原因</strong>となることがあります。</p>
+<p>電源プランは原則として「高パフォーマンス」を選びます。「究極のパフォーマンス」がある PC ではそちらを選んでも構いません。</p>
+
+<h3>確認する手順</h3>
+<div class="sd"><ol>
+<li><code>Windows</code> キー＋<code>R</code> を押し、<code>powercfg.cpl</code> と入力して「OK」を押す。「電源オプション」が開く。</li>
+<li>「高パフォーマンス」を選び、その右の「プラン設定の変更」を押す。「高パフォーマンス」が見当たらないときは「追加プランの表示」を開く。「バランス」しかない PC では「バランス」のまま次に進む。</li>
+<li>「詳細な電源設定の変更」を押す。</li>
+<li>開いた画面の上部で、選んだプランが「アクティブ」になっていることを確認する。</li>
+<li>一覧の「プロセッサの電源管理」を開く。</li>
+<li>「最小のプロセッサの状態」を開き、値が 100% でなければ 100 にする。</li>
+<li>「最大のプロセッサの状態」を開き、値が 100% でなければ 100 にする。</li>
+<li>「適用」、「OK」の順に押す。</li>
+</ol><div><figure class="shot"><a href="../images/windows/power-1.png"><img src="../images/windows/power-1.png" width="570" height="337" style="max-width:420px" alt="手順1。「ファイル名を指定して実行」に powercfg.cpl と入力する" loading="lazy"></a><a href="../images/windows/power-2.png"><img src="../images/windows/power-2.png" width="916" height="540" alt="手順2。「電源オプション」で使っている電源プランの右にある「プラン設定の変更」を押す" loading="lazy"></a><a href="../images/windows/power-3.png"><img src="../images/windows/power-3.png" width="780" height="216" alt="手順3。「プラン設定の編集」で「詳細な電源設定の変更」を押す" loading="lazy"></a><a href="../images/windows/power-4.png"><img src="../images/windows/power-4.png" width="575" height="735" style="max-width:460px" alt="手順4、6、7。「電源オプション」の詳細設定で使っているプランがアクティブで、「最小のプロセッサの状態」と「最大のプロセッサの状態」がどちらも 100% になっている" loading="lazy"></a><figcaption>Windows 10 の画面。手順4の写真は「究極のパフォーマンス」を選んだ場合の例。</figcaption></figure>
+</div></div>
+<h3>プロセッサの状態の値が変わる場合</h3>
+<ul>
+<li><strong>電源プランを切り替えたとき</strong>：「最小のプロセッサの状態」と「最大のプロセッサの状態」も切り替えた先のプランの値に変わるため、もう一度確認します。</li>
+<li><strong>SteamVR を起動しているとき</strong>（トラッカーのために Oculus と併用する場合を含む）：SteamVR を起動すると電源プランが自動で「高パフォーマンス」に切り替わり、終了すると元に戻ることがあります。SteamVR を起動した状態で、有効になっている電源プランと、「最小のプロセッサの状態」「最大のプロセッサの状態」の値を確認します。</li>
+<li><strong>ノート PC を使うとき</strong>：プロセッサの状態の値が「バッテリ駆動」と「電源に接続」に分かれています。PC を電源につないでプレイする場合は「電源に接続」の値が使われます。</li>
+</ul>
+
+<details class="fold"><summary>追加情報：コマンドで確認する場合</summary>
+<p>「プロセッサの電源管理」が表示されないときや、設定が反映されたかを確かめたいときに使います。</p>
+<div class="sd"><ol>
+<li>スタートメニューで「コマンドプロンプト」を検索して開く。PowerShell も使える。</li>
+<li>次のコマンドを実行する。1行目で使用中の電源プラン、2行目で最小のプロセッサの状態、3行目で最大のプロセッサの状態が表示される。<div class="cp"><button type="button">コピー</button><pre><code class="language-bat">powercfg /getactivescheme
+powercfg /q scheme_current sub_processor PROCTHROTTLEMIN
+powercfg /q scheme_current sub_processor PROCTHROTTLEMAX
+</code></pre></div>
+</li>
+<li>2行目と3行目の結果で「現在の AC 電源設定のインデックス」が <code>0x00000064</code>（100% を表す 16 進数）になっていることを確認する。</li>
+</ol><div><figure class="shot"><a href="../images/windows/powercfg-min.png"><img src="../images/windows/powercfg-min.png" width="846" height="222" alt="2行目の結果。「最小のプロセッサの状態」の「現在の AC 電源設定のインデックス」が 0x00000064（100%）になっている" loading="lazy"></a><a href="../images/windows/powercfg-max.png"><img src="../images/windows/powercfg-max.png" width="846" height="222" alt="3行目の結果。「最大のプロセッサの状態」の「現在の AC 電源設定のインデックス」が 0x00000064（100%）になっている" loading="lazy"></a><figcaption>上が最小のプロセッサの状態、下が最大のプロセッサの状態</figcaption></figure>
+</div></div><aside class="nb info"><span class="ic" role="img" aria-label="情報"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 11v6M12 7v.1"/></svg></span><div><p>「AC」は PC を電源に接続しているとき、「DC」はバッテリで動かしているときの値です。電源に接続してプレイする場合、「DC」は 100% でなくてもかまいません。</p></div></aside>
+<p><strong>「AC」の値が 100% でない場合</strong></p>
+<ol>
+<li>コマンドプロンプトを管理者として開く。</li>
+<li>次のコマンドを実行する。最後の行を実行した時点で設定が反映されるため、PC の再起動は不要。<div class="cp"><button type="button">コピー</button><pre><code class="language-bat">powercfg /setacvalueindex scheme_current sub_processor PROCTHROTTLEMIN 100
+powercfg /setacvalueindex scheme_current sub_processor PROCTHROTTLEMAX 100
+powercfg /setactive scheme_current
+</code></pre></div>
+</li>
+</ol>
+<aside class="nb info"><span class="ic" role="img" aria-label="情報"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 11v6M12 7v.1"/></svg></span><div><p>P コアと E コアを持つ CPU ではコアの種類ごとに設定が分かれています。末尾に <code>1</code> が付く <code>PROCTHROTTLEMIN1</code> と <code>PROCTHROTTLEMAX1</code> はもう一方の種類のコアの設定なので、同じコマンドで値を確認します。</p></div></aside>
+
+</details></div></details></li>
+<li id="p-game-mode"><details><summary><b>Windows のゲームモードの設定<a class="tag" href="contents.html#tag-windows">Windows</a></b><span class="w">ゲームモードを<strong>オフ</strong>にする</span></summary><div class="in">
+<p>VR では Beat Saber、SteamVR、Oculus のランタイムなどが同時に動きます。ゲームモードがオンだと、Windows が前面のアプリに CPU や GPU の処理能力を集中させようとするため、背面で動くランタイムなどの処理が遅れ、<strong>Beat Saber のフレームレートの低下やカクつきの原因</strong>となることがあります。</p>
+<div class="os" role="group" aria-label="Windows のバージョン" hidden><button type="button" data-g="os" data-v="0">Windows 11</button><button type="button" data-g="os" data-v="1">Windows 10</button></div><div data-gp="os" data-v="0"><p><strong>Windows 11</strong></p>
+<div class="sd"><ol>
+<li><code>Windows</code> キー＋<code>I</code> を押して「設定」を開く。スタートメニューで「設定」を検索して開くこともできる。</li>
+<li>左の一覧から「ゲーム」を選ぶ。</li>
+<li>「ゲームモード」を開き、スイッチをオフにする。</li>
+</ol><div><figure class="shot"><a href="../images/windows/win11-1.png"><img src="../images/windows/win11-1.png" width="450" height="668" style="max-width:260px" alt="手順2。Windows 11 の「設定」の左の一覧で「ゲーム」を選ぶ" loading="lazy"></a><a href="../images/windows/win11-2.png"><img src="../images/windows/win11-2.png" width="1320" height="232" alt="手順3。「ゲーム モード」の画面の右端にスイッチがある。撮影時はオンの状態" loading="lazy"></a><figcaption>手順3の写真は変更前のオンの状態</figcaption></figure>
+</div></div></div><div data-gp="os" data-v="1"><p><strong>Windows 10</strong></p>
+<div class="sd"><ol>
+<li><code>Windows</code> キー＋<code>I</code> を押して「設定」を開く。スタートメニューで「設定」を検索して開くこともできる。</li>
+<li>「ゲーム」を選ぶ。</li>
+<li>左の一覧から「ゲームモード」を選び、スイッチをオフにする。</li>
+</ol><div><figure class="shot"><a href="../images/windows/win10-1.png"><img src="../images/windows/win10-1.png" width="800" height="410" alt="手順2。Windows 10 の「設定」で「ゲーム」を選ぶ" loading="lazy"></a><a href="../images/windows/win10-2.png"><img src="../images/windows/win10-2.png" width="1190" height="470" alt="手順3。左の一覧で「ゲーム モード」を選んだ画面でスイッチがオフになっている" loading="lazy"></a></figure>
+</div></div></div></div></details></li>
+<li id="p-recording"><details><summary><b>Windows の録画機能の設定<a class="tag" href="contents.html#tag-windows">Windows</a></b><span class="w">Windows のバックグラウンドでの録画を<strong>オフ</strong>にする</span></summary><div class="in">
+<p>Windows にはゲームをプレイしている間の映像を自動で録画し続ける機能があります。録画ソフトを使っていなくても、この機能がオンになっているだけで PC に負荷がかかり、<strong>Beat Saber のフレームレートの低下やカクつきの原因</strong>となることがあります。</p>
+<div class="os" role="group" aria-label="Windows のバージョン" hidden><button type="button" data-g="os" data-v="0">Windows 11</button><button type="button" data-g="os" data-v="1">Windows 10</button></div><div data-gp="os" data-v="0"><p><strong>Windows 11</strong></p>
+<div class="sd"><ol>
+<li><code>Windows</code> キー＋<code>I</code> を押して「設定」を開く。スタートメニューで「設定」を検索して開くこともできる。</li>
+<li>左の一覧から「ゲーム」を選ぶ。</li>
+<li>「キャプチャ」を開き、「発生したことを記録する」をオフにする。</li>
+</ol><div><figure class="shot"><a href="../images/windows/win11-1.png"><img src="../images/windows/win11-1.png" width="450" height="668" style="max-width:260px" alt="手順2。Windows 11 の「設定」の左の一覧で「ゲーム」を選ぶ" loading="lazy"></a><a href="../images/windows/win11-4-cap.png"><img src="../images/windows/win11-4-cap.png" width="680" height="424" alt="手順3。Windows 11 の「ゲーム」の画面。3つの項目の真ん中に「キャプチャ」（英語版では「Captures」）がある" loading="lazy"></a><a href="../images/windows/win11-5.png"><img src="../images/windows/win11-5.png" width="1372" height="160" alt="手順3。「キャプチャ」の画面の「発生したことを記録する」（英語版では「Record what happened」）のスイッチがオフになっている" loading="lazy"></a><figcaption>手順3の写真は英語版の Windows 11 で、設定後のオフの状態</figcaption></figure>
+</div></div></div><div data-gp="os" data-v="1"><p><strong>Windows 10</strong></p>
+<div class="sd"><ol>
+<li><code>Windows</code> キー＋<code>I</code> を押して「設定」を開く。スタートメニューで「設定」を検索して開くこともできる。</li>
+<li>「ゲーム」を選ぶ。</li>
+<li>左の一覧から「キャプチャ」を選び、「ゲームのプレイ中にバックグラウンドで記録する」をオフにする。項目が薄く表示されて選べない PC は録画機能に対応していないため、設定は不要。</li>
+</ol><div><figure class="shot"><a href="../images/windows/win10-3.png"><img src="../images/windows/win10-3.png" width="700" height="234" alt="手順3。「キャプチャ」の「ゲームのプレイ中にバックグラウンドで記録する」がオフになっている" loading="lazy"></a></figure>
+</div></div></div></div></details></li>
+<li id="p-game-bar"><details><summary><b>Windows の Game Bar の設定<a class="tag" href="contents.html#tag-windows">Windows</a></b><span class="w">Game Bar を<strong>オフ</strong>にする</span></summary><div class="in">
+<p>Game Bar の機能が <strong>Beat Saber のフレームレートの低下やカクつきの原因</strong>となることがあります。</p>
+<div class="os" role="group" aria-label="Windows のバージョン" hidden><button type="button" data-g="os" data-v="0">Windows 11</button><button type="button" data-g="os" data-v="1">Windows 10</button></div><div data-gp="os" data-v="0"><p><strong>Windows 11</strong></p>
+<div class="sd"><ol>
+<li><code>Windows</code> キー＋<code>I</code> を押して「設定」を開く。スタートメニューで「設定」を検索して開くこともできる。</li>
+<li>左の一覧から「ゲーム」を選ぶ。</li>
+<li>「Game Bar」を開き、「コントローラーが Game Bar を開くことを許可する」をオフにする。</li>
+</ol><div><figure class="shot"><a href="../images/windows/win11-1.png"><img src="../images/windows/win11-1.png" width="450" height="668" style="max-width:260px" alt="手順2。Windows 11 の「設定」の左の一覧で「ゲーム」を選ぶ" loading="lazy"></a><a href="../images/windows/win11-4-bar.png"><img src="../images/windows/win11-4-bar.png" width="680" height="424" alt="手順3。Windows 11 の「ゲーム」の画面。3つの項目の一番上に「Game Bar」がある" loading="lazy"></a><a href="../images/windows/win11-3.png"><img src="../images/windows/win11-3.png" width="1372" height="196" alt="手順3。「Game Bar」の画面の一番上の「コントローラーが Game Bar を開くことを許可する」（英語版では「Allow your controller to open Game Bar」）の右端にスイッチがある。撮影時はオンの状態" loading="lazy"></a><figcaption>手順3の写真は英語版の Windows 11 で、変更前のオンの状態</figcaption></figure>
+</div></div></div><div data-gp="os" data-v="1"><p><strong>Windows 10</strong></p>
+<div class="sd"><ol>
+<li><code>Windows</code> キー＋<code>I</code> を押して「設定」を開く。スタートメニューで「設定」を検索して開くこともできる。</li>
+<li>「ゲーム」を選ぶ。</li>
+<li>左の一覧から「Game Bar」を選び、スイッチをオフにする。</li>
+</ol><div><figure class="shot"><a href="../images/windows/win10-4.png"><img src="../images/windows/win10-4.png" width="1200" height="380" alt="手順3。左の一覧で「Game Bar」を選んだ画面でスイッチがオフになっている" loading="lazy"></a></figure>
+</div></div></div></div></details></li>
+<li id="p-anti-alias"><details><summary><b>Beat Saber とカメラ Mod のアンチエイリアス設定の引き下げ<a class="tag" href="contents.html#tag-bs">Beat Saber</a><a class="tag" href="contents.html#tag-mod">Mod</a></b><span class="w">アンチエイリアスを <strong>x4 以下</strong>にする</span></summary><div class="in">
+<p><code>Anti Alias</code> が <code>x8</code> になっていると、特定の環境で <strong>Beat Saber の描画が極端に重くなる</strong>ことがあります。</p>
+<ol>
+<li>Beat Saber の設定で「Anti Alias」を x4 以下にする。</li>
+<li>Camera2 や CameraPlus を使っている場合はその設定も x4 以下にする。</li>
+</ol>
+</div></details></li>
+<li id="p-steamvr" data-t="svr"><details><summary><b>SteamVR の解像度の手動設定<a class="tag" href="contents.html#tag-svr">SteamVR</a></b><span class="w">片目当たりの解像度を<strong>手動で 100% 程度</strong>にする</span></summary><div class="in">
+<p>「片目当たりの解像度」が「自動」だと、必要以上に高い解像度が選ばれ、<strong>Beat Saber のフレームレートが下がる</strong>ことがあります。</p>
+<ol>
+<li>SteamVR の設定で「片目当たりの解像度」を「手動」にする。</li>
+<li>「片目当たりの解像度」を 100% 程度にする。100% から調整する場合も 80～120% の範囲にする（経験上の目安）。</li>
+</ol>
+</div></details></li>
+<li id="p-nv-power" data-t="nvidia"><details><summary><b>NVIDIA ドライバーの電源管理モードの変更<a class="tag" href="contents.html#tag-nvidia">NVIDIA GPU</a></b><span class="w">電源管理モードを「<strong>パフォーマンス最大化を優先</strong>」にする</span></summary><div class="in">
+<p>NVIDIA の電源管理が省電力寄りの設定だと、GPU の動作速度が低くなり、<strong>Beat Saber のフレームレートが安定しない</strong>ことがあります。設定には NVIDIA App か NVIDIA コントロールパネルを使います。</p>
+<div class="os" role="group" aria-label="使うアプリ" hidden><button type="button" data-g="nv" data-v="0">NVIDIA App</button><button type="button" data-g="nv" data-v="1">NVIDIA コントロールパネル</button></div><div data-gp="nv" data-v="0"><p><strong>NVIDIA App</strong></p>
+<div class="sd"><ol>
+<li>スタートメニューで「NVIDIA App」を検索して開き、左の「グラフィックス」を選ぶ。</li>
+<li>「グローバル設定」を選ぶ。</li>
+<li>「電源管理モード」を「パフォーマンス最大化を優先」にする。</li>
+</ol><div><figure class="shot"><a href="../images/nvidia/nvapp-power-1.png"><img src="../images/nvidia/nvapp-power-1.png" width="700" height="340" style="max-width:560px" alt="NVIDIA App の左の一覧で「グラフィックス」を選び、「グローバル設定」タブを開いている" loading="lazy"></a><a href="../images/nvidia/nvapp-power-2.png"><img src="../images/nvidia/nvapp-power-2.png" width="1496" height="144" alt="「電源管理モード」が「パフォーマンス最大化を優先」になっている" loading="lazy"></a><figcaption>NVIDIA App の画面。番号は選ぶ順番。</figcaption></figure>
+</div></div></div><div data-gp="nv" data-v="1"><p><strong>NVIDIA コントロールパネル</strong></p>
+<div class="sd"><ol>
+<li>スタートメニューで「NVIDIA コントロールパネル」を検索して開く。</li>
+<li>左の「3D 設定の管理」を選ぶ。</li>
+<li>「グローバル設定」タブを開く。</li>
+<li>一覧の「電源管理モード」を「パフォーマンス最大化を優先」にする。</li>
+<li>「適用」を押す。</li>
+</ol><div><figure class="shot"><a href="../images/nvidia/nvcp-power-1.png"><img src="../images/nvidia/nvcp-power-1.png" width="250" height="120" style="max-width:250px" alt="手順2。NVIDIA コントロールパネルの左の一覧で「3D 設定の管理」を選んでいる" loading="lazy"></a><a href="../images/nvidia/nvcp-power-2.png"><img src="../images/nvidia/nvcp-power-2.png" width="460" height="144" style="max-width:460px" alt="手順3。「グローバル設定」タブを開いている" loading="lazy"></a><a href="../images/nvidia/nvcp-power-3.png"><img src="../images/nvidia/nvcp-power-3.png" width="808" height="192" alt="手順4。「電源管理モード」の一覧から「パフォーマンス最大化を優先」を選んでいる" loading="lazy"></a></figure>
+</div></div></div></div></details></li>
+<li id="p-shadowplay" data-t="nvidia"><details><summary><b>NVIDIA の ShadowPlay などの無効化<a class="tag" href="contents.html#tag-nvidia">NVIDIA GPU</a></b><span class="w">「NVIDIA オーバーレイ」と「ゲームのフィルタおよび写真モード」を<strong>オフ</strong>にする</span></summary><div class="in">
+<p>ShadowPlay や「ゲームのフィルタおよび写真モード」は有効になっているだけで <strong>Beat Saber のフレームレートの低下やカクつきの原因</strong>となることがあります。</p>
+<div class="sd"><ol>
+<li>スタートメニューで「NVIDIA App」を検索して開く。</li>
+<li>左の「設定」を選ぶ。</li>
+<li>「NVIDIA オーバーレイ」と「ゲームのフィルタおよび写真モード」をオフにする。Beat Saber を起動しているときは起動し直す。</li>
+</ol><div><figure class="shot"><a href="../images/nvidia/nvapp-overlay-1.png"><img src="../images/nvidia/nvapp-overlay-1.png" width="87" height="204" style="max-width:87px" alt="手順2。NVIDIA App の左の一覧で「設定」を選んでいる" loading="lazy"></a><a href="../images/nvidia/nvapp-overlay-2.png"><img src="../images/nvidia/nvapp-overlay-2.png" width="1190" height="188" alt="手順3。「NVIDIA オーバーレイ」と「ゲームのフィルタおよび写真モード」のスイッチがオフになっている" loading="lazy"></a></figure>
+</div></div></div></details></li>
+<li id="p-nv-broadcast" data-t="nvidia"><details><summary><b>NVIDIA Broadcast のノイズ除去とスタジオ音声の停止<a class="tag" href="contents.html#tag-nvidia">NVIDIA GPU</a></b><span class="w">Beat Saber をプレイする間はノイズ除去とスタジオ音声を<strong>停止</strong>する</span></summary><div class="in">
+<p>NVIDIA Broadcast のノイズ除去とスタジオ音声は負荷が高いため、Beat Saber と同じ PC で動作させると <strong>Beat Saber のフレームレートが大きく下がる</strong>ことがあります。OBS などから使う「NVIDIA ノイズ除去」も対象です。NVIDIA Broadcast の画面の注意書きでもゲーム中のスタジオ音声の使用は推奨されていません。</p>
+<div class="sd"><ol>
+<li>NVIDIA Broadcast を開き、左の「オーディオ」を選ぶ。</li>
+<li>「ノイズ除去」と「スタジオ音声」のスイッチをオフにする。</li>
+</ol><div><figure class="shot"><a href="../images/nvidia/nvb-noise.png"><img src="../images/nvidia/nvb-noise.png" width="586" height="450" style="max-width:520px" alt="NVIDIA Broadcast のオーディオの画面。「ノイズ除去」と「スタジオ音声」のスイッチがオフ" loading="lazy"></a></figure>
+</div></div></div></details></li>
+<li id="p-lipsync" data-t="avatar"><details><summary><b>NalulunaAvatars のリップシンク非同期処理の有効化<a class="tag" href="contents.html#tag-avatar">アバター</a></b><span class="w">リップシンクの非同期処理を <strong>Enabled</strong> にする</span></summary><div class="in">
+<p>リップシンク（アバターの口を動かす処理）が <strong>Beat Saber のフレームレートの低下やカクつきの原因</strong>となることがあります。</p>
+<ol>
+<li>NalulunaAvatars の設定で「Lip」を開く。</li>
+<li>「Asynchronous Processing」を「Enabled」にする。</li>
+</ol>
+</div></details></li>
+<li id="voice" data-t="voice"><details><summary><b>ボイスチェンジャーと読み上げソフトの停止<a class="tag" href="contents.html#tag-voice">ボイスチェンジャー</a></b><span class="w">Beat Saber をプレイする間はボイスチェンジャーと読み上げソフトを<strong>停止</strong>する</span></summary><div class="in"><p>VOICEVOX や AI 系のボイスチェンジャーは負荷が高いため、Beat Saber と同じ PC で動作させると <strong>Beat Saber のフレームレートが大きく下がる</strong>ことがあります。</p>
+<ol>
+<li>VOICEVOX や AI 系のボイスチェンジャーを終了する。</li>
+</ol>
+<p>読み上げソフトが必要な場合は負荷の軽い<a href="https://chi.usamimi.info/Program/Application/BouyomiChan/">棒読みちゃん</a>が代わりになります。</p>
+</div></details></li>
+</ol>
+</div>
+<h2 id="isolate">原因の切り分け</h2>
+<div class="tool" id="dx" data-link="link.html" data-avatar="#p-avatar-heavy" data-mod="howto.html#find-mod" data-heavy="mod-stability.html#heavy-mods" data-more="#more" aria-live="polite"></div>
+
+<div class="fx">
+<h2 id="more">その他の軽量化方法</h2>
+<ol class="steps sec">
+<li id="p-mhl-resolution" data-t="link air"><details><summary><b>Meta Horizon Link の解像度のリセット<a class="tag" href="contents.html#tag-link">有線 Link</a><a class="tag" href="contents.html#tag-air">Air Link</a></b><span class="w">レンダリング解像度を<strong>推奨設定</strong>に戻す</span></summary><div class="in">
+<p>レンダリング解像度を上げるほど GPU の負荷が増え、<strong>Beat Saber のフレームレートが下がる</strong>ことがあります。</p>
+<div class="sd"><ol>
+<li>Meta Horizon Link アプリの「デバイス」を開く。</li>
+<li>使っている Quest を選ぶ。</li>
+<li>右に開いた画面を下へスクロールし、「グラフィック設定」を選ぶ。</li>
+<li>「デフォルトにリセット」を選んで推奨設定に戻し、「OK」を押す。</li>
+<li>Beat Saber のフレームレートが上がるかを確認する。</li>
+</ol><div><figure class="shot"><a href="../images/link/mhl-graphics-1.png"><img src="../images/link/mhl-graphics-1.png" width="1770" height="426" alt="手順1と2。Meta Horizon Link の左のメニューで「デバイス」を選び、一覧から Quest を選ぶ" loading="lazy"></a><a href="../images/link/mhl-graphics-2.png"><img src="../images/link/mhl-graphics-2.png" width="644" height="214" style="max-width:480px" alt="手順3。「詳細設定」の「グラフィック設定」を選ぶ" loading="lazy"></a><a href="../images/link/mhl-graphics-3.png"><img src="../images/link/mhl-graphics-3.png" width="1006" height="887" style="max-width:480px" alt="手順4。「グラフィック設定」の画面。リフレッシュレートは 72、80、90、120 Hz から選び、レンダリング解像度はスライダーで変える" loading="lazy"></a><figcaption>画面の値は yas が使っている設定で、推奨値ではない</figcaption></figure>
+</div></div></div></details></li>
+<li id="p-hmd-refresh" data-t="link air"><details><summary><b>HMD のリフレッシュレートの引き下げ<a class="tag" href="contents.html#tag-link">有線 Link</a><a class="tag" href="contents.html#tag-air">Air Link</a></b><span class="w">リフレッシュレートを <strong>Beat Saber のフレームレートが安定する値</strong>まで下げる</span></summary><div class="in">
+<p>HMD のリフレッシュレートが高いほど PC の負荷が増えます。<strong>Beat Saber のフレームレートは高さよりも安定性のほうが重要</strong>なので、フレームレートが HMD のリフレッシュレートに届かないときは HMD のリフレッシュレートを下げます。</p>
+<div class="sd"><ol>
+<li>Meta Horizon Link アプリの「デバイス」を開く。</li>
+<li>使っている Quest を選ぶ。</li>
+<li>右に開いた画面を下へスクロールし、「グラフィック設定」を選ぶ。</li>
+<li>リフレッシュレートを 120 Hz や 90 Hz から 80 Hz や 72 Hz に下げ、「OK」を押す。</li>
+<li>Beat Saber のフレームレートが安定するかを確認する。</li>
+</ol><div><figure class="shot"><a href="../images/link/mhl-graphics-1.png"><img src="../images/link/mhl-graphics-1.png" width="1770" height="426" alt="手順1と2。Meta Horizon Link の左のメニューで「デバイス」を選び、一覧から Quest を選ぶ" loading="lazy"></a><a href="../images/link/mhl-graphics-2.png"><img src="../images/link/mhl-graphics-2.png" width="644" height="214" style="max-width:480px" alt="手順3。「詳細設定」の「グラフィック設定」を選ぶ" loading="lazy"></a><a href="../images/link/mhl-graphics-3.png"><img src="../images/link/mhl-graphics-3.png" width="1006" height="887" style="max-width:480px" alt="手順4。「グラフィック設定」の画面。リフレッシュレートは 72、80、90、120 Hz から選び、レンダリング解像度はスライダーで変える" loading="lazy"></a><figcaption>画面の値は yas が使っている設定で、推奨値ではない</figcaption></figure>
+</div></div><div class="refs"><p class="ref"><span>関連</span> <a href="latency.html">遅延の変動が困る理由</a></p></div></div></details></li>
+<li id="p-monitor-rate"><details><summary><b>モニターのリフレッシュレートの設定<a class="tag" href="contents.html#tag-windows">Windows</a></b><span class="w">すべてのモニターのリフレッシュレートを<strong>同じ値</strong>にし、可変リフレッシュレートをオフにする</span></summary><div class="in">
+<p>マルチモニター環境で可変リフレッシュレート（Variable Refresh Rate、VRR）を有効にしていたり、一部のモニターだけ異なるリフレッシュレートに設定していたりすると、<strong>Beat Saber のプレイ中にラグが発生する</strong>ことがあります。すべてのモニターのリフレッシュレートを統一してラグが起きなくなるかを確認すると、原因の切り分けに役立ちます。</p>
+<div class="os" role="group" aria-label="Windows のバージョン" hidden><button type="button" data-g="os" data-v="0">Windows 11</button><button type="button" data-g="os" data-v="1">Windows 10</button></div><div data-gp="os" data-v="0"><p><strong>Windows 11</strong></p>
+<p><strong>リフレッシュレートの統一</strong></p>
+<ol>
+<li>「設定」→「システム」→「ディスプレイ」を開き、「ディスプレイの詳細設定」を選ぶ。</li>
+<li>設定するモニターを選ぶ。</li>
+<li>「リフレッシュ レートの選択」で値を選ぶ。2 と 3 を繰り返し、すべてのモニターを同じ値にする。</li>
+</ol>
+<p><strong>可変リフレッシュレートの無効化</strong></p>
+<ol>
+<li>「設定」→「システム」→「ディスプレイ」→「グラフィック」を開く。</li>
+<li>「可変リフレッシュ レート」をオフにする。</li>
+</ol>
+<p>G-SYNC や FreeSync は GPU の設定ソフトやモニター本体の設定でもオフにできます。</p>
+</div><div data-gp="os" data-v="1"><p><strong>Windows 10</strong></p>
+<p><strong>リフレッシュレートの統一</strong></p>
+<div class="sd"><ol>
+<li>「設定」→「システム」→「ディスプレイ」を開き、「ディスプレイの詳細設定」を選ぶ。</li>
+<li>設定するモニターを選ぶ。</li>
+<li>「リフレッシュ レート」で値を選ぶ。2 と 3 を繰り返し、すべてのモニターを同じ値にする。</li>
+</ol><div><figure class="shot"><a href="../images/windows/display-1.png"><img src="../images/windows/display-1.png" width="432" height="282" style="max-width:400px" alt="手順1。「ディスプレイ」の画面の下のほうにある「ディスプレイの詳細設定」を選ぶ" loading="lazy"></a><a href="../images/windows/display-2.png"><img src="../images/windows/display-2.png" width="488" height="196" style="max-width:440px" alt="手順2。「ディスプレイの選択」の一覧からモニターを選ぶ" loading="lazy"></a><a href="../images/windows/display-3.png"><img src="../images/windows/display-3.png" width="488" height="166" style="max-width:440px" alt="手順3。「更新間隔」の「リフレッシュ レート」の一覧から値を選ぶ" loading="lazy"></a></figure>
+</div></div><p><strong>可変リフレッシュレートの無効化</strong></p>
+<ol>
+<li>「設定」→「システム」→「ディスプレイ」→「グラフィックの設定」を開く。</li>
+<li>「可変リフレッシュ レート」をオフにする。</li>
+</ol>
+<p>G-SYNC や FreeSync は GPU の設定ソフトやモニター本体の設定でもオフにできます。</p>
+</div></div></details></li>
+<li id="airlink" data-t="air"><a class="s" href="link.html#bitrate-air"><b>Air Link のビットレートの引き下げ<i class="tag">Air Link</i></b><span class="w">ビットレートを <strong>200 Mbps 以下</strong>にする</span></a></li>
+<li id="wired-link" data-t="link"><a class="s" href="link.html#bitrate-wired"><b>有線 Link のビットレートの調整<i class="tag">有線 Link</i></b><span class="w">ビットレートを <strong>300～450 Mbps</strong> にする</span></a></li>
+<li id="pcie"><details><summary><b>グラフィックカードの接続の確認<a class="tag" href="contents.html#tag-gpu">GPU</a></b><span class="w">GPU-Z でグラフィックカードが<strong>本来のバス幅</strong>で接続されているかを確認する</span></summary><div class="in"><p>グラフィックカードが本来より狭いバス幅で接続されていると、<strong>本来の性能を発揮できない</strong>ことがあります。<code>PCIe 4.0 x16</code> に対応したグラフィックカードが <code>x4</code> で認識されていることもあります。</p>
+<div class="refs"><p class="ref"><span>配布元</span> <a href="https://www.techpowerup.com/gpuz/">GPU-Z（TechPowerUp）</a></p></div><h3>GPU-Z での確認手順</h3>
+<div class="sd"><ol>
+<li>GPU-Z をダウンロードして起動する。</li>
+<li>「Graphics Card」タブを開く。GPU が2つ以上ある PC では画面の下の一覧から Beat Saber で使うグラフィックカードを選ぶ。</li>
+<li>「Bus Interface」の右にある「?」を押し、開いた画面でテストを開始する。</li>
+<li>テストの実行中に「Bus Interface」の値を確認する。</li>
+</ol><div><figure class="shot"><a href="../images/windows/gpuz.png"><img src="../images/windows/gpuz.png" width="580" height="362" style="max-width:580px" alt="GPU-Z の「Graphics Card」タブ。「Bus Interface」に PCIe x16 5.0 @ x16 5.0 と表示され、右に「?」がある" loading="lazy"></a></figure>
+</div></div><h3>「Bus Interface」の見方</h3>
+<p><code>@</code> の左がグラフィックカードの対応する接続で、右が現在の接続です。<code>x16</code> などがバス幅、<code>5.0</code> などが PCIe の世代を表します。</p>
+<table>
+<thead>
+<tr>
+<th>表示の例</th>
+<th>接続の状態</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>PCIe x16 5.0 @ x16 5.0</code></td>
+<td>本来のバス幅と世代で接続</td>
+</tr>
+<tr class="ng">
+<td><strong>PCIe x16 5.0 @ x4 5.0</strong></td>
+<td><strong>本来より狭いバス幅で接続</strong></td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>[!NOTE]</p>
+<ul>
+<li>テストをしていないときは省電力機能により右側の世代が <code>1.1</code> などに下がります。</li>
+<li><code>x8</code> で接続する仕様のグラフィックカードもあるため、右側のバス幅は製品の仕様と比べます。</li>
+</ul>
+</blockquote>
+</div></details></li>
+<li id="p-nalu-light" data-t="avatar"><details><summary><b>NalulunaAvatars の軽量化<a class="tag" href="contents.html#tag-avatar">アバター</a></b><span class="w">NalulunaAvatars の負荷を減らすオプションを有効にする</span></summary><div class="in">
+<p>軽量化オプションの設定は<a href="https://nalulululuna.fanbox.cc/posts/2079749">ドキュメント</a>の「Q. 負荷をとにかく下げたい」にまとめられています（閲覧にはログインと支援が必要）。</p>
+</div></details></li>
+<li id="p-avatar-heavy" data-t="avatar"><details><summary><b>アバター自体の軽量化<a class="tag" href="contents.html#tag-avatar">アバター</a></b><span class="w">アバターのメッシュをベイクし、テクスチャを小さくする</span></summary><div class="in">
+<p>アバター自体が重いと、表示するだけで <strong>Beat Saber のフレームレートが下がる</strong>ことがあります。</p>
+</div></details></li>
+<li id="window-active"><details><summary><b>Beat Saber ウィンドウのアクティブ化<a class="tag" href="contents.html#tag-bs">Beat Saber</a></b><span class="w">譜面を始める前に Beat Saber のウィンドウをアクティブにする</span></summary><div class="in"><p>Beat Saber のウィンドウがアクティブでないと、<strong>プレイ中にカクつく</strong>ことがあります。</p>
+<div class="refs"><p class="ref"><span>関連</span> <a href="mod-stability.html#window-manager">BSWindowManager（ウィンドウを自動でアクティブにする Mod）</a></p></div></div></details></li>
+<li id="priority"><details><summary><b>プロセスの優先度の変更<a class="tag" href="contents.html#tag-windows">Windows</a></b><span class="w">VR と Beat Saber のプロセスの優先度を「<strong>高</strong>」にする</span></summary><div class="in"><p>VR に関わるプロセスの優先度を上げると、<strong>Beat Saber のカクつきが減る</strong>可能性があります。</p>
+<table>
+<thead>
+<tr>
+<th>プロセス</th>
+<th>対象</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>OVRServer_x64.exe</code></td>
+<td>Oculus Link / Air Link を使う場合</td>
+</tr>
+<tr>
+<td><code>Beat Saber.exe</code></td>
+<td>すべての環境</td>
+</tr>
+<tr>
+<td><code>vrcompositor.exe</code></td>
+<td>SteamVR を起動している場合（トラッカーのために Oculus と併用する場合を含む）</td>
+</tr>
+</tbody>
+</table>
+<div class="sd"><ol>
+<li>VR と Beat Saber を起動した状態で <code>Ctrl</code>＋<code>Shift</code>＋<code>Esc</code> を押してタスクマネージャーを開く。</li>
+<li>「詳細」を開き、上の表のプロセスを探す。</li>
+<li>プロセスを右クリックし、「優先度の設定」から「高」を選ぶ。</li>
+</ol><div><figure class="shot"><a href="../images/windows/taskmgr.png"><img src="../images/windows/taskmgr.png" width="571" height="252" style="max-width:571px" alt="手順2。タスクマネージャーの「詳細」タブで OVRServer_x64.exe を選んでいる" loading="lazy"></a><figcaption>Windows 10 の画面</figcaption></figure>
+</div></div><aside class="nb warn"><span class="ic" role="img" aria-label="注意"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 22.500 21h-21z"/><path d="M12 10v5M12 18v.1"/></svg></span><div><p>プロセスを起動し直すと優先度が自動で元に戻ってしまうので、プレイするたびに設定変更が必要です。</p></div></aside>
+<div class="refs"><p class="ref"><span>関連</span> <a href="mod-stability.html#ocufix">OcuFix（優先度の変更を自動で行う Mod）</a></p></div></div></details></li>
+</ol>
+<div class="refs"><p class="ref"><span>関連</span> <a href="mod-stability.html">Mod による安定化と軽量化</a></p></div>
+</div>
+
+<section class="next"><h2>解決しない場合</h2><ul><li><a href="fps.html"><span>フレームレートの値から原因を分ける</span><b>フレームレートの確認方法</b></a></li><li><a href="link.html"><span>フレームレートは正常なのに映像がカクつく</span><b>Oculus Link の問題</b></a></li><li><a href="mod-stability.html#heavy-mods"><span>エラーが出ていないのに Beat Saber が重い</span><b>負荷の原因になりやすい Mod</b></a></li><li><a href="known-issues.html"><span>特定のバージョンや Mod で発生する</span><b>既知の問題</b></a></li></ul></section>
+<p class="back"><a href="../index.html#symptoms">症状別の対処手順などに戻る</a></p>
+</main></div><nav class="low" aria-label="画面下の移動"><button type="button" data-search>検索</button><button type="button" data-toc>目次</button><a href="navi.html">クイックガイド</a></nav>
+<footer class="ft"><p>yas の個人的な知識や情報をまとめているサイトです。Beat Saber の公式とは一切関係ありません。</p></footer>
+<script src="../assets/app.js"></script>
+</body>
+</html>
