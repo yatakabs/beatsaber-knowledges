@@ -128,7 +128,38 @@ HMD のリフレッシュレート">120 Hz</td>
 <p>HMD のリフレッシュレートを 120 Hz にして Beat Saber を 120 fps で動かすことはフレームレートの安定性とコントローラーの位置の補間の面から<strong>環境によってはおすすめできません</strong>。</p>
 
 <h2 id="asw-check">ASW が働いているかの見分け方</h2>
-<p>ASW が働いているかは、フレームレートの数値と、プレイ中の見え方や操作の感覚を合わせて判断します。</p>
+<p><strong>ASW の状態は Performance HUD の「ASW Status」で確認</strong>できます。</p>
+<div class="sd"><ol>
+<li><a href="howto.html#open-odt">OculusDebugTool を開く</a>。</li>
+<li><code>HUDs</code> → <code>Visible HUD</code> を <code>Performance</code> にする。</li>
+<li><code>HUDs</code> → <code>Performance HUD</code> の <code>Mode</code> を <code>Async-SpaceWarp Stats</code> にする。</li>
+<li>Beat Saber をプレイしながら、HMD に表示される「ASW Status」と「ASW Presented-Frame Count」を確認する。</li>
+<li>確認が終わったら、<code>Visible HUD</code> を <code>None</code> に戻す。</li>
+</ol><div><figure class="shot"><a href="../images/link/hud-asw-on.png"><img src="../images/link/hud-asw-on.png" width="452" height="150" style="max-width:452px" alt="HMD に表示された Async Spacewarp Stats。ASW Status が Available - Not Active" loading="lazy"></a><a href="../images/link/hud-asw-off.png"><img src="../images/link/hud-asw-off.png" width="452" height="90" style="max-width:452px" alt="HMD に表示された Async Spacewarp Stats。ASW Status が Not Available" loading="lazy"></a><figcaption>上は ASW が有効（Auto）、下は ASW が無効（Disabled）のときの表示。</figcaption></figure>
+</div></div><table>
+<thead>
+<tr>
+<th>HMD の表示</th>
+<th>ASW の状態</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>「ASW Status」が「Not Available」</td>
+<td>無効</td>
+</tr>
+<tr>
+<td>「ASW Status」が「Available - Not Active」</td>
+<td>有効。確認した時点では停止中</td>
+</tr>
+<tr>
+<td>「ASW Presented-Frame Count」の数が増え続ける</td>
+<td>作動中</td>
+</tr>
+</tbody>
+</table>
+<p>Link を再接続した後に「Available - Not Active」と表示されたときは ASW が有効に戻っているので、<a href="#p-asw">ASW を無効</a>にし直します。</p>
+<p>Performance HUD を使わないときは、フレームレートの数値と、プレイ中の見え方や操作の感覚を合わせて判断します。</p>
 <ul>
 <li><strong>フレームレート</strong>：<a href="fps.html#fps-mods">フレームレートを表示する Mod</a> などで確認します。カクついているときの値が HMD のリフレッシュレートのちょうど半分（90 Hz なら 45 fps）になっていれば、ASW が働いている可能性があります。</li>
 <li><strong>映像の見た目</strong>：ノーツやセイバーの形が崩れる、通り過ぎた後の背景が尾を引く、点滅するライトや半透明の壁が揺らぐ、映像がガビガビして見える。</li>

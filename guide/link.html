@@ -46,16 +46,17 @@
 <li>「OculusDebugTool」を右クリックし、「管理者として実行」を選ぶ。確認の画面が表示されたら「はい」を押す。</li>
 <li><code>HUDs</code> → <code>Visible HUD</code> を <code>Performance</code> にする。</li>
 <li><code>HUDs</code> → <code>Performance HUD</code> の <code>Mode</code> を <code>Oculus Link</code> にする。</li>
-<li>Beat Saber をプレイしながら、映像が次のとおりに伝送されているかを確認する。
+<li>Beat Saber をプレイしながら、HMD に表示される「Oculus Link Info」で次の内容を確認する。
 <ul>
-<li>Link のビットレートが設定した値になっているか</li>
-<li>Link のフレームレートが HMD のリフレッシュレートとして設定した値（90 Hz なら 90 fps）になっているか</li>
+<li>「Encoder Bitrate」が Link のビットレートとして設定した値になっているか</li>
+<li>「Effective client FPS」が HMD のリフレッシュレートとして設定した値（90 Hz なら 90）になっているか</li>
 <li>HMD の映像に乱れや遅れを感じないか</li>
 </ul>
 </li>
 <li>確認が終わったら、<code>Visible HUD</code> を <code>None</code> に戻す。</li>
 </ol><div><figure class="shot"><a href="../images/link/odt-open.png"><img src="../images/link/odt-open.png" width="1162" height="188" alt="oculus-diagnostics フォルダの OculusDebugTool.exe を右クリックしたメニューで「管理者として実行」を選ぶ" loading="lazy"></a></figure>
 <figure class="shot"><a href="../images/link/odt-hud-1.png"><img src="../images/link/odt-hud-1.png" width="751" height="177" alt="手順3。HUDs の Visible HUD の一覧から Performance を選ぶ" loading="lazy"></a><a href="../images/link/odt-hud-2.png"><img src="../images/link/odt-hud-2.png" width="751" height="348" alt="手順4。Performance HUD の Mode の一覧から Oculus Link を選ぶ" loading="lazy"></a></figure>
+<figure class="shot"><a href="../images/link/hud-link.png"><img src="../images/link/hud-link.png" width="452" height="263" style="max-width:452px" alt="手順5。HMD に表示された Oculus Link Info。Effective client FPS が 80.0、Encoder Bitrate が Fixed 450 Mbps" loading="lazy"></a><figcaption>「Oculus Link」モードの表示。Link のビットレートが 450 Mbps、HMD のリフレッシュレートが 80 Hz の設定での例。</figcaption></figure>
 </div></div><p>Link のビットレートとフレームレートがどちらも設定どおりで安定していれば<strong>正常</strong>です。どちらかが設定した値より低い、または大きく変動するなら、次の対処を試します。Link の設定を変えた後の確認にも同じ方法が使えます。</p>
 </div></details></li>
 <li id="p-asw" data-t="link air"><details><summary><b>ASW（Asynchronous Spacewarp）の無効化<a class="tag" href="contents.html#tag-link">有線 Link</a><a class="tag" href="contents.html#tag-air">Air Link</a></b><span class="w">OculusDebugTool で ASW を <strong>Disabled</strong> にする</span></summary><div class="in">
@@ -136,8 +137,9 @@
 <li>Quest を Link ケーブルで PC につなぎ、Meta Horizon Link の「デバイス」を開く。</li>
 <li>一覧からつないだ Quest を選ぶ。</li>
 <li>右に開いた画面を下へスクロールし、「USBテスト」を選ぶ。</li>
-<li>接続のテストを実行し、USB の種類（USB 2 か USB 3）と速度を確認する。</li>
-</ol><div><figure class="shot"><a href="../images/link/mhl-search.png"><img src="../images/link/mhl-search.png" width="1178" height="236" style="max-width:640px" alt="スタートメニューで「meta horizon link」を検索し、「Meta Horizon Link」のアプリが表示されている" loading="lazy"></a><a href="../images/link/link-usb-1.png"><img src="../images/link/link-usb-1.png" width="1180" height="486" alt="手順1と2。Meta Horizon Link の左のメニューで「デバイス」を選び、一覧から Quest を選ぶ" loading="lazy"></a><a href="../images/link/link-usb-2.png"><img src="../images/link/link-usb-2.png" width="436" height="348" style="max-width:436px" alt="手順3。右に開いた画面を下へスクロールし、「設定とサポート」の「USBテスト」を選ぶ" loading="lazy"></a></figure>
+<li>「接続をテスト」を押す。</li>
+<li>テストが終わったら、「接続」（USB 2 か USB 3）と「帯域幅」を確認する。</li>
+</ol><div><figure class="shot"><a href="../images/link/mhl-search.png"><img src="../images/link/mhl-search.png" width="1178" height="236" style="max-width:640px" alt="スタートメニューで「meta horizon link」を検索し、「Meta Horizon Link」のアプリが表示されている" loading="lazy"></a><a href="../images/link/link-usb-1.png"><img src="../images/link/link-usb-1.png" width="1180" height="486" alt="手順1と2。Meta Horizon Link の左のメニューで「デバイス」を選び、一覧から Quest を選ぶ" loading="lazy"></a><a href="../images/link/link-usb-2.png"><img src="../images/link/link-usb-2.png" width="436" height="348" style="max-width:436px" alt="手順3。右に開いた画面を下へスクロールし、「設定とサポート」の「USBテスト」を選ぶ" loading="lazy"></a><a href="../images/link/link-usb-3.png"><img src="../images/link/link-usb-3.png" width="650" height="186" style="max-width:480px" alt="手順4。「ケーブル接続を確認してください」の画面で、右下の「接続をテスト」を押す" loading="lazy"></a><a href="../images/link/link-usb-4.png"><img src="../images/link/link-usb-4.png" width="640" height="290" style="max-width:480px" alt="手順5。「テストが完了しました」の画面で「帯域幅」と「接続」を確認する。この例は帯域幅が 2.4 Gbps、接続が USB 3" loading="lazy"></a></figure>
 </div></div><div class="tool" id="uj"><label class="t" for="uj-v">USBテストの結果を判定する</label>
 <div class="row"><input id="uj-v" inputmode="decimal" autocomplete="off" placeholder="例 2.3" maxlength="6"><select id="uj-u" aria-label="単位"><option>Gbps</option><option>Mbps</option></select></div>
 <div class="sc"><i style="left:0;width:35.4%;background:var(--bad)"></i><i style="left:35.4%;width:37%;background:var(--warn)"></i><i style="left:72.4%;width:27.6%;background:var(--good)"></i><b id="uj-p" hidden></b></div><div class="lb"><span style="left:35.4%">400 Mbps</span><span style="left:72.4%">1.7 Gbps</span></div>
